@@ -1,7 +1,6 @@
 # Add one authorized YouTube video URL per line below.
 # A URL is removed atomically as soon as that video has downloaded successfully.
 # Downloaded URLs are recorded in work/downloaded-links.log.
-https://www.youtube.com/watch?v=n59Ic2OiPng
 https://www.youtube.com/watch?v=ZsRpqCFqw_U
 https://www.youtube.com/watch?v=_Jvk2j66GNg
 https://www.youtube.com/watch?v=p7QicVLSxlI
@@ -120,3 +119,4 @@ https://www.youtube.com/watch?v=GOiHuAZ0VjM
 https://www.youtube.com/watch?v=2IPRFlksDtE
 https://www.youtube.com/watch?v=YGnzZraR-Ok
 https://www.youtube.com/watch?v=5o2AX0Kt88s
+https://www.youtube.com/watch?v=2seAZeQ5lDM
