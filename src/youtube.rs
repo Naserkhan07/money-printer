@@ -281,8 +281,27 @@ impl<'a> YtDlp<'a> {
         if signed_in && done.err.contains("cookies are no longer valid") {
             self.login_is_old.set(true);
         }
-        if done.ok { Ok(done.out) } else { Err(meaning(&done.err)) }
+        if done.ok {
+            return Ok(done.out);
+        }
+        for hint in hints(&done.err) {
+            say(format!("  yt-dlp: {hint}"));
+        }
+        Err(meaning(&done.err))
     }
+}
+
+/// What yt-dlp remarks before an error often tells the reason. Each remark once, and only a few.
+fn hints(output: &str) -> Vec<String> {
+    let mut hints: Vec<String> = Vec::new();
+    for line in output.lines().filter(|line| line.starts_with("WARNING")) {
+        let hint = shorten(line, 300);
+        if !hints.contains(&hint) {
+            hints.push(hint);
+        }
+    }
+    hints.truncate(4);
+    hints
 }
 
 /// Works out what an error of yt-dlp means, and whether yt-dlp itself is broken.
@@ -416,6 +435,13 @@ mod tests {
         let crash = "ERROR: ADeL0lP2X1Q: An extractor error has occurred. (caused by KeyError('x')); please report this issue on  https://github.com/yt-dlp";
         assert!(matches!(meaning(crash), (Trouble::Failed(_), true)));
         assert!(matches!(meaning(""), (Trouble::Failed(_), false)));
+    }
+
+    #[test]
+    fn remarks_before_an_error_are_shown_once() {
+        let output = "WARNING: a\nWARNING: a\n[youtube] x\nWARNING: b\nERROR: c";
+        assert_eq!(hints(output), ["WARNING: a", "WARNING: b"]);
+        assert!(hints("ERROR: c").is_empty());
     }
 
     #[test]
