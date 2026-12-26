@@ -1,7 +1,12 @@
-# 💸 Money Printer
+<p align="center">
+  <img src="assets/hero.webp" alt="Money Printer: long videos in, shorts out, ten a day on autopilot" width="100%" />
+</p>
+
+<h1 align="center">Money Printer</h1>
 
 <p align="center">
-  <img src="assets/banner.svg" alt="Money Printer" width="100%" />
+  <b>Turns long YouTube videos into subtitled shorts and posts them to YouTube, Instagram and Facebook.</b><br />
+  At least 10 a day on each platform. Written in Rust, runs by itself on GitHub.
 </p>
 
 <p align="center">
@@ -12,57 +17,105 @@
   <img src="https://img.shields.io/badge/Facebook_Reels-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook Reels" />
 </p>
 
-Every day this program takes new long videos from the 18 channels below, cuts the best moments out of
-them, adds subtitles, and posts them: **at least 10 shorts a day on each of YouTube, Instagram and
-Facebook**.
+<p align="center">
+  <a href="#samples">Samples</a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#the-subtitles">Subtitles</a> ·
+  <a href="#the-18-channels">Channels</a> ·
+  <a href="#set-it-up-on-github">Set it up</a> ·
+  <a href="#run-it-on-your-own-computer">On your computer</a> ·
+  <a href="#the-code">Code</a>
+</p>
 
-> Only post what you may post. Most creators do not allow others to upload their videos, and a few
-> copyright strikes close a channel. `RIGHTS_ACKNOWLEDGED=true` says that you have the right to do it.
+## Samples
 
-## What it does
+Made by the bot on its own: it chose the moments, drew the design and wrote the subtitles.
+**Click a short to watch it with sound.**
 
-<img src="assets/design.svg" alt="The design of a short" width="200" align="right" />
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <a href="assets/samples/liftoff.mp4"><img src="assets/samples/liftoff.webp" alt="A short of the Artemis I launch" width="100%" /></a><br />
+      <b>Liftoff</b>
+    </td>
+    <td align="center" width="25%">
+      <a href="assets/samples/black-holes.mp4"><img src="assets/samples/black-holes.webp" alt="A short about black holes" width="100%" /></a><br />
+      <b>Black holes</b>
+    </td>
+    <td align="center" width="25%">
+      <a href="assets/samples/rocket-size.mp4"><img src="assets/samples/rocket-size.webp" alt="A short that compares the Moon rocket with elephants" width="100%" /></a><br />
+      <b>450 elephants</b>
+    </td>
+    <td align="center" width="25%">
+      <a href="assets/samples/splashdown.mp4"><img src="assets/samples/splashdown.webp" alt="A short of the return of the Orion capsule" width="100%" /></a><br />
+      <b>Splashdown</b>
+    </td>
+  </tr>
+</table>
 
-1. **Looks for new videos** once an hour. Shorts and live streams are left out. Brand-new videos go
-   first; after that every channel gets its turn. No video is used twice.
-2. **Listens** to the video (Whisper) and lets an AI choose the 4 best moments of up to 60 seconds.
-3. **Draws the short** in 1080×1920: the video in the middle, a blurred and darkened copy of it
-   behind, and big subtitles in which the spoken word lights up. Hindi is written in Roman letters.
-4. **Writes** a title, a description, a caption and hashtags for each short, and names the creator.
-5. **Posts** evenly between 8:00 and 21:30 Indian time: 10 a day on YouTube, 12 on Instagram, 12 on
-   Facebook. What was missed is made up for later the same day.
+<sub>Footage: NASA, which does not endorse this project. Credits for single pictures are shown in the videos.</sub>
+
+## How it works
+
+<img src="assets/how-it-works.svg" alt="One long video becomes four shorts: 10 a day go to YouTube, 12 to Instagram and 12 to Facebook" width="100%" />
+
+1. **Finds new videos.** It looks at the 18 channels below once an hour and leaves out shorts and live
+   streams. Brand-new videos go first; after that every channel gets its turn. No video is used twice.
+2. **Picks the best moments.** Whisper writes down every word with its time, and an AI chooses the 4
+   best moments of up to 60 seconds.
+3. **Draws the short** in 1080×1920: the video in the middle, a blurred and darkened copy of it behind,
+   and moving subtitles below. Hindi is written in Roman letters.
+4. **Writes the texts:** a title, a description, a caption and hashtags for each short, with the name of
+   the creator.
+5. **Posts evenly** between 8:00 and 21:30 Indian time. What was missed is made up for later the same day.
+
+| | YouTube | Instagram | Facebook |
+| :--- | :---: | :---: | :---: |
+| **Shorts a day** | 10 | 12 | 12 |
 
 About a day's worth of finished shorts is always kept ready, so a day without downloads does not
 stop the posting. When something is wrong (an expired key, YouTube refusing downloads, fewer than 10
 shorts yesterday), the run on GitHub turns red once a day and GitHub sends you an email.
 
+## The subtitles
+
+<img src="assets/subtitles.webp" alt="Four looks of the subtitles: one colored word, a whole colored line, a slanted line, an outlined line" width="100%" />
+
+Every phrase pops in, settles and keeps growing slowly, and each word appears when it is spoken. The
+looks change from phrase to phrase: one colored word, a whole colored line, a slanted line, or only an
+outline. Size and colors are in [`channels.toml`](channels.toml) under `[look]`.
+
 ## The 18 channels
 
 | # | Creator | Channel ID | YouTube Handle | Category |
 | :---: | :--- | :--- | :--- | :--- |
-| 1 | **MrBeast** | `UCX6OQ3DkcsbYNE6H8uQQuVA` | `@MrBeast` | Entertainment / Challenges |
-| 2 | **Outdoor Boys** | `UCfpCQ89W9wjkHc8J_6eTbBg` | `@OutdoorBoys` | Bushcraft / Survival |
-| 3 | **Nick DiGiovanni** | `UCMyOj6fhvKFMjxUCp3b_3gA` | `@NickDiGiovanni` | Culinary / Fast-Paced Cooking |
-| 4 | **IShowSpeed** | `UCWsDFcIhY2DBi3GB5uykGXA` | `@IShowSpeed` | Gaming / High Energy Comedy |
-| 5 | **BeastBoyShub** | `UCI86prlqXhbkREDMTaORvLQ` | `@BeastBoyShub` | Gaming / Commentary |
-| 6 | **GothamChess** | `UCQHX6ViZmPsWiYSFAyS0a3Q` | `@GothamChess` | Chess Highlights / Fast Commentary |
-| 7 | **Dream** | `UCTkXRDQl0luXxVQrRQvWS6w` | `@Dream` | Minecraft / Storytelling |
-| 8 | **Not Your Type** | `UCKnNrlSJF_hWoBSz1lY_D7g` | `@notyourtype` | Animated Stories / Humor |
-| 9 | **HardToonz** | `UCIPqzmQYnE2HyZyLkoCJ3Iw` | `@HardToonz` | Animation / Parody |
-| 10 | **Samay Raina** | `UCAov2BBv1ZJav0c_yHEciAw` | `@SamayRainaOfficial` | Standup Comedy / Reality |
-| 11 | **CarryMinati** | `UCj22tfcQrWG7EMEKS0qLeEg` | `@CarryMinati` | Satire / Parody / Podcasts |
-| 12 | **Warangal Diaries** | `UCWSyWK6oS5VL3RrJZuWsdSA` | `@WarangalDiaries` | Regional Comedy / Skits |
-| 13 | **DiscoveryChannelInd** | `UCBLF5teKEUzTN5gZ2zgR0kQ` | `@discoverychannelind` | Wild Encounters / Expeditions |
-| 14 | **Shakeel Bhai** | `UCAkMKodEd1z5lDo-e0MY5WA` | `@shakeelbhaiofficial` | Street Food / Cooking Comedy |
-| 15 | **Grox** | `UCK5vUVoJsEVc7JeXQ8XiX7w` | `@groxmc` | Minecraft Challenges |
-| 16 | **Wemmbu** | `UCkzzNLnuM-VsATWC53ehwOQ` | `@wemmbumc` | Minecraft Battles |
-| 17 | **FlameFrags** | `UCvYPobTo42NM36X7VC4dLhA` | `@flamefragsmc` | Minecraft Tournaments |
-| 18 | **Donut** | `UCL6JmiMXKoXS6bpP1D3bk8g` | `@donut` | Automotive / Restoration / Racing |
+| 1 | **MrBeast** | `UCX6OQ3DkcsbYNE6H8uQQuVA` | [`@MrBeast`](https://www.youtube.com/channel/UCX6OQ3DkcsbYNE6H8uQQuVA) | Entertainment / Challenges |
+| 2 | **Outdoor Boys** | `UCfpCQ89W9wjkHc8J_6eTbBg` | [`@OutdoorBoys`](https://www.youtube.com/channel/UCfpCQ89W9wjkHc8J_6eTbBg) | Bushcraft / Survival |
+| 3 | **Nick DiGiovanni** | `UCMyOj6fhvKFMjxUCp3b_3gA` | [`@NickDiGiovanni`](https://www.youtube.com/channel/UCMyOj6fhvKFMjxUCp3b_3gA) | Culinary / Fast-Paced Cooking |
+| 4 | **IShowSpeed** | `UCWsDFcIhY2DBi3GB5uykGXA` | [`@IShowSpeed`](https://www.youtube.com/channel/UCWsDFcIhY2DBi3GB5uykGXA) | Gaming / High Energy Comedy |
+| 5 | **BeastBoyShub** | `UCI86prlqXhbkREDMTaORvLQ` | [`@BeastBoyShub`](https://www.youtube.com/channel/UCI86prlqXhbkREDMTaORvLQ) | Gaming / Commentary |
+| 6 | **GothamChess** | `UCQHX6ViZmPsWiYSFAyS0a3Q` | [`@GothamChess`](https://www.youtube.com/channel/UCQHX6ViZmPsWiYSFAyS0a3Q) | Chess Highlights / Fast Commentary |
+| 7 | **Dream** | `UCTkXRDQl0luXxVQrRQvWS6w` | [`@Dream`](https://www.youtube.com/channel/UCTkXRDQl0luXxVQrRQvWS6w) | Minecraft / Storytelling |
+| 8 | **Not Your Type** | `UCKnNrlSJF_hWoBSz1lY_D7g` | [`@notyourtype`](https://www.youtube.com/channel/UCKnNrlSJF_hWoBSz1lY_D7g) | Animated Stories / Humor |
+| 9 | **HardToonz** | `UCIPqzmQYnE2HyZyLkoCJ3Iw` | [`@HardToonz`](https://www.youtube.com/channel/UCIPqzmQYnE2HyZyLkoCJ3Iw) | Animation / Parody |
+| 10 | **Samay Raina** | `UCAov2BBv1ZJav0c_yHEciAw` | [`@SamayRainaOfficial`](https://www.youtube.com/channel/UCAov2BBv1ZJav0c_yHEciAw) | Standup Comedy / Reality |
+| 11 | **CarryMinati** | `UCj22tfcQrWG7EMEKS0qLeEg` | [`@CarryMinati`](https://www.youtube.com/channel/UCj22tfcQrWG7EMEKS0qLeEg) | Satire / Parody / Podcasts |
+| 12 | **Warangal Diaries** | `UCWSyWK6oS5VL3RrJZuWsdSA` | [`@WarangalDiaries`](https://www.youtube.com/channel/UCWSyWK6oS5VL3RrJZuWsdSA) | Regional Comedy / Skits |
+| 13 | **DiscoveryChannelInd** | `UCBLF5teKEUzTN5gZ2zgR0kQ` | [`@discoverychannelind`](https://www.youtube.com/channel/UCBLF5teKEUzTN5gZ2zgR0kQ) | Wild Encounters / Expeditions |
+| 14 | **Shakeel Bhai** | `UCAkMKodEd1z5lDo-e0MY5WA` | [`@shakeelbhaiofficial`](https://www.youtube.com/channel/UCAkMKodEd1z5lDo-e0MY5WA) | Street Food / Cooking Comedy |
+| 15 | **Grox** | `UCK5vUVoJsEVc7JeXQ8XiX7w` | [`@groxmc`](https://www.youtube.com/channel/UCK5vUVoJsEVc7JeXQ8XiX7w) | Minecraft Challenges |
+| 16 | **Wemmbu** | `UCkzzNLnuM-VsATWC53ehwOQ` | [`@wemmbumc`](https://www.youtube.com/channel/UCkzzNLnuM-VsATWC53ehwOQ) | Minecraft Battles |
+| 17 | **FlameFrags** | `UCvYPobTo42NM36X7VC4dLhA` | [`@flamefragsmc`](https://www.youtube.com/channel/UCvYPobTo42NM36X7VC4dLhA) | Minecraft Tournaments |
+| 18 | **Donut** | `UCL6JmiMXKoXS6bpP1D3bk8g` | [`@donut`](https://www.youtube.com/channel/UCL6JmiMXKoXS6bpP1D3bk8g) | Automotive / Restoration / Racing |
 
 Add or switch off channels in [`channels.toml`](channels.toml). All other settings are there too:
 shorts per day, times, length, colors.
 
-## Running it on GitHub
+> [!IMPORTANT]
+> Only post what you may post. Most creators do not allow others to upload their videos, and a few
+> copyright strikes close a channel. `RIGHTS_ACKNOWLEDGED=true` says that you have the right to do it.
+
+## Set it up on GitHub
 
 The workflow [`autopilot.yml`](.github/workflows/autopilot.yml) runs twice an hour. It needs these
 [repository secrets](https://github.com/Naserkhan07/money-printer/settings/secrets/actions):
@@ -78,9 +131,19 @@ The workflow [`autopilot.yml`](.github/workflows/autopilot.yml) runs twice an ho
 
 Under *Settings → Actions → General → Workflow permissions*, choose *Read and write permissions*.
 
-**Renewing `YTDLP_COOKIES`.** YouTube can lock an account that downloads a lot, so use a spare Google
-account and never the one of your channel. YouTube also replaces the login while its page stays open,
-which makes an exported one useless. This way it lasts:
+> [!TIP]
+> **Try it without posting:** *Actions → Money Printer → Run workflow*, and tick *Practice*. That also
+> tests all keys. The shorts can then be downloaded from the page of the run. While YouTube refuses the
+> downloads, give the address of any video file to test everything else.
+
+<details>
+<summary><b>Renewing <code>YTDLP_COOKIES</code> so that they last</b></summary>
+
+<br />
+
+YouTube can lock an account that downloads a lot, so use a spare Google account and never the one of
+your channel. YouTube also replaces the login while its page stays open, which makes an exported one
+useless. This way it lasts:
 
 1. Open a private browser window and sign in to YouTube with the spare account.
 2. In the same tab, open `https://www.youtube.com/robots.txt`. Keep no other private tab open.
@@ -89,11 +152,9 @@ which makes an exported one useless. This way it lasts:
    and close the private window at once.
 4. Paste the content into the secret.
 
-To try it without posting: *Actions → Money Printer → Run workflow*, and tick *Practice*. That also
-tests all keys. The shorts can then be downloaded from the page of the run.
-While YouTube refuses the downloads, give the address of any video file to test everything else.
+</details>
 
-## Running it on your own computer
+## Run it on your own computer
 
 YouTube refuses a home connection much less often than GitHub. Install
 [Rust](https://rustup.rs), [FFmpeg](https://ffmpeg.org/download.html), [Node.js](https://nodejs.org)
@@ -109,12 +170,13 @@ and yt-dlp (`pip install -U "yt-dlp[default]"`), copy `.env.example` to `.env` a
 | `cargo run --release -- login youtube` | Signs in to YouTube with `client_secret.json` and makes `youtube_token.json` |
 | `cargo run --release -- login meta` | Makes a lasting key for Instagram and Facebook |
 
-**Never let GitHub and your computer run at the same time**: each keeps its own notes, so everything
-would be posted twice. To switch GitHub off: *Actions → Money Printer → ⋯ → Disable workflow*.
-
 To make shorts of a certain video, add its address to `links.txt`, or put a video file into `queue/`.
 
-## How the code is laid out
+> [!WARNING]
+> **Never let GitHub and your computer run at the same time.** Each keeps its own notes, so everything
+> would be posted twice. To switch GitHub off: *Actions → Money Printer → ⋯ → Disable workflow*.
+
+## The code
 
 | File | Job |
 | :--- | :--- |
@@ -123,7 +185,7 @@ To make shorts of a certain video, add its address to `links.txt`, or put a vide
 | `state.rs` | The bot's memory, `state/state.json` |
 | `youtube.rs` | Reading channels, and downloading with yt-dlp |
 | `studio.rs` | From a video to finished shorts |
-| `media.rs`, `captions.rs`, `hindi.rs` | The design, the subtitles, Hindi in Roman letters |
+| `media.rs`, `subtitles.rs`, `captions.rs`, `hindi.rs` | The design, the moving subtitles, the words with their times, Hindi in Roman letters |
 | `ai.rs`, `text.rs` | Whisper, choosing moments, titles, descriptions, captions |
 | `platforms/` | Posting to YouTube, Instagram and Facebook |
 | `dashboard.rs`, `report.rs`, `login.rs` | The dashboard, the overview, getting keys |
@@ -132,4 +194,5 @@ To make shorts of a certain video, add its address to `links.txt`, or put a vide
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE). The subtitle font is League Spartan under the
+[Open Font License](assets/fonts/OFL.txt).
