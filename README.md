@@ -78,6 +78,17 @@ The workflow [`autopilot.yml`](.github/workflows/autopilot.yml) runs twice an ho
 
 Under *Settings → Actions → General → Workflow permissions*, choose *Read and write permissions*.
 
+**Renewing `YTDLP_COOKIES`.** YouTube can lock an account that downloads a lot, so use a spare Google
+account and never the one of your channel. YouTube also replaces the login while its page stays open,
+which makes an exported one useless. This way it lasts:
+
+1. Open a private browser window and sign in to YouTube with the spare account.
+2. In the same tab, open `https://www.youtube.com/robots.txt`. Keep no other private tab open.
+3. Export the cookies of `youtube.com` as `cookies.txt` with a browser extension
+   ([yt-dlp names some](https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp)),
+   and close the private window at once.
+4. Paste the content into the secret.
+
 To try it without posting: *Actions → Money Printer → Run workflow*, and tick *Practice*. That also
 tests all keys. The shorts can then be downloaded from the page of the run.
 While YouTube refuses the downloads, give the address of any video file to test everything else.
