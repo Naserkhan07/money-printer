@@ -47,6 +47,31 @@ pub fn sound(tools: &Tools, video: &Path, seconds: f64, out: &Path) -> Result<()
     Ok(())
 }
 
+/// How loud every second of a video is, in decibels.
+pub fn loudness(tools: &Tools, file: &Path) -> Result<Vec<f64>> {
+    let mut command = Command::new(&tools.ffmpeg);
+    command.args(["-v", "error", "-i"]).arg(file).args([
+        "-vn",
+        "-af",
+        "aresample=16000,asetnsamples=16000,astats=metadata=1:reset=1,\
+         ametadata=mode=print:key=lavfi.astats.Overall.RMS_level:file=-",
+        "-f",
+        "null",
+        "-",
+    ]);
+    let done = good(run(&mut command, Duration::from_secs(10 * 60))?)?;
+    Ok(read_loudness(&done.out))
+}
+
+fn read_loudness(output: &str) -> Vec<f64> {
+    output
+        .lines()
+        .filter_map(|line| line.strip_prefix("lavfi.astats.Overall.RMS_level="))
+        // Silence is "-inf".
+        .map(|level| level.trim().parse().unwrap_or(f64::NEG_INFINITY).max(-90.0))
+        .collect()
+}
+
 /// The folder with the font of the subtitles, next to the subtitle files.
 const FONTS: &str = "fonts";
 
@@ -142,6 +167,13 @@ mod tests {
             assert!(bytes <= LARGEST_AUDIO, "{minutes} minutes");
         }
         assert_eq!(bitrate(600.0), 48);
+    }
+
+    #[test]
+    fn silence_is_quiet_and_not_missing() {
+        let output = "frame:0    pts:0       pts_time:0\nlavfi.astats.Overall.RMS_level=-inf\n\
+                      frame:1    pts:16000   pts_time:1\r\nlavfi.astats.Overall.RMS_level=-14.92\r\n";
+        assert_eq!(read_loudness(output), [-90.0, -14.92]);
     }
 
     /// The see-through design of the Python version. Only the font folder is new.

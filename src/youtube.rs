@@ -13,6 +13,7 @@ use serde_json::Value;
 use crate::captions::{Line, Transcript, Word};
 use crate::config::Config;
 use crate::hindi::to_roman;
+use crate::moments::Peak;
 use crate::tools::{answer, run, say, shorten, text_at, web};
 use crate::vault;
 
@@ -52,6 +53,8 @@ pub struct Video {
     pub file: PathBuf,
     pub title: String,
     pub channel: String,
+    /// The graph "most replayed". Empty for most videos of the last days.
+    pub heatmap: Vec<Peak>,
 }
 
 pub fn address(id: &str) -> String {
@@ -157,7 +160,7 @@ impl<'a> YtDlp<'a> {
                 "-o",
                 &target.to_string_lossy(),
                 "--print",
-                "pre_process:%(.{duration,live_status})j",
+                "pre_process:%(.{duration,live_status,heatmap})j",
                 "--print",
                 "after_move:%(.{title,channel,uploader,filepath})j",
                 &address(id),
@@ -186,6 +189,7 @@ impl<'a> YtDlp<'a> {
             file: PathBuf::from(text_at(done, "filepath")),
             title: text_at(done, "title"),
             channel,
+            heatmap: read_heatmap(&lines[0]["heatmap"]),
         })
     }
 
@@ -343,6 +347,17 @@ fn meaning(output: &str) -> (Trouble, bool) {
     (Trouble::Failed(why), broken)
 }
 
+fn read_heatmap(data: &Value) -> Vec<Peak> {
+    let part = |part: &Value| {
+        Some(Peak {
+            start: part["start_time"].as_f64()?,
+            end: part["end_time"].as_f64()?,
+            strength: part["value"].as_f64()?,
+        })
+    };
+    data.as_array().into_iter().flatten().filter_map(part).collect()
+}
+
 /// Reads YouTube's subtitle format, which has the time of every word.
 fn read_subtitles(data: &Value) -> Transcript {
     let mut transcript = Transcript::default();
@@ -457,6 +472,13 @@ mod tests {
         assert_eq!(words, [("hello", 0.0, 0.4), ("there", 0.4, 1.4), ("friend", 1.5, 2.5)]);
         assert_eq!(transcript.lines.len(), 2);
         assert_eq!(transcript.lines[0].end, 1.2);
+    }
+
+    #[test]
+    fn the_graph_of_what_was_replayed_may_be_missing() {
+        let data = serde_json::json!([{ "start_time": 0.0, "end_time": 33.08, "value": 0.65 }]);
+        assert_eq!(read_heatmap(&data), [Peak { start: 0.0, end: 33.08, strength: 0.65 }]);
+        assert_eq!(read_heatmap(&Value::Null), []);
     }
 
     /// Only where a script can stand in for yt-dlp.

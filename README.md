@@ -48,8 +48,10 @@ The previews have no sound; **click a short to download it whole, with sound.**
 1. **Finds new videos.** It looks at the 18 channels below once an hour and leaves out shorts and live
    streams. The latest video always goes first, nothing older than 7 days is used, and no video is used
    twice.
-2. **Picks the best moments.** Whisper writes down every word with its time, and an AI chooses the 4
-   best moments of up to 60 seconds.
+2. **Picks the best moments.** Whisper writes down every word with its time. An AI gives points to
+   about 10 moments: does the first sentence stop people, are there real feelings, a clash, a
+   surprise? Sudden shouts and laughter, and what other viewers replayed most, count extra. The 4 best
+   become shorts of 20 to 60 seconds, start and end with a sentence, and the strongest is posted first.
 3. **Draws the short** in 1080×1920: the video in the middle, a blurred and darkened copy of it behind,
    and moving subtitles below. Hindi is written in Roman letters.
 4. **Writes the texts:** a title, a description, a caption that opens with a hook and ends with a
@@ -201,7 +203,8 @@ To make shorts of a certain video, add its address to `links.txt`, or put a vide
 | `youtube.rs` | Reading channels, and downloading with yt-dlp |
 | `studio.rs` | From a video to finished shorts |
 | `media.rs`, `subtitles.rs`, `captions.rs`, `hindi.rs` | The design, the moving subtitles, the words with their times, Hindi in Roman letters |
-| `ai.rs`, `text.rs` | Whisper, choosing moments, titles, descriptions, captions |
+| `moments.rs` | Finding the moments that work as shorts |
+| `ai.rs`, `text.rs` | Whisper, the AI, titles, descriptions, captions |
 | `platforms/` | Posting to YouTube, Instagram and Facebook |
 | `dashboard.rs`, `report.rs`, `login.rs` | The dashboard, the overview, getting keys |
 | `cookies.rs`, `vault.rs` | Keeping the YouTube login fresh, and storing it locked |

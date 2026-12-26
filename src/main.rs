@@ -7,6 +7,7 @@ mod engine;
 mod hindi;
 mod login;
 mod media;
+mod moments;
 mod platforms;
 mod report;
 mod schedule;

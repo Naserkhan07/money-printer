@@ -9,6 +9,7 @@ use crate::ai::Brain;
 use crate::captions::Transcript;
 use crate::config::Config;
 use crate::media::{self, Cut};
+use crate::moments::Signals;
 use crate::state::{Clip, Video};
 use crate::subtitles::subtitles;
 use crate::text::{self, Source};
@@ -71,12 +72,17 @@ impl<'a> RealStudio<'a> {
 
     fn work(&self, id: &str, video: &Video, turn: usize, job: &Path) -> Result<Vec<Clip>, Trouble> {
         let failed = |error: anyhow::Error| Trouble::Failed(format!("{error:#}"));
-        let (file, title, channel) = match &video.file {
-            Some(file) => (self.config.root.join(file), video.title.clone(), video.channel.clone()),
+        let (file, title, channel, heatmap) = match &video.file {
+            Some(file) => (
+                self.config.root.join(file),
+                video.title.clone(),
+                video.channel.clone(),
+                Vec::new(),
+            ),
             None => {
                 say(format!("Downloading: {}", video.title));
                 let got = self.yt_dlp.download(id, job)?;
-                (got.file, got.title, got.channel)
+                (got.file, got.title, got.channel, got.heatmap)
             }
         };
         let source = Source { title: &title, channel: &channel, url: &video.url };
@@ -84,9 +90,18 @@ impl<'a> RealStudio<'a> {
 
         say(format!("Listening to {:.0} minutes: {title}", total / 60.0));
         let transcript = self.listen(id, video, &file, total, job)?;
+        // Without the sound only the words count.
+        let decibels = media::loudness(&self.config.tools, &file).unwrap_or_default();
+        let signals = Signals::new(&decibels, &heatmap);
         let wanted = &self.config.clips;
-        let moments =
-            self.brain.choose(&transcript, &source, total, wanted.per_video, wanted.seconds);
+        let moments = self.brain.choose(
+            &transcript,
+            &source,
+            &signals,
+            total,
+            wanted.per_video,
+            wanted.seconds,
+        );
 
         let folder = self.config.clips_folder();
         fs::create_dir_all(&folder).map_err(|error| failed(error.into()))?;
