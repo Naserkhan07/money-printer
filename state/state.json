@@ -1,10 +1,10 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-26T16:03:51.814762050Z",
-  "failures": 1,
+  "last_check": "2026-12-26T17:24:22.232550874Z",
+  "failures": 2,
   "pauses": {
     "downloads": {
-      "until": "2026-12-26T17:08:52.044317209Z",
+      "until": "2026-12-26T18:24:26.906609986Z",
       "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     }
   },
@@ -256,7 +256,23 @@
       "instagram_caption": "When the neighborhood gets too real. 🏙️😂 Watch the chaos unfold in this slice of Warangal life.\n\nCredit: Warangal Diaries\n\n#warangal #comedy #digitalcreator #indiancreator #creatorindia",
       "facebook_caption": "Warangal Diaries: The Chaos of AJEEB MOHALLA\n\nA comedic look at the daily struggles in a quirky Hyderabad neighborhood. The clip features local characters discussing municipal issues and street life, capturing the unique humor of Warangal Diaries.\n\nCredit: Warangal Diaries\n\n#warangal #comedy #digitalcreator #indiancreator #creatorindia",
       "made": "2026-12-26T16:22:33.671186810Z",
-      "posts": {}
+      "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-26T17:14:49.308405868Z",
+          "url": "https://www.youtube.com/shorts/I0MhnmSDiHU"
+        },
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-26T17:15:13.483681094Z",
+          "url": "https://www.instagram.com/reel/Dha3bDqB2ba/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-26T17:21:18.566889659Z",
+          "url": "https://www.facebook.com/reel/3728416993991766/"
+        }
+      }
     },
     {
       "id": "5Enqxu5CYn0-2",
@@ -269,7 +285,18 @@
       "instagram_caption": "When the neighborhood gets too loud, you know it's Ajeeb Mohalla time! 😂 Watch this chaotic street banter unfold in Warangal. Who wins the argument? Let us know in the comments! 👇\n\nCredit: Warangal Diaries\n\n#warangal #comedy #contentcreation #contentcreators #newcreator",
       "facebook_caption": "AJEEB MOHALLA: The Chaotic Street Argument | Warangal Diaries\n\nA comedic street scene from Warangal Diaries featuring a heated and humorous argument between neighbors in the 'Ajeeb Mohalla' series. Watch as local dialect and exaggerated reactions drive the funny interaction.\n\nCredit: Warangal Diaries\n\n#warangal #comedy #contentcreation #contentcreators #newcreator",
       "made": "2026-12-26T16:22:34.049406750Z",
-      "posts": {}
+      "posts": {
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-26T17:17:22.622777898Z",
+          "url": "https://www.instagram.com/reel/Dha36rASTLw/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-26T17:23:02.046531404Z",
+          "url": "https://www.facebook.com/reel/1849341022821294/"
+        }
+      }
     },
     {
       "id": "5Enqxu5CYn0-3",
@@ -308,7 +335,23 @@
       "instagram_caption": "The wait is over! IShowSpeed lands in Singapore and heads straight to rehearsals to join BTS for a massive show. Watch his reaction as he prepares to link up with the group. Who else is hyped for this?\n\nCredit: IShowSpeed\n\n#ishowspeed #bts #growoninstagram #viral #viralllllllllllllllllllll",
       "facebook_caption": "IShowSpeed Joins BTS Rehearsals in Singapore\n\nIShowSpeed arrives in Singapore after a six-hour flight, expressing extreme excitement about joining BTS for a special show. The clip captures his arrival at the rehearsal site, his interactions with the team, and his anticipation for the upcoming performance.\n\nCredit: IShowSpeed\n\n#ishowspeed #bts #growoninstagram #viral #viralllllllllllllllllllll",
       "made": "2026-12-26T16:48:49.752447974Z",
-      "posts": {}
+      "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-26T17:15:10.935521309Z",
+          "url": "https://www.youtube.com/shorts/2t5dtfhhGhg"
+        },
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-26T17:16:06.095058730Z",
+          "url": "https://www.instagram.com/reel/Dha3hoPB05o/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-26T17:22:01.078186318Z",
+          "url": "https://www.facebook.com/reel/1181944697898589/"
+        }
+      }
     },
     {
       "id": "OZahxEpKnqE-2",
@@ -321,7 +364,18 @@
       "instagram_caption": "The plan is set! 🎭 IShowSpeed breaks down the exact moves for the big reveal: hit the green mark, mask off, backflip, and run to the center. Who is ready for this moment? 🤸‍♂️\n\nCredit: IShowSpeed\n\n#ishowspeed #bts #trending #explorepage #fyp",
       "facebook_caption": "IShowSpeed Plans BTS Reveal: Mask Off & Backflip\n\nIShowSpeed outlines his choreography for a BTS-themed reveal, detailing the specific steps to remove a mask at a marked spot and perform a backflip before running to the center of the stage.\n\nCredit: IShowSpeed\n\n#ishowspeed #bts #trending #explorepage #fyp",
       "made": "2026-12-26T16:48:50.098846481Z",
-      "posts": {}
+      "posts": {
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-26T17:20:47.105085184Z",
+          "url": "https://www.instagram.com/reel/Dha4Dy4vtO_/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-26T17:23:55.330440337Z",
+          "url": "https://www.facebook.com/reel/1217938340658706/"
+        }
+      }
     },
     {
       "id": "OZahxEpKnqE-3",
@@ -493,6 +547,16 @@
       "published": "2022-02-05T04:00:00Z",
       "seconds": 0.0,
       "status": "waiting"
+    },
+    "0UxYjIXX63c": {
+      "title": "UFO Hunters Face Their Strangest Cases Yet | UFO Witness S1 & S2 | Discovery Channel India",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=0UxYjIXX63c",
+      "published": "2026-12-26T16:30:01Z",
+      "seconds": 0.0,
+      "status": "waiting",
+      "not_before": "2026-12-27T05:24:26.906609986Z",
+      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "0V9G0TffnJ4": {
       "title": "GTA 6 Mission #38 - Meet the Heders (Chapter 3) [Full Walkthrough - PS5 4K]",
