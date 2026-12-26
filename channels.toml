@@ -33,10 +33,9 @@ longest_video_minutes = 90.0
 check_channels_minutes = 60
 
 [look]
-font = "Arial Black"
-font_size = 58
-# The colors of the word being spoken, one after the other (written blue-green-red).
-highlight_colors = ["&H001818FF&", "&H0000FF33&", "&H0000E6FF&", "&H00FFFF00&"]
+font_size = 65
+# The colors that take turns in the subtitles.
+colors = ["#FF2EFF", "#2EFF2E", "#FFFF1E", "#FF2E2E", "#1EFFFF"]
 crf = 22
 preset = "veryfast"
 

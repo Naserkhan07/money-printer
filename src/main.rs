@@ -11,6 +11,7 @@ mod report;
 mod schedule;
 mod state;
 mod studio;
+mod subtitles;
 mod text;
 mod tools;
 mod youtube;

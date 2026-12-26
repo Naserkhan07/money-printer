@@ -129,9 +129,9 @@ impl Default for Clips {
 #[derive(Debug, Clone, Deserialize)]
 #[serde(default, deny_unknown_fields)]
 pub struct Look {
-    pub font: String,
     pub font_size: u32,
-    pub highlight_colors: Vec<String>,
+    /// The colors that take turns in the subtitles.
+    pub colors: Vec<Color>,
     pub crf: u32,
     pub preset: String,
 }
@@ -139,14 +139,54 @@ pub struct Look {
 impl Default for Look {
     fn default() -> Self {
         Self {
-            font: "Arial Black".into(),
-            font_size: 58,
-            highlight_colors: ["&H001818FF&", "&H0000FF33&", "&H0000E6FF&", "&H00FFFF00&"]
-                .map(String::from)
-                .to_vec(),
+            font_size: 65,
+            colors: [0xFF2EFF, 0x2EFF2E, 0xFFFF1E, 0xFF2E2E, 0x1EFFFF].map(Color).to_vec(),
             crf: 22,
             preset: "veryfast".into(),
         }
+    }
+}
+
+/// A color, written like `"#FF2EFF"`: red, green, blue.
+#[derive(Debug, Clone, Copy, PartialEq, Deserialize)]
+#[serde(try_from = "String")]
+pub struct Color(pub u32);
+
+impl Color {
+    pub const WHITE: Self = Self(0xFFFFFF);
+    pub const BLACK: Self = Self(0x000000);
+
+    fn parts(self) -> [u8; 3] {
+        let [_, red, green, blue] = self.0.to_be_bytes();
+        [red, green, blue]
+    }
+
+    /// This color with a share (0 to 1) of another one in it.
+    pub fn mix(self, other: Self, share: f64) -> Self {
+        let mut mixed = 0;
+        for (mine, theirs) in self.parts().into_iter().zip(other.parts()) {
+            let value = f64::from(mine) * (1.0 - share) + f64::from(theirs) * share;
+            mixed = mixed << 8 | value.round() as u32;
+        }
+        Self(mixed)
+    }
+
+    /// The way subtitle files write it: blue, green, red.
+    pub fn ass(self) -> String {
+        let [red, green, blue] = self.parts();
+        format!("&H{blue:02X}{green:02X}{red:02X}&")
+    }
+}
+
+impl TryFrom<String> for Color {
+    type Error = String;
+
+    fn try_from(text: String) -> Result<Self, String> {
+        text.strip_prefix('#')
+            .filter(|digits| digits.len() == 6)
+            .and_then(|digits| u32::from_str_radix(digits, 16).ok())
+            .map(Self)
+            .ok_or_else(|| format!("{text:?} is not a color like \"#FF2EFF\""))
     }
 }
 

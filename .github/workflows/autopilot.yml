@@ -47,7 +47,7 @@ jobs:
         uses: actions/cache@v6
         with:
           path: money-printer
-          key: program-${{ runner.os }}-${{ hashFiles('Cargo.toml', 'Cargo.lock', 'src/**') }}
+          key: program-${{ runner.os }}-${{ hashFiles('Cargo.toml', 'Cargo.lock', 'src/**', 'assets/fonts/**') }}
 
       - name: Build the program
         if: steps.program.outputs.cache-hit != 'true'

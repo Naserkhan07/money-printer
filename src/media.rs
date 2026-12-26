@@ -10,6 +10,7 @@ use anyhow::{Context, Result, bail};
 use serde_json::Value;
 
 use crate::config::{Look, Tools};
+use crate::subtitles::FONT;
 use crate::tools::{Finished, run};
 
 /// Whisper takes files up to 25 MB; this leaves some room.
@@ -46,11 +47,14 @@ pub fn sound(tools: &Tools, video: &Path, seconds: f64, out: &Path) -> Result<()
     Ok(())
 }
 
+/// The folder with the font of the subtitles, next to the subtitle files.
+const FONTS: &str = "fonts";
+
 /// The look of every short: the video in the middle, and behind it the same video, enlarged,
 /// blurred and darkened, so the space above and below it seems see-through.
 fn design(subtitles: Option<&str>) -> String {
     let last = match subtitles {
-        Some(file) => format!("setsar=1[base];[base]ass='{file}'[v]"),
+        Some(file) => format!("setsar=1[base];[base]ass='{file}':fontsdir='{FONTS}'[v]"),
         None => "setsar=1[v]".into(),
     };
     format!(
@@ -76,6 +80,11 @@ pub struct Cut<'a> {
 /// Makes several shorts. The blur keeps only one processor core busy, so some are made at the
 /// same time.
 pub fn render_all(tools: &Tools, look: &Look, cuts: &[Cut]) -> Result<()> {
+    for cut in cuts {
+        let fonts = cut.folder.join(FONTS);
+        fs::create_dir_all(&fonts)?;
+        fs::write(fonts.join("subtitles.ttf"), FONT)?;
+    }
     let cores = thread::available_parallelism().map_or(2, usize::from);
     for group in cuts.chunks((cores / 2).clamp(1, 3)) {
         thread::scope(|scope| {
@@ -135,7 +144,7 @@ mod tests {
         assert_eq!(bitrate(600.0), 48);
     }
 
-    /// The exact filter of the Python version.
+    /// The see-through design of the Python version. Only the font folder is new.
     #[test]
     fn the_design_is_the_same_as_in_the_old_version() {
         assert_eq!(
@@ -143,7 +152,7 @@ mod tests {
             "[0:v]split=2[bg][fg];[bg]scale=1080:1920:force_original_aspect_ratio=increase,\
              crop=1080:1920,boxblur=25:5,drawbox=color=black@0.45:width=iw:height=ih:t=fill[blurred];\
              [fg]scale=1080:1920:force_original_aspect_ratio=decrease[front];\
-             [blurred][front]overlay=(W-w)/2:(H-h)/2,setsar=1[base];[base]ass='1.ass'[v]"
+             [blurred][front]overlay=(W-w)/2:(H-h)/2,setsar=1[base];[base]ass='1.ass':fontsdir='fonts'[v]"
         );
     }
 

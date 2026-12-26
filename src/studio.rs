@@ -6,10 +6,11 @@ use std::path::Path;
 use chrono::Utc;
 
 use crate::ai::Brain;
-use crate::captions::{Transcript, subtitles};
+use crate::captions::Transcript;
 use crate::config::Config;
 use crate::media::{self, Cut};
 use crate::state::{Clip, Video};
+use crate::subtitles::subtitles;
 use crate::text::{self, Source};
 use crate::tools::say;
 use crate::youtube::{self, Found, Trouble, YtDlp};
