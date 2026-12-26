@@ -26,7 +26,10 @@ gap_seconds = 20
 # Shorts made from one video, and how long they are at most.
 per_video = 4
 seconds = 60.0
-# Finished shorts kept in hand, about one day's worth.
+# Only videos that came out in the last few days are used, always the latest one first.
+newest_days = 7
+# Finished shorts kept in hand for a day on which YouTube refuses the downloads. They wait behind
+# the shorts of the latest videos and are dropped when their video is older than `newest_days`.
 keep_ready = 12
 shortest_video_minutes = 3.0
 longest_video_minutes = 90.0

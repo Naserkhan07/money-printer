@@ -17,7 +17,7 @@ use crate::youtube::{self, Found, Trouble, YtDlp};
 
 pub trait Studio {
     /// The long videos of a channel: the newest ones, or far back.
-    fn videos(&self, channel: &str, older: bool) -> Result<Vec<Found>, String>;
+    fn videos(&self, channel: &str) -> Result<Vec<Found>, String>;
     /// Makes the shorts of one video and puts their files into the clips folder.
     fn shorts(&self, id: &str, video: &Video, turn: usize) -> Result<Vec<Clip>, Trouble>;
     /// Something the user should know about, although the work went on.
@@ -143,12 +143,8 @@ impl<'a> RealStudio<'a> {
 }
 
 impl Studio for RealStudio<'_> {
-    fn videos(&self, channel: &str, older: bool) -> Result<Vec<Found>, String> {
-        if older {
-            self.yt_dlp.older(channel).map_err(|trouble| trouble.why().to_string())
-        } else {
-            youtube::newest(channel)
-        }
+    fn videos(&self, channel: &str) -> Result<Vec<Found>, String> {
+        youtube::newest(channel)
     }
 
     fn shorts(&self, id: &str, video: &Video, turn: usize) -> Result<Vec<Clip>, Trouble> {

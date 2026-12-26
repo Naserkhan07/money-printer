@@ -20,8 +20,6 @@ pub struct Found {
     pub id: String,
     pub title: String,
     pub published: Option<DateTime<Utc>>,
-    /// 0 when it is not known.
-    pub seconds: f64,
 }
 
 /// Why a video could not be had.
@@ -108,7 +106,6 @@ fn read_feed(xml: &str) -> Vec<Found> {
                 published: inside(&entry[1], "published")
                     .and_then(|text| DateTime::parse_from_rfc3339(&text).ok())
                     .map(|time| time.to_utc()),
-                seconds: 0.0,
             })
         })
         .collect()
@@ -125,25 +122,6 @@ pub struct YtDlp<'a> {
 impl<'a> YtDlp<'a> {
     pub fn new(config: &'a Config) -> Self {
         Self { config, copy: Cell::new(0), login_is_old: Cell::new(false) }
-    }
-
-    /// Older long videos of a channel, newest first.
-    pub fn older(&self, channel: &str) -> Result<Vec<Found>, Trouble> {
-        let list = format!("https://www.youtube.com/playlist?list={}", long_videos_of(channel));
-        let out = self.call(&["--flat-playlist", "--playlist-end", "200", "-J", &list], 180)?;
-        let data: Value = serde_json::from_str(&out).unwrap_or_default();
-        Ok(data["entries"]
-            .as_array()
-            .into_iter()
-            .flatten()
-            .map(|entry| Found {
-                id: text_at(entry, "id"),
-                title: text_at(entry, "title"),
-                published: None,
-                seconds: entry["duration"].as_f64().unwrap_or(0.0),
-            })
-            .filter(|found| found.id.len() == 11 && !found.title.starts_with('['))
-            .collect())
     }
 
     /// Downloads a video in up to 1080p into `folder`.

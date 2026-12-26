@@ -53,7 +53,7 @@ impl Engine<'_> {
         // Now there may be shorts for what could not be posted before.
         self.post(&mut missing)?;
 
-        if missing.values().any(|count| *count > 0) && self.shortest_stock() == 0 {
+        if missing.values().any(|count| *count > 0) && self.shortest_stock().1 == 0 {
             self.problem("stock", "There are no finished shorts left to post.");
         }
         // An old login only matters when YouTube does not work without it either.
@@ -222,28 +222,45 @@ impl Engine<'_> {
         self.save()
     }
 
-    /// The oldest short this platform has not had yet, but if possible not one from the same video
-    /// as the last one there.
+    /// The next short from the two latest videos this platform has not had completely, but if
+    /// possible not one from the same video as the last one there.
     fn next_clip(&self, platform: Platform) -> Option<usize> {
-        let last_video = self
-            .state
-            .clips
+        let clips = &self.state.clips;
+        let last_video = clips
             .iter()
             .filter_map(|clip| Some((clip.posts.get(&platform)?, clip)))
             .filter(|(post, _)| post.status == PostStatus::Posted)
             .max_by_key(|(post, _)| post.at)
             .map(|(_, clip)| clip.video_id.as_str());
-        let waiting = |clip: &Clip| clip.wanted_on(platform) && self.file_of(clip).exists();
-        self.state
-            .clips
-            .iter()
-            .enumerate()
-            .filter(|(_, clip)| waiting(clip))
-            .min_by_key(|(_, clip)| {
-                let tries = clip.posts.get(&platform).map_or(0, |post| post.tries);
-                (Some(clip.video_id.as_str()) == last_video, tries, clip.made, clip.number)
+        let mut waiting: Vec<usize> = (0..clips.len())
+            .filter(|index| {
+                clips[*index].wanted_on(platform) && self.file_of(&clips[*index]).exists()
             })
-            .map(|(index, _)| index)
+            .collect();
+        waiting.sort_by_key(|index| (self.age(&clips[*index]), clips[*index].number));
+        let mut latest: Vec<&str> =
+            waiting.iter().map(|index| clips[*index].video_id.as_str()).collect();
+        latest.dedup();
+        latest.truncate(2);
+        waiting
+            .into_iter()
+            .filter(|index| latest.contains(&clips[*index].video_id.as_str()))
+            .min_by_key(|index| {
+                let clip = &clips[*index];
+                let tries = clip.posts.get(&platform).map_or(0, |post| post.tries);
+                (Some(clip.video_id.as_str()) == last_video, tries)
+            })
+    }
+
+    /// Sorts shorts: those the user asked for, then those from the latest videos.
+    fn age(&self, clip: &Clip) -> impl Ord + use<> {
+        let video = self.state.videos.get(&clip.video_id);
+        let published = video.and_then(|video| video.published);
+        (
+            !video.is_some_and(|video| video.first),
+            Reverse(published),
+            Reverse(clip.video_id.clone()),
+        )
     }
 
     fn post_one(&mut self, uploader: usize, index: usize) -> Result<bool> {
@@ -321,7 +338,7 @@ impl Engine<'_> {
         let mut silent = Vec::new();
         let config = self.config;
         for channel in config.active_channels() {
-            match self.studio.videos(&channel.id, false) {
+            match self.studio.videos(&channel.id) {
                 Ok(found) => new += self.remember(&channel.name, found),
                 Err(why) => silent.push(format!("{} ({why})", channel.name)),
             }
@@ -335,49 +352,29 @@ impl Engine<'_> {
                 say(format!("Could not read: {}", silent.join(", ")));
             }
         }
-        self.look_further_back();
+        self.forget_old_videos();
         self.save()
     }
 
-    /// Some channels rarely upload. When one has nothing left, its older videos are listed.
-    fn look_further_back(&mut self) {
+    fn is_new(&self, published: Option<DateTime<Utc>>, now: DateTime<Utc>) -> bool {
+        published.is_some_and(|time| now - time < Span::days(self.config.clips.newest_days))
+    }
+
+    /// Only the latest videos are wanted. One that nobody used in time is dropped.
+    fn forget_old_videos(&mut self) {
         let now = (self.clock)();
-        if self.state.paused(DOWNLOADS, now).is_some() {
-            return;
-        }
-        let today = local_day(now, &self.config.posting);
-        let config = self.config;
-        let empty: Vec<_> = config
-            .active_channels()
-            .filter(|channel| {
-                let has_one = |video: &Video| {
-                    video.status == VideoStatus::Waiting && video.channel == channel.name
-                };
-                !self.state.videos.values().any(has_one)
-                    && !self.state.reported.contains_key(&format!("older {}", channel.id))
-            })
-            .take(2)
-            .collect();
-        for channel in empty {
-            self.state.reported.insert(format!("older {}", channel.id), today);
-            match self.studio.videos(&channel.id, true) {
-                Ok(found) => {
-                    let new = self.remember(&channel.name, found);
-                    say(format!("{}: {new} older videos added.", channel.name));
-                }
-                Err(why) => say(format!("{}: older videos not found ({why})", channel.name)),
-            }
-        }
+        let mut videos = std::mem::take(&mut self.state.videos);
+        videos.retain(|_, video| {
+            video.status != VideoStatus::Waiting || video.first || self.is_new(video.published, now)
+        });
+        self.state.videos = videos;
     }
 
     fn remember(&mut self, channel: &str, found: Vec<crate::youtube::Found>) -> usize {
-        let clips = &self.config.clips;
-        let length = clips.shortest_video_minutes * 60.0..=clips.longest_video_minutes * 60.0;
+        let now = (self.clock)();
+        let found: Vec<_> = found.into_iter().filter(|v| self.is_new(v.published, now)).collect();
         let mut new = 0;
         for video in found {
-            if video.seconds > 0.0 && !length.contains(&video.seconds) {
-                continue;
-            }
             self.state.videos.entry(video.id.clone()).or_insert_with(|| {
                 new += 1;
                 Video {
@@ -385,7 +382,6 @@ impl Engine<'_> {
                     channel: channel.to_string(),
                     url: address(&video.id),
                     published: video.published,
-                    seconds: video.seconds,
                     ..empty_video()
                 }
             });
@@ -430,19 +426,39 @@ impl Engine<'_> {
 
     // ------------------------------------------------------------ making shorts
 
-    /// How many shorts the platform with the fewest has in hand.
-    fn shortest_stock(&self) -> usize {
-        self.config.platforms().into_iter().map(|platform| self.stock(platform)).min().unwrap_or(0)
+    /// How many shorts the platform with the fewest has in hand: made in the last day, and all.
+    fn shortest_stock(&self) -> (usize, usize) {
+        let now = (self.clock)();
+        let fresh = |clip: &&Clip| now - clip.made < Span::days(1);
+        let platforms = self.config.platforms();
+        let least = |count: &dyn Fn(Platform) -> usize| {
+            platforms.iter().map(|platform| count(*platform)).min().unwrap_or(0)
+        };
+        (least(&|p| self.ready(p).filter(fresh).count()), least(&|p| self.stock(p)))
+    }
+
+    fn ready(&self, platform: Platform) -> impl Iterator<Item = &Clip> {
+        let clips = self.state.clips.iter();
+        clips.filter(move |clip| clip.wanted_on(platform) && self.file_of(clip).exists())
     }
 
     pub fn stock(&self, platform: Platform) -> usize {
-        let ready = |clip: &&Clip| clip.wanted_on(platform) && self.file_of(clip).exists();
-        self.state.clips.iter().filter(ready).count()
+        self.ready(platform).count()
     }
 
     fn make_shorts(&mut self, started: Instant) -> Result<()> {
-        let wanted = if self.config.practice { 1 } else { self.config.clips.keep_ready };
-        while self.shortest_stock() < wanted && started.elapsed() < self.time_for_making {
+        let clips = &self.config.clips;
+        let practice = self.config.practice;
+        // When the shorts of the last day are nearly used up, it is time for the
+        // latest videos: two of them, so that their shorts can take turns.
+        let lacking = |engine: &Self, wanted: usize| {
+            let (fresh, all) = engine.shortest_stock();
+            if practice { all == 0 } else { fresh < wanted || all < clips.keep_ready }
+        };
+        if !lacking(self, 2) {
+            return Ok(());
+        }
+        while lacking(self, 2 * clips.per_video) && started.elapsed() < self.time_for_making {
             let now = (self.clock)();
             let paused = self.state.paused(DOWNLOADS, now).cloned();
             let Some(id) = self.next_video(now, paused.is_some()) else {
@@ -534,8 +550,8 @@ impl Engine<'_> {
         }
     }
 
-    /// What the user asked for goes first, then brand-new videos, then the channel that has not
-    /// had a turn for the longest time.
+    /// What the user asked for goes first, then the latest videos. Among the videos of the same
+    /// day it is the turn of the channel that has waited longest.
     fn next_video(&self, now: DateTime<Utc>, only_files: bool) -> Option<String> {
         let mut last_used: BTreeMap<&str, DateTime<Utc>> = BTreeMap::new();
         for video in self.state.videos.values() {
@@ -553,20 +569,22 @@ impl Engine<'_> {
                 video.status == VideoStatus::Waiting
                     && video.not_before.is_none_or(|time| time <= now)
                     && (video.file.is_some() || !only_files)
-                    && (video.first || active.contains(video.channel.as_str()))
+                    && (video.first
+                        || active.contains(video.channel.as_str())
+                            && self.is_new(video.published, now))
             })
             .min_by_key(|(_, video)| {
-                let new = video.published.is_some_and(|time| now - time < Span::days(3));
+                let days = video.published.map(|time| (now - time).num_days());
                 let last = last_used.get(video.channel.as_str()).copied();
-                (!video.first, !new, last, Reverse(video.published))
+                (!video.first, days, last, Reverse(video.published))
             })
             .map(|(id, _)| id.clone())
     }
 
     // ------------------------------------------------------------ tidying up
 
-    /// Deletes the files of shorts that are out everywhere. A platform that has fallen far behind
-    /// loses its oldest shorts, so they do not pile up.
+    /// Deletes the files of shorts that are out everywhere. Shorts that newer ones have overtaken
+    /// until their video was too old are given up, and so are those a platform cannot keep up with.
     fn remove_finished(&mut self) {
         if self.config.practice {
             // The shorts of a practice run are there to be looked at.
@@ -577,10 +595,14 @@ impl Engine<'_> {
             let mut waiting: Vec<usize> = (0..self.state.clips.len())
                 .filter(|index| self.state.clips[*index].wanted_on(platform))
                 .collect();
-            waiting.sort_by_key(|index| Reverse(self.state.clips[*index].made));
-            for index in waiting.into_iter().skip(self.config.clips.keep_ready * 2) {
-                let post = gave_up(now, "too many shorts were waiting");
-                self.state.clips[index].posts.insert(platform, post);
+            waiting.sort_by_key(|index| self.age(&self.state.clips[*index]));
+            for (place, index) in waiting.into_iter().enumerate() {
+                let video = self.state.videos.get(&self.state.clips[index].video_id);
+                let old = video.is_some_and(|v| !v.first && !self.is_new(v.published, now));
+                if old || place >= self.config.clips.keep_ready * 3 / 2 {
+                    let post = gave_up(now, "newer shorts were ready");
+                    self.state.clips[index].posts.insert(platform, post);
+                }
             }
         }
         let platforms = self.config.platforms();
@@ -668,15 +690,13 @@ mod tests {
 
     impl Studio for FakeStudio {
         /// Every channel uploads one video a day.
-        fn videos(&self, channel: &str, older: bool) -> Result<Vec<Found>, String> {
+        fn videos(&self, channel: &str) -> Result<Vec<Found>, String> {
             let day = self.0.now.get().timestamp() / 86_400;
-            let days = if older { 15..40 } else { 0..15 };
-            Ok(days
+            Ok((0..15)
                 .map(|back| Found {
                     id: format!("{}{}", &channel[18..], day - back),
                     title: "A video".into(),
                     published: Utc.timestamp_opt((day - back) * 86_400, 0).single(),
-                    seconds: 0.0,
                 })
                 .collect())
         }
@@ -797,7 +817,7 @@ mod tests {
             assert!(twins * 10 <= ids.len(), "{twins} twins on {platform}");
         }
         assert!(test.problems.is_empty(), "{:?}", test.problems);
-        assert!(test.files() <= 2 * test.config.clips.keep_ready + 4, "{}", test.files());
+        assert!(test.files() <= 3 * test.config.clips.keep_ready, "{}", test.files());
         let channels: BTreeSet<&str> = test
             .state
             .videos
@@ -806,6 +826,29 @@ mod tests {
             .map(|v| v.channel.as_str())
             .collect();
         assert!(channels.len() >= 10, "only {channels:?}");
+    }
+
+    #[test]
+    fn every_short_is_from_a_video_of_today_or_yesterday() {
+        let mut test = Test::new("latest");
+        for _ in 0..4 * 48 {
+            test.run();
+        }
+        let first = chrono::NaiveDate::from_ymd_opt(2026, 12, 27).unwrap();
+        let posted = test.world.posted.borrow();
+        for (platform, id, at) in
+            posted.iter().filter(|p| local_day(p.2, &test.config.posting) > first)
+        {
+            let video = &test.state.videos[id.rsplit_once('-').unwrap().0];
+            let hours = (*at - video.published.unwrap()).num_hours();
+            assert!(hours < 48, "{platform} got a video that was {hours} h old");
+        }
+        // Three videos a day are needed. Very few more are downloaded in vain.
+        let downloads = test.world.downloads.get();
+        assert!(downloads <= 4 * 5, "{downloads} downloads in 4 days");
+        let limit = Span::days(test.config.clips.newest_days + 1);
+        let old = |v: &&Video| test.world.now.get() - v.published.unwrap() > limit;
+        assert!(!test.state.videos.values().any(|v| old(&v)));
     }
 
     #[test]
@@ -889,7 +932,7 @@ mod tests {
         for _ in 0..16 {
             test.run();
         }
-        let clip = test.state.clips.iter_mut().find(|clip| clip.posts.is_empty()).unwrap();
+        let clip = test.state.clips.iter_mut().rfind(|clip| clip.posts.is_empty()).unwrap();
         let id = clip.id.clone();
         let post = Post { status: PostStatus::Uploading, ..gave_up(Utc::now(), "") };
         clip.posts.insert(Platform::YouTube, post);
