@@ -1,6 +1,7 @@
 mod ai;
 mod captions;
 mod config;
+mod cookies;
 mod dashboard;
 mod engine;
 mod hindi;
@@ -69,6 +70,20 @@ enum Command {
     Status,
     /// Get a key: "youtube" or "meta" (Instagram and Facebook).
     Login { place: Place },
+    /// Look after the YouTube login of the bot on GitHub: "setup" once, then it keeps itself fresh.
+    Cookies { what: Cookies },
+}
+
+#[derive(Clone, clap::ValueEnum)]
+enum Cookies {
+    /// Sign in once in a browser window, and let this computer look after the login every hour.
+    Setup,
+    /// Send the login to GitHub now.
+    Now,
+    /// Send the login to GitHub if the bot needs a new one.
+    Watch,
+    /// Do not look after the login any more.
+    Stop,
 }
 
 #[derive(Clone, clap::ValueEnum)]
@@ -107,6 +122,13 @@ fn work() -> Result<bool> {
         }
         Command::Login { place: Place::Youtube } => login::youtube(&config).map(|()| true),
         Command::Login { place: Place::Meta } => login::meta(&config).map(|()| true),
+        Command::Cookies { what } => match what {
+            Cookies::Setup => cookies::setup(&config),
+            Cookies::Now => cookies::now(&config),
+            Cookies::Watch => cookies::watch(&config),
+            Cookies::Stop => cookies::stop(),
+        }
+        .map(|()| true),
     }
 }
 

@@ -131,6 +131,9 @@ pub struct State {
     /// A short mark of the saved YouTube login, to notice a new one. The login cannot be read from it.
     #[serde(default)]
     pub login: String,
+    /// YouTube said that this login is out of date.
+    #[serde(default)]
+    pub login_is_old: bool,
     /// How many videos in a row could not be made into shorts.
     #[serde(default)]
     pub failures: u32,

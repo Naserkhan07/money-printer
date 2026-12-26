@@ -58,6 +58,8 @@ impl Engine<'_> {
         if missing.values().any(|count| *count > 0) && self.shortest_stock().1 == 0 {
             self.problem("stock", "There are no finished shorts left to post.");
         }
+        // The computer of the user looks at this and sends a new login (see `cookies.rs`).
+        self.state.login_is_old |= self.studio.warning().is_some();
         // An old login only matters when YouTube does not work without it either.
         if self.state.failures > 0
             && let Some(warning) = self.studio.warning()
@@ -439,6 +441,7 @@ impl Engine<'_> {
             return;
         }
         self.state.login = mark;
+        self.state.login_is_old = false;
         if login.is_empty() || self.state.failures == 0 {
             return;
         }

@@ -129,8 +129,24 @@ timer* of 25 minutes. Without it the bot does not start itself.
 > tests all keys. The shorts can then be downloaded from the page of the run. While YouTube refuses the
 > downloads, give the address of any video file to test everything else.
 
+### Let your computer renew the YouTube login
+
+`YTDLP_COOKIES` goes out of date from time to time. A Windows computer with Chrome or Edge and the
+[GitHub CLI](https://cli.github.com) (`gh auth login`) can renew it on its own:
+
+```
+cargo run --release -- cookies setup
+```
+
+A browser window of its own opens. Sign in to YouTube there with a **spare** Google account and close
+the window. No password is seen or saved by the program; it only sends the cookies of youtube.com
+into the secret. From then on the computer looks once an hour, whenever it is on, whether the bot
+needs a new login, and sends one. `cookies stop` ends that, `cookies now` sends a login at once.
+
+The signed-in browser is in the folder `.money-printer` of your user folder. Treat it like a password.
+
 <details>
-<summary><b>Renewing <code>YTDLP_COOKIES</code> so that they last</b></summary>
+<summary><b>Renewing <code>YTDLP_COOKIES</code> by hand, so that they last</b></summary>
 
 <br />
 
@@ -182,6 +198,7 @@ To make shorts of a certain video, add its address to `links.txt`, or put a vide
 | `ai.rs`, `text.rs` | Whisper, choosing moments, titles, descriptions, captions |
 | `platforms/` | Posting to YouTube, Instagram and Facebook |
 | `dashboard.rs`, `report.rs`, `login.rs` | The dashboard, the overview, getting keys |
+| `cookies.rs` | Keeping the YouTube login on GitHub fresh from your own computer |
 
 `cargo test` runs all tests. They post nothing and need no internet.
 
