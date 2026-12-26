@@ -143,7 +143,7 @@ useless. This way it lasts:
 3. Export the cookies of `youtube.com` as `cookies.txt` with a browser extension
    ([yt-dlp names some](https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp)),
    and close the private window at once.
-4. Paste the content into the secret.
+4. Paste the content into the secret. The next run notices the new login and downloads again at once.
 
 </details>
 

@@ -3,6 +3,7 @@
 use std::cmp::Reverse;
 use std::collections::{BTreeMap, BTreeSet};
 use std::fs;
+use std::hash::{DefaultHasher, Hash, Hasher};
 use std::path::PathBuf;
 use std::thread;
 use std::time::{Duration, Instant};
@@ -49,6 +50,7 @@ impl Engine<'_> {
         let mut missing = self.due_now();
         self.post(&mut missing)?;
         self.find_videos()?;
+        self.notice_new_login();
         self.make_shorts(started)?;
         // Now there may be shorts for what could not be posted before.
         self.post(&mut missing)?;
@@ -425,6 +427,32 @@ impl Engine<'_> {
     }
 
     // ------------------------------------------------------------ making shorts
+
+    /// With a new YouTube login the downloads are tried again at once, not after the break that the
+    /// old one had led to.
+    fn notice_new_login(&mut self) {
+        let login = self.config.keys.youtube_cookies.trim();
+        let mut mark = DefaultHasher::new();
+        login.hash(&mut mark);
+        let mark = if login.is_empty() { String::new() } else { format!("{:016x}", mark.finish()) };
+        if mark == self.state.login {
+            return;
+        }
+        self.state.login = mark;
+        if login.is_empty() || self.state.failures == 0 {
+            return;
+        }
+        say("There is a new YouTube login. The downloads are tried again.");
+        self.state.failures = 0;
+        self.state.pauses.remove(DOWNLOADS);
+        self.state.reported.remove("login");
+        self.state.reported.remove(DOWNLOADS);
+        for video in self.state.videos.values_mut() {
+            if video.status == VideoStatus::Waiting {
+                video.not_before = None;
+            }
+        }
+    }
 
     /// How many shorts the platform with the fewest has in hand: made in the last day, and all.
     fn shortest_stock(&self) -> (usize, usize) {
@@ -884,6 +912,30 @@ mod tests {
             test.run();
         }
         assert_eq!(test.count(Platform::Instagram, 30), 12);
+    }
+
+    #[test]
+    fn a_new_login_ends_the_break_at_once() {
+        let mut test = Test::new("login");
+        test.config.keys.youtube_cookies = "old".into();
+        test.world.youtube_says.replace(Some(Trouble::Refused("not a bot".into())));
+        for _ in 0..12 {
+            test.run();
+        }
+        let now = test.world.now.get();
+        assert!(test.state.paused(DOWNLOADS, now).is_some());
+        let before = test.world.downloads.get();
+
+        // The same login again changes nothing.
+        test.run();
+        assert_eq!(test.world.downloads.get(), before);
+
+        test.config.keys.youtube_cookies = "new".into();
+        test.world.youtube_says.replace(None);
+        test.run();
+        assert!(test.world.downloads.get() > before);
+        assert!(test.files() >= 8);
+        assert!(!fs::read_to_string(test.config.state_file()).unwrap().contains("\"new\""));
     }
 
     #[test]

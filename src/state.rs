@@ -128,6 +128,9 @@ pub struct State {
     /// When the channels were last checked for new videos.
     #[serde(default)]
     pub last_check: Option<DateTime<Utc>>,
+    /// A short mark of the saved YouTube login, to notice a new one. The login cannot be read from it.
+    #[serde(default)]
+    pub login: String,
     /// How many videos in a row could not be made into shorts.
     #[serde(default)]
     pub failures: u32,
