@@ -1,13 +1,8 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
   "last_check": "2026-12-26T14:54:57.941870680Z",
-  "failures": 2,
-  "pauses": {
-    "downloads": {
-      "until": "2026-12-26T16:50:13.377424839Z",
-      "why": "Video unavailable. This content isn’t available."
-    }
-  },
+  "failures": 0,
+  "pauses": {},
   "reported": {
     "login": "2026-12-26",
     "stock": "2026-12-26"
