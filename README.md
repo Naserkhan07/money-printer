@@ -33,10 +33,10 @@ Made by the bot on its own: it chose the moments, drew the design and wrote the 
 The previews have no sound; **click a short to download it whole, with sound.**
 
 <p align="center">
-  <a href="assets/samples/liftoff.mp4?raw=true"><img src="assets/samples/liftoff.webp" alt="A short of the Artemis I launch" width="24%" /></a>
-  <a href="assets/samples/black-holes.mp4?raw=true"><img src="assets/samples/black-holes.webp" alt="A short about black holes" width="24%" /></a>
-  <a href="assets/samples/rocket-size.mp4?raw=true"><img src="assets/samples/rocket-size.webp" alt="A short that compares the Moon rocket with elephants" width="24%" /></a>
-  <a href="assets/samples/splashdown.mp4?raw=true"><img src="assets/samples/splashdown.webp" alt="A short of the return of the Orion capsule" width="24%" /></a>
+  <a href="assets/samples/liftoff.mp4?raw=true"><img src="assets/samples/liftoff.webp" alt="A short of the Artemis I launch" width="23%" /></a>
+  <a href="assets/samples/black-holes.mp4?raw=true"><img src="assets/samples/black-holes.webp" alt="A short about black holes" width="23%" /></a>
+  <a href="assets/samples/rocket-size.mp4?raw=true"><img src="assets/samples/rocket-size.webp" alt="A short that compares the Moon rocket with elephants" width="23%" /></a>
+  <a href="assets/samples/splashdown.mp4?raw=true"><img src="assets/samples/splashdown.webp" alt="A short of the return of the Orion capsule" width="23%" /></a>
 </p>
 
 <sub>Liftoff, black holes, 450 elephants and splashdown. Footage: NASA, which does not endorse this project. Credits for single pictures are shown in the videos.</sub>
