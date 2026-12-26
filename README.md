@@ -103,7 +103,7 @@ shorts per day, times, length, colors.
 
 ## Set it up on GitHub
 
-The workflow [`autopilot.yml`](.github/workflows/autopilot.yml) runs twice an hour. It needs these
+The workflow [`autopilot.yml`](.github/workflows/autopilot.yml) runs about twice an hour. It needs these
 [repository secrets](https://github.com/Naserkhan07/money-printer/settings/secrets/actions):
 
 | Secret | What it is |
@@ -116,6 +116,10 @@ The workflow [`autopilot.yml`](.github/workflows/autopilot.yml) runs twice an ho
 | `YTDLP_COOKIES` | Content of a `cookies.txt` of a signed-in YouTube account. YouTube often refuses GitHub's computers without it, and it has to be exported again when it is out of date |
 
 Under *Settings → Actions → General → Workflow permissions*, choose *Read and write permissions*.
+
+GitHub's own timer starts only a few runs a day, so every run starts the next one after a break. For
+the break, create an environment called `pause` under *Settings → Environments* and give it a *wait
+timer* of 25 minutes. Without it the bot does not start itself.
 
 > [!TIP]
 > **Try it without posting:** *Actions → Money Printer → Run workflow*, and tick *Practice*. That also

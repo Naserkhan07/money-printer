@@ -1,8 +1,10 @@
 name: Money Printer
+run-name: ${{ inputs.practice && 'Practice' || 'Money Printer' }}
 
 on:
   schedule:
-    # Twice an hour. GitHub often starts late or skips a time; the next run makes up for it.
+    # GitHub starts only about 3 of these a day (counted over 38 days), far too few. So every run
+    # starts the next one itself, see the job "next". The timer only gets things going again.
     - cron: '7,37 * * * *'
   push:
     branches: [main]
@@ -20,14 +22,9 @@ on:
         description: 'Practice only: address of a video file (https), to test without YouTube'
         type: string
 
-# Never two at the same time, or shorts would be posted twice.
-concurrency:
-  group: money-printer-pipeline${{ inputs.practice && '-practice' || '' }}
-  cancel-in-progress: false
-
 permissions:
   contents: write # save state/state.json, and lend Instagram a video through a release
-  actions: write # delete old copies of the finished shorts
+  actions: write # delete old copies of the finished shorts, and start the next run
 
 env:
   GH_TOKEN: ${{ github.token }}
@@ -36,6 +33,10 @@ jobs:
   round:
     runs-on: ubuntu-24.04
     timeout-minutes: 70
+    # Never two at the same time, or shorts would be posted twice.
+    concurrency:
+      group: money-printer-pipeline${{ inputs.practice && '-practice' || '' }}
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v7
         with:
@@ -153,3 +154,37 @@ jobs:
           path: work/practice/clips/
           retention-days: 3
           if-no-files-found: ignore
+
+  # Starts the next run after a break. The break is the wait timer of the environment "pause"
+  # (25 minutes); no computer is kept busy meanwhile.
+  next:
+    needs: round
+    if: ${{ !cancelled() && !inputs.practice && github.ref_name == 'main' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    environment:
+      name: pause
+      deployment: false
+    env:
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Start the next run
+        run: |
+          minutes=$(gh api "repos/$GH_REPO/environments/pause" \
+            --jq '[.protection_rules[] | select(.type == "wait_timer") | .wait_timer] | max // 0') || minutes=0
+          if [ "$minutes" -lt 10 ]; then
+            echo "::warning::The environment 'pause' has no wait timer of at least 10 minutes. Without a break the bot does not start itself."
+            exit 0
+          fi
+          if [ "$(gh api "repos/$GH_REPO/actions/workflows/autopilot.yml" --jq .state)" != active ]; then
+            echo "The workflow is switched off, so nothing is started."
+            exit 0
+          fi
+          # Only the newest run goes on, so there are never two chains.
+          newest=$(gh run list --workflow autopilot.yml --limit 30 --json databaseId,displayTitle \
+            --jq 'map(select(.displayTitle != "Practice")) | max_by(.databaseId) | .databaseId')
+          if [ "$newest" != "$GITHUB_RUN_ID" ]; then
+            echo "Run $newest is newer and starts the next one."
+            exit 0
+          fi
+          gh workflow run autopilot.yml --ref "$GITHUB_REF_NAME"
