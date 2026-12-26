@@ -1,8 +1,13 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
   "last_check": "2026-12-26T16:03:51.814762050Z",
-  "failures": 0,
-  "pauses": {},
+  "failures": 1,
+  "pauses": {
+    "downloads": {
+      "until": "2026-12-26T17:08:52.044317209Z",
+      "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
+    }
+  },
   "reported": {
     "login": "2026-12-26",
     "stock": "2026-12-26"
@@ -77,7 +82,23 @@
       "instagram_caption": "It’s bigger than a football field and made of wood! 🪵✈️ Josh gets to sit in Howard Hughes' pilot's chair on the legendary Spruce Goose. Would you dare to fly the largest propeller-driven plane ever built?\n\nCredit: DiscoveryChannelInd\n\n#aviation #history #contentcreator #smallcreator #smallcreatorindia",
       "facebook_caption": "Inside the Spruce Goose: The World's Largest Wooden Plane\n\nJosh joins aviation expert Bud Vardy aboard the Spruce Goose to explore its massive 320-foot wingspan. Discover why this record-breaking seaplane is made of wood and sit in Howard Hughes' original pilot's chair.\n\nCredit: DiscoveryChannelInd\n\n#aviation #history #contentcreator #smallcreator #smallcreatorindia",
       "made": "2026-12-26T16:11:45.851544713Z",
-      "posts": {}
+      "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-26T16:37:27.392540585Z",
+          "url": "https://www.youtube.com/shorts/oG6_wQrQ-og"
+        },
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-26T16:38:36.227255787Z",
+          "url": "https://www.instagram.com/reel/DhazO1DTmHX/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-26T16:42:38.713675668Z",
+          "url": "https://www.facebook.com/reel/1936723534160068/"
+        }
+      }
     },
     {
       "id": "ausVIMcpl1Y-4",
@@ -90,7 +111,23 @@
       "instagram_caption": "That shockwave was felt from 40 feet away! 🚨 If you were standing right on top of that helmet, you'd be dead. Join the team as they navigate the deadly dangers of the Yamashita treasure hunt in the Philippines.\n\nCredit: DiscoveryChannelInd\n\n#treasure #discovery #growingcreator #reelsinstagram #instagood",
       "facebook_caption": "Expedition Unknown: The Deadly Danger of Yamashita's Treasure Hunt\n\nIn this clip from Expedition Unknown, the team experiences a powerful shockwave while searching for Yamashita's treasure. They discuss the lethal risks of unexploded ordnance and head to the Alaminos coast to investigate new leads on the buried gold.\n\nCredit: DiscoveryChannelInd\n\n#treasure #discovery #growingcreator #reelsinstagram #instagood",
       "made": "2026-12-26T16:11:46.243071371Z",
-      "posts": {}
+      "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-26T16:38:11.657248651Z",
+          "url": "https://www.youtube.com/shorts/hyGkg6c5Yn0"
+        },
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-26T16:40:54.520355624Z",
+          "url": "https://www.instagram.com/reel/Dhazf4SzUQO/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-26T16:44:15.842509459Z",
+          "url": "https://www.facebook.com/reel/1232601415764224/"
+        }
+      }
     },
     {
       "id": "nH02HGeAa-o-1",
@@ -161,7 +198,23 @@
       "instagram_caption": "I never thought anyone would actually watch my channel. 🤯 Back in 2020, I just combined my NYC roots with my love for chess and called it a day. Now people recognize me on the street! What a time to be alive. ♟️\n\nCredit: GothamChess\n\n#chess #gothamchess #instagramreels #reels #reelitfeelit",
       "facebook_caption": "Why I Named My Channel Gotham Chess | The Origin Story\n\nGothamChess reveals the humble origin of his channel name. He explains that in 2020, he simply combined his New York roots with his love for chess, never expecting anyone to watch. Now, he shares how the name has become so recognizable that he is recognized by fans on the street.\n\nCredit: GothamChess\n\n#chess #gothamchess #instagramreels #reels #reelitfeelit",
       "made": "2026-12-26T16:19:15.389965473Z",
-      "posts": {}
+      "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-26T16:37:49.978827628Z",
+          "url": "https://www.youtube.com/shorts/k-ElV3mOnIo"
+        },
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-26T16:39:42.422351277Z",
+          "url": "https://www.instagram.com/reel/DhazXB_TpJ4/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-26T16:43:28.285508065Z",
+          "url": "https://www.facebook.com/reel/1177828167979728/"
+        }
+      }
     },
     {
       "id": "nH02HGeAa-o-4",
@@ -174,7 +227,23 @@
       "instagram_caption": "A 12-year-old beating his 30-year-old brother-in-law at chess? That’s the beauty of the game. 🏆 Chess brings all generations together. Thank you for being part of this journey. Merry Christmas! ❤️♟️\n\nCredit: GothamChess\n\n#chess #gothamchess #reelsvideo #trendingreels #foryou",
       "facebook_caption": "GothamChess Shares Heartwarming Fan Message About Chess Family\n\nLevy Rozman reads a touching DM from a fan whose 12-year-old brother-in-law played chess with him. He reflects on how chess connects generations and thanks his community for supporting him through a busy year.\n\nCredit: GothamChess\n\n#chess #gothamchess #reelsvideo #trendingreels #foryou",
       "made": "2026-12-26T16:19:15.877508551Z",
-      "posts": {}
+      "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-26T16:38:33.930108359Z",
+          "url": "https://www.youtube.com/shorts/LgVCyOI2G5w"
+        },
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-26T16:41:48.223592089Z",
+          "url": "https://www.instagram.com/reel/DhazmVpTOcz/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-26T16:45:06.361110402Z",
+          "url": "https://www.facebook.com/reel/2238659943725988/"
+        }
+      }
     },
     {
       "id": "5Enqxu5CYn0-1",
@@ -226,6 +295,58 @@
       "instagram_caption": "When your neighbors are a little too curious! 😂 Watch the chaos unfold in this classic Ajeeb Mohalla moment. Who is the real thief here?\n\nCredit: Warangal Diaries\n\n#hyderabadi #comedy #instagramgrowth #reelsgrowth #reelstips",
       "facebook_caption": "AJEEB MOHALLA: The Ultimate Hyderabadi Comedy Skit\n\nA hilarious 28-second clip from Warangal Diaries featuring the chaotic and funny interactions of the 'Ajeeb Mohalla' characters. Watch as the neighbors get into a comedic scuffle over clothes and money in this authentic Telugu comedy sketch.\n\nCredit: Warangal Diaries\n\n#hyderabadi #comedy #instagramgrowth #reelsgrowth #reelstips",
       "made": "2026-12-26T16:22:34.786665048Z",
+      "posts": {}
+    },
+    {
+      "id": "OZahxEpKnqE-1",
+      "video_id": "OZahxEpKnqE",
+      "channel": "IShowSpeed",
+      "number": 1,
+      "seconds": 60.0,
+      "title": "IShowSpeed Joins BTS Rehearsals in Singapore #Shorts",
+      "youtube_description": "IShowSpeed arrives in Singapore after a six-hour flight, expressing extreme excitement about joining BTS for a special show. The clip captures his arrival at the rehearsal site, his interactions with the team, and his anticipation for the upcoming performance.\n\nSource: I JOINED BTS! — IShowSpeed\nhttps://www.youtube.com/watch?v=OZahxEpKnqE\n\n#Shorts",
+      "instagram_caption": "The wait is over! IShowSpeed lands in Singapore and heads straight to rehearsals to join BTS for a massive show. Watch his reaction as he prepares to link up with the group. Who else is hyped for this?\n\nCredit: IShowSpeed\n\n#ishowspeed #bts #growoninstagram #viral #viralllllllllllllllllllll",
+      "facebook_caption": "IShowSpeed Joins BTS Rehearsals in Singapore\n\nIShowSpeed arrives in Singapore after a six-hour flight, expressing extreme excitement about joining BTS for a special show. The clip captures his arrival at the rehearsal site, his interactions with the team, and his anticipation for the upcoming performance.\n\nCredit: IShowSpeed\n\n#ishowspeed #bts #growoninstagram #viral #viralllllllllllllllllllll",
+      "made": "2026-12-26T16:48:49.752447974Z",
+      "posts": {}
+    },
+    {
+      "id": "OZahxEpKnqE-2",
+      "video_id": "OZahxEpKnqE",
+      "channel": "IShowSpeed",
+      "number": 2,
+      "seconds": 22.0,
+      "title": "IShowSpeed Plans BTS Reveal: Mask Off & Backflip #Shorts",
+      "youtube_description": "IShowSpeed outlines his choreography for a BTS-themed reveal, detailing the specific steps to remove a mask at a marked spot and perform a backflip before running to the center of the stage.\n\nSource: I JOINED BTS! — IShowSpeed\nhttps://www.youtube.com/watch?v=OZahxEpKnqE\n\n#Shorts",
+      "instagram_caption": "The plan is set! 🎭 IShowSpeed breaks down the exact moves for the big reveal: hit the green mark, mask off, backflip, and run to the center. Who is ready for this moment? 🤸‍♂️\n\nCredit: IShowSpeed\n\n#ishowspeed #bts #trending #explorepage #fyp",
+      "facebook_caption": "IShowSpeed Plans BTS Reveal: Mask Off & Backflip\n\nIShowSpeed outlines his choreography for a BTS-themed reveal, detailing the specific steps to remove a mask at a marked spot and perform a backflip before running to the center of the stage.\n\nCredit: IShowSpeed\n\n#ishowspeed #bts #trending #explorepage #fyp",
+      "made": "2026-12-26T16:48:50.098846481Z",
+      "posts": {}
+    },
+    {
+      "id": "OZahxEpKnqE-3",
+      "video_id": "OZahxEpKnqE",
+      "channel": "IShowSpeed",
+      "number": 3,
+      "seconds": 20.0,
+      "title": "IShowSpeed Joins BTS for FNS Performance #Shorts",
+      "youtube_description": "IShowSpeed shares his excitement during a BTS fitting session, expressing his joy at becoming a K-pop star. He announces he will be opening the show with the group on FNS, asking fans for hugs and support.\n\nSource: I JOINED BTS! — IShowSpeed\nhttps://www.youtube.com/watch?v=OZahxEpKnqE\n\n#Shorts",
+      "instagram_caption": "I’m actually doing this! 🇰🇷 IShowSpeed is opening the show with BTS on FNS. From the fitting to the stage, this dream is coming true. Who is ready to see Speed in action?\n\nCredit: IShowSpeed\n\n#bts #kpop #creator #contentcreator #smallcreator",
+      "facebook_caption": "IShowSpeed Joins BTS for FNS Performance\n\nIShowSpeed shares his excitement during a BTS fitting session, expressing his joy at becoming a K-pop star. He announces he will be opening the show with the group on FNS, asking fans for hugs and support.\n\nCredit: IShowSpeed\n\n#bts #kpop #creator #contentcreator #smallcreator",
+      "made": "2026-12-26T16:48:50.470460282Z",
+      "posts": {}
+    },
+    {
+      "id": "OZahxEpKnqE-4",
+      "video_id": "OZahxEpKnqE",
+      "channel": "IShowSpeed",
+      "number": 4,
+      "seconds": 60.0,
+      "title": "IShowSpeed Performs Drum Solo with BTS #Shorts",
+      "youtube_description": "IShowSpeed shares a behind-the-scenes moment performing a drum solo alongside BTS. The clip captures the energetic atmosphere and his excitement after completing the performance.\n\nSource: I JOINED BTS! — IShowSpeed\nhttps://www.youtube.com/watch?v=OZahxEpKnqE\n\n#Shorts",
+      "instagram_caption": "Drumming with the legends! 🥁🔥 Check out this exclusive moment from my performance with BTS. Who else is ready for more music?\n\nCredit: IShowSpeed\n\n#bts #drums #smallcreatorindia #growingcreator #reelsinstagram",
+      "facebook_caption": "IShowSpeed Performs Drum Solo with BTS\n\nIShowSpeed shares a behind-the-scenes moment performing a drum solo alongside BTS. The clip captures the energetic atmosphere and his excitement after completing the performance.\n\nCredit: IShowSpeed\n\n#bts #drums #smallcreatorindia #growingcreator #reelsinstagram",
+      "made": "2026-12-26T16:48:50.779820635Z",
       "posts": {}
     }
   ],
@@ -1523,7 +1644,9 @@
       "url": "https://www.youtube.com/watch?v=CFoPXeX6hyI",
       "published": "2026-12-25T20:30:14Z",
       "seconds": 0.0,
-      "status": "waiting"
+      "status": "waiting",
+      "not_before": "2026-12-27T04:48:52.044317209Z",
+      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "CJPnWAbSXGk": {
       "title": "GTA 6 Mission #45 - Car Service (Chapter 3) [Full Walkthrough - PS5 4K]",
@@ -2662,7 +2785,8 @@
       "url": "https://www.youtube.com/watch?v=OZahxEpKnqE",
       "published": "2026-12-24T00:00:07Z",
       "seconds": 0.0,
-      "status": "waiting"
+      "status": "used",
+      "used": "2026-12-26T16:48:50.788280408Z"
     },
     "OgUs1yxnjVM": {
       "title": "Stealing the Purple McLaren Senna in GTA 6",
