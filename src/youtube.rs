@@ -14,6 +14,7 @@ use crate::captions::{Line, Transcript, Word};
 use crate::config::Config;
 use crate::hindi::to_roman;
 use crate::tools::{answer, run, say, shorten, text_at, web};
+use crate::vault;
 
 #[derive(Debug, Clone, PartialEq)]
 pub struct Found {
@@ -115,13 +116,21 @@ pub struct YtDlp<'a> {
     config: &'a Config,
     /// Which copy of yt-dlp to start with; moves on when one is broken.
     copy: Cell<usize>,
-    /// Set when YouTube says the saved login is out of date. It is not used again in this run.
-    pub login_is_old: Cell<bool>,
+    /// The login that GitHub renewed itself, then the one of the user.
+    logins: Vec<String>,
+    /// How many of them are out of date, says YouTube. They are not used again in this run.
+    old_logins: Cell<usize>,
 }
 
 impl<'a> YtDlp<'a> {
     pub fn new(config: &'a Config) -> Self {
-        Self { config, copy: Cell::new(0), login_is_old: Cell::new(false) }
+        let logins = vault::load(config)
+            .map(|login| login.cookies)
+            .into_iter()
+            .chain([config.keys.youtube_cookies.clone()])
+            .filter(|login| !login.trim().is_empty())
+            .collect();
+        Self { config, copy: Cell::new(0), logins, old_logins: Cell::new(0) }
     }
 
     /// Downloads a video in up to 1080p into `folder`.
@@ -208,12 +217,24 @@ impl<'a> YtDlp<'a> {
         Ok(read_subtitles(&serde_json::from_str(&text).unwrap_or_default()))
     }
 
-    /// Runs yt-dlp. When this copy of it does not work, the next one gets its turn.
+    /// None of the logins works any more.
+    pub fn login_is_old(&self) -> bool {
+        !self.logins.is_empty() && self.old_logins.get() == self.logins.len()
+    }
+
+    /// Runs yt-dlp. When this copy of it does not work, the next one gets its turn, and when a
+    /// login is out of date, the next login.
     fn call(&self, arguments: &[&str], limit: u64) -> Result<String, Trouble> {
         let copies = &self.config.tools.yt_dlp;
         loop {
             let copy = self.copy.get();
+            let login = self.old_logins.get();
             let result = self.call_copy(&copies[copy], arguments, limit);
+            let another = login < self.old_logins.get() && !self.login_is_old();
+            if another && result.is_err() {
+                say("  The login that GitHub renewed is out of date, trying the one of the user.");
+                continue;
+            }
             match result {
                 Err((trouble, true)) if copy + 1 < copies.len() => {
                     say(format!(
@@ -243,11 +264,10 @@ impl<'a> YtDlp<'a> {
         }
         // yt-dlp writes into the file it is given, so it gets a copy.
         let cookies = self.config.work().join("cookies.txt");
-        let signed_in =
-            !self.config.keys.youtube_cookies.trim().is_empty() && !self.login_is_old.get();
-        if signed_in {
+        let login = self.logins.get(self.old_logins.get());
+        if let Some(login) = login {
             fs::create_dir_all(self.config.work())
-                .and_then(|()| fs::write(&cookies, &self.config.keys.youtube_cookies))
+                .and_then(|()| fs::write(&cookies, login))
                 .map_err(|error| failed(error.to_string()))?;
             command.arg("--cookies").arg(&cookies);
         }
@@ -256,8 +276,8 @@ impl<'a> YtDlp<'a> {
         let _ = fs::remove_file(&cookies);
         let done = result.map_err(|error| (Trouble::Failed(format!("{error:#}")), true))?;
 
-        if signed_in && done.err.contains("cookies are no longer valid") {
-            self.login_is_old.set(true);
+        if login.is_some() && done.err.contains("cookies are no longer valid") {
+            self.old_logins.set(self.old_logins.get() + 1);
         }
         if done.ok {
             return Ok(done.out);
@@ -437,5 +457,40 @@ mod tests {
         assert_eq!(words, [("hello", 0.0, 0.4), ("there", 0.4, 1.4), ("friend", 1.5, 2.5)]);
         assert_eq!(transcript.lines.len(), 2);
         assert_eq!(transcript.lines[0].end, 1.2);
+    }
+
+    /// Only where a script can stand in for yt-dlp.
+    #[test]
+    #[cfg(unix)]
+    fn when_the_renewed_login_is_out_of_date_the_one_of_the_user_takes_over() {
+        use std::os::unix::fs::PermissionsExt;
+
+        let root = std::env::temp_dir().join(format!("mp-logins-{}", std::process::id()));
+        fs::create_dir_all(&root).unwrap();
+        let program = root.join("yt-dlp");
+        let script = "#!/bin/sh\nwhile [ \"$1\" != --cookies ]; do shift; done\n\
+            if grep -q old \"$2\"; then\n\
+            echo 'WARNING: The provided YouTube account cookies are no longer valid.' >&2\n\
+            echo 'ERROR: Sign in to confirm you are not a bot' >&2; exit 1; fi\ncat \"$2\"\n";
+        fs::write(&program, script).unwrap();
+        fs::set_permissions(&program, fs::Permissions::from_mode(0o755)).unwrap();
+        let mut config = Config::parse(&root, include_str!("../channels.toml")).unwrap();
+        config.tools.yt_dlp = vec![program.to_string_lossy().into_owned()];
+        config.keys.youtube_cookies = "of the user".into();
+        let renewed = |cookies: &str| {
+            let login = vault::Login { renewed: Utc::now(), cookies: cookies.into() };
+            vault::save(&config, &login).unwrap();
+            YtDlp::new(&config)
+        };
+
+        assert_eq!(renewed("fresh").call(&[], 9).unwrap(), "fresh");
+        let yt_dlp = renewed("old");
+        assert_eq!(yt_dlp.call(&[], 9).unwrap(), "of the user");
+        assert!(!yt_dlp.login_is_old());
+        config.keys.youtube_cookies = "old too".into();
+        let yt_dlp = YtDlp::new(&config);
+        assert!(yt_dlp.call(&[], 9).is_err());
+        assert!(yt_dlp.login_is_old());
+        fs::remove_dir_all(root).unwrap();
     }
 }

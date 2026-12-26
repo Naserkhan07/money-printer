@@ -8,14 +8,17 @@ repository = "https://github.com/Naserkhan07/money-printer"
 
 [dependencies]
 anyhow = "1"
+chacha20poly1305 = "0.11"
 chrono = { version = "0.4", features = ["serde"] }
 chrono-tz = { version = "0.10", features = ["serde"] }
 clap = { version = "4", features = ["derive"] }
 dotenvy = "0.15"
+getrandom = "0.3"
 regex = "1"
 rpassword = "7"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
+sha2 = "0.11"
 tiny_http = "0.12"
 toml = "1"
 tungstenite = "0.28"

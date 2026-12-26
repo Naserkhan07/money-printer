@@ -15,6 +15,7 @@ mod studio;
 mod subtitles;
 mod text;
 mod tools;
+mod vault;
 mod youtube;
 
 use std::fs::{self, File};
@@ -84,6 +85,8 @@ enum Cookies {
     Watch,
     /// Do not look after the login any more.
     Stop,
+    /// For the workflow on GitHub: keep the login fresh without a computer of the user.
+    Renew,
 }
 
 #[derive(Clone, clap::ValueEnum)]
@@ -127,6 +130,7 @@ fn work() -> Result<bool> {
             Cookies::Now => cookies::now(&config),
             Cookies::Watch => cookies::watch(&config),
             Cookies::Stop => cookies::stop(),
+            Cookies::Renew => cookies::renew(&config),
         }
         .map(|()| true),
     }

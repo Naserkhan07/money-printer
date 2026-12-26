@@ -79,6 +79,33 @@ jobs:
           key: shorts-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: shorts-
 
+      # The bot keeps its YouTube login fresh itself. Others can read this storage, so the login in
+      # it is locked with the secret YTDLP_COOKIES.
+      - name: Get the renewed YouTube login
+        uses: actions/cache/restore@v6
+        with:
+          path: work/login
+          key: login-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: login-
+
+      - name: Keep the YouTube login fresh
+        id: login
+        if: ${{ !inputs.practice }}
+        timeout-minutes: 5
+        continue-on-error: true
+        env:
+          YTDLP_COOKIES: ${{ secrets.YTDLP_COOKIES }}
+        run: ./money-printer cookies renew
+
+      - name: Save the renewed YouTube login
+        id: keep-login
+        if: steps.login.outputs.renewed == 'true'
+        continue-on-error: true
+        uses: actions/cache/save@v6
+        with:
+          path: work/login
+          key: login-${{ github.run_id }}-${{ github.run_attempt }}
+
       - name: Run
         timeout-minutes: 50
         env:
@@ -144,6 +171,13 @@ jobs:
         run: |
           gh cache list --key shorts- --limit 100 --json key,id \
             --jq '.[] | select(.key != "shorts-${{ github.run_id }}-${{ github.run_attempt }}") | .id' |
+            xargs -r -n1 gh cache delete || true
+
+      - name: Delete older copies of the renewed login
+        if: ${{ !cancelled() && steps.keep-login.outcome == 'success' }}
+        run: |
+          gh cache list --key login- --limit 100 --json key,id \
+            --jq '.[] | select(.key != "login-${{ github.run_id }}-${{ github.run_attempt }}") | .id' |
             xargs -r -n1 gh cache delete || true
 
       - name: Offer the practice shorts for download

@@ -116,7 +116,7 @@ The workflow [`autopilot.yml`](.github/workflows/autopilot.yml) runs about twice
 | `FACEBOOK_ACCESS_TOKEN` | The same key |
 | `GROQ_API_KEY` | From the [Groq console](https://console.groq.com/): subtitles and texts |
 | `GEMINI_API_KEY` | Optional, from [Google AI Studio](https://aistudio.google.com/app/api-keys): choosing the best moments |
-| `YTDLP_COOKIES` | Content of a `cookies.txt` of a signed-in YouTube account. YouTube often refuses GitHub's computers without it, and it has to be exported again when it is out of date |
+| `YTDLP_COOKIES` | Content of a `cookies.txt` of a signed-in YouTube account. YouTube often refuses GitHub's computers without it. The bot keeps it fresh itself, see below |
 
 Under *Settings → Actions → General → Workflow permissions*, choose *Read and write permissions*.
 
@@ -129,10 +129,15 @@ timer* of 25 minutes. Without it the bot does not start itself.
 > tests all keys. The shorts can then be downloaded from the page of the run. While YouTube refuses the
 > downloads, give the address of any video file to test everything else.
 
-### Let your computer renew the YouTube login
+### The YouTube login keeps itself fresh
 
-`YTDLP_COOKIES` goes out of date from time to time. A Windows computer with Chrome or Edge and the
-[GitHub CLI](https://cli.github.com) (`gh auth login`) can renew it on its own:
+Every three hours the bot opens YouTube with the login in a browser **on GitHub** and keeps the
+cookies that YouTube renews. Your computer can stay off. The renewed login is stored locked: only the
+secret `YTDLP_COOKIES` opens it.
+
+YouTube can still end a login, for example when it finds the sign-in suspicious. Then a new one is
+needed. A Windows computer with Chrome or Edge and the [GitHub CLI](https://cli.github.com)
+(`gh auth login`) can send it:
 
 ```
 cargo run --release -- cookies setup
@@ -141,7 +146,8 @@ cargo run --release -- cookies setup
 A browser window of its own opens. Sign in to YouTube there with a **spare** Google account and close
 the window. No password is seen or saved by the program; it only sends the cookies of youtube.com
 into the secret. From then on the computer looks once an hour, whenever it is on, whether the bot
-needs a new login, and sends one. `cookies stop` ends that, `cookies now` sends a login at once.
+needs a new login, and sends one. `cookies stop` ends that, `cookies now` sends a login at once. When
+the browser window itself has been signed out, run `cookies setup` again.
 
 The signed-in browser is in the folder `.money-printer` of your user folder. Treat it like a password.
 
@@ -198,7 +204,7 @@ To make shorts of a certain video, add its address to `links.txt`, or put a vide
 | `ai.rs`, `text.rs` | Whisper, choosing moments, titles, descriptions, captions |
 | `platforms/` | Posting to YouTube, Instagram and Facebook |
 | `dashboard.rs`, `report.rs`, `login.rs` | The dashboard, the overview, getting keys |
-| `cookies.rs` | Keeping the YouTube login on GitHub fresh from your own computer |
+| `cookies.rs`, `vault.rs` | Keeping the YouTube login fresh, and storing it locked |
 
 `cargo test` runs all tests. They post nothing and need no internet.
 

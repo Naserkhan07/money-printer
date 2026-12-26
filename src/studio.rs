@@ -158,9 +158,10 @@ impl Studio for RealStudio<'_> {
     }
 
     fn warning(&self) -> Option<String> {
-        self.yt_dlp.login_is_old.get().then(|| {
-            "The saved YouTube login (YTDLP_COOKIES) is out of date. Export it again and replace \
-             the secret, or YouTube may refuse the downloads."
+        self.yt_dlp.login_is_old().then(|| {
+            "YouTube has ended the login (YTDLP_COOKIES), and may refuse the downloads now. Your \
+             computer sends a new one when it is on. If it does not, sign in again with: \
+             money-printer cookies setup"
                 .to_string()
         })
     }
