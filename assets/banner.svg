@@ -58,12 +58,12 @@
   <g transform="translate(60, 42)">
     <rect width="230" height="30" rx="15" fill="#1E293B" stroke="#475569" stroke-width="1" />
     <circle cx="16" cy="15" r="5" fill="#10B981" />
-    <text x="32" y="20" class="badge-text" fill="#10B981" font-size="12">AUTONOMOUS ENGINE v2.0</text>
+    <text x="32" y="20" class="badge-text" fill="#10B981" font-size="12">WRITTEN IN RUST</text>
   </g>
 
   <!-- Main Title -->
   <text x="60" y="132" class="title">💸 MONEY PRINTER</text>
-  <text x="60" y="172" class="subtitle">Autonomous 60-Second Short &amp; Reel Producer • AI-Clipped • Split-Screen • Auto-Publishing</text>
+  <text x="60" y="172" class="subtitle">Autonomous 60-Second Short &amp; Reel Producer • AI-Clipped • Subtitled • Auto-Publishing</text>
 
   <!-- Feature Cards Grid (Bottom) -->
   <!-- Card 1: 18 Monitored Creators -->
@@ -90,10 +90,10 @@
   <g transform="translate(610, 220)" filter="url(#cardShadow)">
     <rect width="250" height="110" rx="12" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2" />
     <rect x="18" y="18" width="36" height="36" rx="8" fill="#10B981" opacity="0.15" />
-    <text x="36" y="42" font-family="Arial" font-size="20" text-anchor="middle" fill="#10B981">🎮</text>
-    <text x="66" y="36" class="card-title">Split-Screen Compositor</text>
+    <text x="36" y="42" font-family="Arial" font-size="20" text-anchor="middle" fill="#10B981">🎬</text>
+    <text x="66" y="36" class="card-title">Translucent Design</text>
     <text x="66" y="52" class="card-desc">1080×1920 60s Canvas</text>
-    <text x="20" y="90" class="card-desc" font-size="12">GTA 5, Minecraft &amp; Subway Surfers</text>
+    <text x="20" y="90" class="card-desc" font-size="12">Blurred background &amp; subtitles</text>
   </g>
 
   <!-- Card 4: Simultaneous Broadcasting -->
@@ -102,7 +102,7 @@
     <rect x="18" y="18" width="36" height="36" rx="8" fill="#3B82F6" opacity="0.15" />
     <text x="36" y="42" font-family="Arial" font-size="20" text-anchor="middle" fill="#3B82F6">🚀</text>
     <text x="66" y="36" class="card-title">Triple Broadcast</text>
-    <text x="66" y="52" class="card-desc">Zero Disk Accumulation</text>
+    <text x="66" y="52" class="card-desc">10+ shorts a day on each</text>
     <text x="20" y="90" class="card-desc" font-size="12">YouTube, Instagram, Facebook</text>
   </g>
 </svg>

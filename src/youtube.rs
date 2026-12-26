@@ -1,0 +1,417 @@
+//! Reading from YouTube: what is new on a channel, and downloading videos with yt-dlp.
+
+use std::cell::Cell;
+use std::fs;
+use std::path::{Path, PathBuf};
+use std::process::Command;
+use std::time::Duration;
+
+use chrono::{DateTime, Utc};
+use regex::Regex;
+use serde_json::Value;
+
+use crate::captions::{Line, Transcript, Word};
+use crate::config::Config;
+use crate::hindi::to_roman;
+use crate::tools::{answer, run, say, shorten, text_at, web};
+
+#[derive(Debug, Clone, PartialEq)]
+pub struct Found {
+    pub id: String,
+    pub title: String,
+    pub published: Option<DateTime<Utc>>,
+    /// 0 when it is not known.
+    pub seconds: f64,
+}
+
+/// Why a video could not be had.
+#[derive(Debug, Clone, PartialEq)]
+pub enum Trouble {
+    /// YouTube does not let this computer download at the moment.
+    Refused(String),
+    /// This video will never work: private, only for members, too long…
+    Unusable(String),
+    /// Something else; it may work later.
+    Failed(String),
+}
+
+impl Trouble {
+    pub fn why(&self) -> &str {
+        match self {
+            Trouble::Refused(why) | Trouble::Unusable(why) | Trouble::Failed(why) => why,
+        }
+    }
+}
+
+pub struct Video {
+    pub file: PathBuf,
+    pub title: String,
+    pub channel: String,
+}
+
+pub fn address(id: &str) -> String {
+    format!("https://www.youtube.com/watch?v={id}")
+}
+
+/// The video id in any kind of YouTube address.
+pub fn id_in(address: &str) -> Option<String> {
+    let pattern = r"^(?:https?://)?(?:www\.|m\.|music\.)?(?:youtube\.com/(?:watch\?(?:[^#\s]*&)?v=|shorts/|live/|embed/)|youtu\.be/)([\w-]{11})(?:[?&#/].*)?$";
+    Some(Regex::new(pattern).unwrap().captures(address.trim())?[1].to_string())
+}
+
+/// Every channel has a list of its long videos only, without Shorts and live streams.
+fn long_videos_of(channel: &str) -> String {
+    format!("UULF{}", &channel[2..])
+}
+
+/// The newest long videos of a channel (up to 15). Needs no key and no login.
+pub fn newest(channel: &str) -> Result<Vec<Found>, String> {
+    let agent = web(Duration::from_secs(30));
+    let answer = answer(
+        agent
+            .get("https://www.youtube.com/feeds/videos.xml")
+            .query("playlist_id", long_videos_of(channel))
+            .call(),
+    )?;
+    if !answer.ok() {
+        return Err(format!("YouTube answered {}", answer.status));
+    }
+    Ok(read_feed(&answer.text))
+}
+
+fn read_feed(xml: &str) -> Vec<Found> {
+    let entry = Regex::new(r"(?s)<entry>(.*?)</entry>").unwrap();
+    let inside = |text: &str, tag: &str| {
+        let (_, rest) = text.split_once(&format!("<{tag}>"))?;
+        let (value, _) = rest.split_once(&format!("</{tag}>"))?;
+        Some(
+            value
+                .replace("&lt;", "<")
+                .replace("&gt;", ">")
+                .replace("&quot;", "\"")
+                .replace("&#39;", "'")
+                .replace("&amp;", "&"),
+        )
+    };
+    entry
+        .captures_iter(xml)
+        .filter_map(|entry| {
+            Some(Found {
+                id: inside(&entry[1], "yt:videoId")?,
+                title: inside(&entry[1], "title")?,
+                published: inside(&entry[1], "published")
+                    .and_then(|text| DateTime::parse_from_rfc3339(&text).ok())
+                    .map(|time| time.to_utc()),
+                seconds: 0.0,
+            })
+        })
+        .collect()
+}
+
+pub struct YtDlp<'a> {
+    config: &'a Config,
+    /// Which copy of yt-dlp to start with; moves on when one is broken.
+    copy: Cell<usize>,
+    /// Set when YouTube says the saved login is out of date. It is not used again in this run.
+    pub login_is_old: Cell<bool>,
+}
+
+impl<'a> YtDlp<'a> {
+    pub fn new(config: &'a Config) -> Self {
+        Self { config, copy: Cell::new(0), login_is_old: Cell::new(false) }
+    }
+
+    /// Older long videos of a channel, newest first.
+    pub fn older(&self, channel: &str) -> Result<Vec<Found>, Trouble> {
+        let list = format!("https://www.youtube.com/playlist?list={}", long_videos_of(channel));
+        let out = self.call(&["--flat-playlist", "--playlist-end", "200", "-J", &list], 180)?;
+        let data: Value = serde_json::from_str(&out).unwrap_or_default();
+        Ok(data["entries"]
+            .as_array()
+            .into_iter()
+            .flatten()
+            .map(|entry| Found {
+                id: text_at(entry, "id"),
+                title: text_at(entry, "title"),
+                published: None,
+                seconds: entry["duration"].as_f64().unwrap_or(0.0),
+            })
+            .filter(|found| found.id.len() == 11 && !found.title.starts_with('['))
+            .collect())
+    }
+
+    /// Downloads a video in up to 1080p into `folder`.
+    pub fn download(&self, id: &str, folder: &Path) -> Result<Video, Trouble> {
+        let clips = &self.config.clips;
+        let (shortest, longest) =
+            (clips.shortest_video_minutes * 60.0, clips.longest_video_minutes * 60.0);
+        let filter =
+            format!("!is_live & !is_upcoming & duration>={shortest} & duration<={longest}");
+        let target = folder.join("source.%(ext)s");
+        let out = self.call(
+            &[
+                "--no-playlist",
+                "--no-simulate",
+                "--no-progress",
+                "--match-filters",
+                &filter,
+                "-f",
+                "bv*[height<=1080]+ba/b[height<=1080]/b",
+                "--merge-output-format",
+                "mkv",
+                "--concurrent-fragments",
+                "4",
+                "-o",
+                &target.to_string_lossy(),
+                "--print",
+                "pre_process:%(.{duration,live_status})j",
+                "--print",
+                "after_move:%(.{title,channel,uploader,filepath})j",
+                &address(id),
+            ],
+            40 * 60,
+        )?;
+        let lines: Vec<Value> =
+            out.lines().filter_map(|line| serde_json::from_str(line).ok()).collect();
+        let Some(done) = lines.iter().find(|line| line.get("filepath").is_some()) else {
+            let about = lines.first().cloned().unwrap_or_default();
+            let live = text_at(&about, "live_status");
+            return Err(Trouble::Unusable(if live == "is_live" || live == "is_upcoming" {
+                "it is a live stream".into()
+            } else {
+                format!(
+                    "it is {:.0} minutes long",
+                    about["duration"].as_f64().unwrap_or(0.0) / 60.0
+                )
+            }));
+        };
+        let channel = match text_at(done, "channel") {
+            channel if channel.is_empty() => text_at(done, "uploader"),
+            channel => channel,
+        };
+        Ok(Video {
+            file: PathBuf::from(text_at(done, "filepath")),
+            title: text_at(done, "title"),
+            channel,
+        })
+    }
+
+    /// YouTube's own automatic subtitles in the language of the video.
+    pub fn subtitles(&self, id: &str, folder: &Path) -> Result<Transcript, Trouble> {
+        let target = folder.join("subs");
+        self.call(
+            &[
+                "--no-playlist",
+                "--skip-download",
+                "--write-auto-subs",
+                "--sub-langs",
+                ".*-orig",
+                "--sub-format",
+                "json3",
+                "-o",
+                &target.to_string_lossy(),
+                &address(id),
+            ],
+            180,
+        )?;
+        let file = fs::read_dir(folder)
+            .map_err(|error| Trouble::Failed(error.to_string()))?
+            .flatten()
+            .map(|entry| entry.path())
+            .find(|path| path.extension().is_some_and(|ending| ending == "json3"))
+            .ok_or_else(|| Trouble::Failed("this video has no subtitles".into()))?;
+        let text = fs::read_to_string(file).map_err(|error| Trouble::Failed(error.to_string()))?;
+        Ok(read_subtitles(&serde_json::from_str(&text).unwrap_or_default()))
+    }
+
+    /// Runs yt-dlp. When this copy of it does not work, the next one gets its turn.
+    fn call(&self, arguments: &[&str], limit: u64) -> Result<String, Trouble> {
+        let copies = &self.config.tools.yt_dlp;
+        loop {
+            let copy = self.copy.get();
+            let result = self.call_copy(&copies[copy], arguments, limit);
+            match result {
+                Err((trouble, true)) if copy + 1 < copies.len() => {
+                    say(format!(
+                        "  yt-dlp has a problem, trying the other version: {}",
+                        trouble.why()
+                    ));
+                    self.copy.set(copy + 1);
+                }
+                Err((trouble, _)) => return Err(trouble),
+                Ok(out) => return Ok(out),
+            }
+        }
+    }
+
+    /// The error also says whether yt-dlp itself seems to be broken.
+    fn call_copy(
+        &self,
+        program: &str,
+        arguments: &[&str],
+        limit: u64,
+    ) -> Result<String, (Trouble, bool)> {
+        let failed = |why: String| (Trouble::Failed(why), false);
+        let mut command = Command::new(program);
+        command.args(["--js-runtimes", "node", "--socket-timeout", "30", "--retries", "3"]);
+        if self.config.tools.ffmpeg.contains(['/', '\\']) {
+            command.args(["--ffmpeg-location", &self.config.tools.ffmpeg]);
+        }
+        // yt-dlp writes into the file it is given, so it gets a copy.
+        let cookies = self.config.work().join("cookies.txt");
+        let signed_in =
+            !self.config.keys.youtube_cookies.trim().is_empty() && !self.login_is_old.get();
+        if signed_in {
+            fs::create_dir_all(self.config.work())
+                .and_then(|()| fs::write(&cookies, &self.config.keys.youtube_cookies))
+                .map_err(|error| failed(error.to_string()))?;
+            command.arg("--cookies").arg(&cookies);
+        }
+        command.args(arguments);
+        let result = run(&mut command, Duration::from_secs(limit));
+        let _ = fs::remove_file(&cookies);
+        let done = result.map_err(|error| (Trouble::Failed(format!("{error:#}")), true))?;
+
+        if signed_in && done.err.contains("cookies are no longer valid") {
+            self.login_is_old.set(true);
+        }
+        if done.ok { Ok(done.out) } else { Err(meaning(&done.err)) }
+    }
+}
+
+/// Works out what an error of yt-dlp means, and whether yt-dlp itself is broken.
+fn meaning(output: &str) -> (Trouble, bool) {
+    let line = output
+        .lines()
+        .rev()
+        .find(|line| line.starts_with("ERROR"))
+        .or_else(|| output.trim().lines().last())
+        .unwrap_or("yt-dlp stopped without a reason");
+    let why = Regex::new(r"^ERROR:\s*(\[[^\]]+\]\s*)?([\w-]{11}:\s*)?").unwrap().replace(line, "");
+    let why = shorten(&why, 220);
+    let all = output.to_lowercase().replace('’', "'");
+    let says = |words: &[&str]| words.iter().any(|word| all.contains(word));
+
+    // Looked at first: YouTube also says "video unavailable" when it only wants a break.
+    if says(&["not a bot", "error 429", "too many requests", "rate-limited", "error 403"])
+        || says(&["try again later"])
+    {
+        return (Trouble::Refused(why), false);
+    }
+    if says(&["private video", "members-only", "join this channel", "confirm your age"])
+        || says(&["age-restricted", "removed", "terminated", "copyright", "who has blocked it"])
+        || says(&["not made this video available", "video unavailable", "premieres in"])
+        || says(&["live event will begin", "requires payment", "inappropriate for some users"])
+    {
+        return (Trouble::Unusable(why), false);
+    }
+    let broken = says(&["traceback", "please report this issue", "unable to extract"])
+        || says(&["requested format is not available", "keyerror", "no such option"]);
+    (Trouble::Failed(why), broken)
+}
+
+/// Reads YouTube's subtitle format, which has the time of every word.
+fn read_subtitles(data: &Value) -> Transcript {
+    let mut transcript = Transcript::default();
+    for event in data["events"].as_array().into_iter().flatten() {
+        let start = event["tStartMs"].as_f64().unwrap_or(0.0) / 1000.0;
+        let end = start + event["dDurationMs"].as_f64().unwrap_or(0.0) / 1000.0;
+        let mut line = String::new();
+        for part in event["segs"].as_array().into_iter().flatten() {
+            let text = text_at(part, "utf8");
+            let word = text.trim();
+            // "[Music]" and the like are not spoken.
+            if word.is_empty() || (word.starts_with('[') && word.ends_with(']')) {
+                continue;
+            }
+            let at = start + part["tOffsetMs"].as_f64().unwrap_or(0.0) / 1000.0;
+            // Lines stay on screen while the next one is spoken, so a word ends with the next.
+            if let Some(last) = transcript.words.last_mut() {
+                last.end = last.end.min(at).max(last.start + 0.05);
+            }
+            let said = to_roman(word.trim_start_matches(">>").trim());
+            if !said.is_empty() {
+                transcript.words.push(Word { text: said, start: at, end: end.min(at + 1.0) });
+            }
+            line.push_str(&text);
+        }
+        let line = line.split_whitespace().collect::<Vec<_>>().join(" ");
+        if !line.is_empty() {
+            if let Some(last) = transcript.lines.last_mut() {
+                last.end = last.end.min(start);
+            }
+            transcript.lines.push(Line { text: line, start, end });
+        }
+    }
+    transcript
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn video_ids_are_found_in_every_kind_of_address() {
+        for address in [
+            "https://www.youtube.com/watch?v=ADeL0lP2X1Q",
+            "youtube.com/watch?list=PL1&v=ADeL0lP2X1Q&t=4",
+            " https://youtu.be/ADeL0lP2X1Q?si=abc ",
+            "https://m.youtube.com/shorts/ADeL0lP2X1Q",
+        ] {
+            assert_eq!(id_in(address).as_deref(), Some("ADeL0lP2X1Q"), "{address}");
+        }
+        for address in ["https://example.com/watch?v=ADeL0lP2X1Q", "# a note", "", "--exec evil"] {
+            assert_eq!(id_in(address), None, "{address}");
+        }
+    }
+
+    #[test]
+    fn the_feed_of_a_channel_is_read() {
+        let xml = "<feed><title>Channel</title><entry><yt:videoId>ADeL0lP2X1Q</yt:videoId>\
+                   <title>Cat &amp; dog</title><published>2026-12-24T17:00:06+00:00</published>\
+                   </entry><entry><yt:videoId>broken</yt:videoId></entry></feed>";
+        let found = read_feed(xml);
+        assert_eq!(found.len(), 1);
+        assert_eq!(found[0].title, "Cat & dog");
+        assert!(found[0].published.is_some());
+    }
+
+    /// Real messages out of the logs of the old version.
+    #[test]
+    fn errors_are_told_apart() {
+        let bot =
+            "ERROR: [youtube] ADeL0lP2X1Q: Sign in to confirm you’re not a bot. Use --cookies";
+        let (trouble, broken) = meaning(bot);
+        assert!(
+            matches!(&trouble, Trouble::Refused(why) if why.starts_with("Sign in")),
+            "{trouble:?}"
+        );
+        assert!(!broken);
+        let age = "ERROR: [youtube] ADeL0lP2X1Q: Sign in to confirm your age. This video may be inappropriate for some users.";
+        assert!(matches!(meaning(age), (Trouble::Unusable(_), false)));
+        let busy = "ERROR: [youtube] ADeL0lP2X1Q: Video unavailable. This content isn’t available, try again later. The current session has been rate-limited by YouTube";
+        assert!(matches!(meaning(busy), (Trouble::Refused(_), false)));
+        let gone = "ERROR: [youtube] ADeL0lP2X1Q: Video unavailable. This video has been removed by the uploader";
+        assert!(matches!(meaning(gone), (Trouble::Unusable(_), false)));
+        let crash = "ERROR: ADeL0lP2X1Q: An extractor error has occurred. (caused by KeyError('x')); please report this issue on  https://github.com/yt-dlp";
+        assert!(matches!(meaning(crash), (Trouble::Failed(_), true)));
+        assert!(matches!(meaning(""), (Trouble::Failed(_), false)));
+    }
+
+    #[test]
+    fn subtitles_from_youtube_have_a_time_for_every_word() {
+        let data = serde_json::json!({ "events": [
+            { "tStartMs": 0, "dDurationMs": 5000, "segs": [
+                { "utf8": "hello" }, { "utf8": " there", "tOffsetMs": 400 } ] },
+            { "tStartMs": 1000, "dDurationMs": 10, "segs": [{ "utf8": "\n" }] },
+            { "tStartMs": 1200, "dDurationMs": 3000, "segs": [
+                { "utf8": "[Music]" }, { "utf8": " friend", "tOffsetMs": 300 } ] },
+        ]});
+        let transcript = read_subtitles(&data);
+        let words: Vec<_> =
+            transcript.words.iter().map(|w| (w.text.as_str(), w.start, w.end)).collect();
+        assert_eq!(words, [("hello", 0.0, 0.4), ("there", 0.4, 1.4), ("friend", 1.5, 2.5)]);
+        assert_eq!(transcript.lines.len(), 2);
+        assert_eq!(transcript.lines[0].end, 1.2);
+    }
+}

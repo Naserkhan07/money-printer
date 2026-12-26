@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Money Printer</title>
+  <style>
+    :root {
+      --bg: #0b0f19; --card: #151c2e; --border: #232f48; --text: #f1f5f9; --sub: #94a3b8;
+      --primary: #38bdf8; --green: #22c55e; --amber: #f59e0b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, sans-serif;
+      background: var(--bg); color: var(--text); padding: 1.5rem; line-height: 1.5;
+    }
+    .container { max-width: 1280px; margin: 0 auto; }
+    header, .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 1.25rem; margin-bottom: 1.25rem; box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+    h1 { font-size: 1.6rem; color: var(--primary); display: flex; align-items: center; gap: 0.6rem; }
+    h2 { font-size: 1.15rem; margin-bottom: 0.6rem; color: #e2e8f0; display: flex; justify-content: space-between; }
+    .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--green); box-shadow: 0 0 10px var(--green); animation: pulse 2s infinite; }
+    @keyframes pulse { 50% { opacity: 0.3; } }
+    @media (prefers-reduced-motion: reduce) { .dot { animation: none; } }
+    .sub { color: var(--sub); font-size: 0.85rem; }
+    .activity { margin-top: 0.6rem; overflow-wrap: anywhere; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.25rem; }
+    .big { font-size: 1.6rem; font-weight: 800; color: var(--primary); }
+    .bar { background: #0f172a; border: 1px solid #334155; border-radius: 9999px; height: 14px; padding: 2px; margin: 0.6rem 0; }
+    .bar div { height: 100%; border-radius: 9999px; background: linear-gradient(90deg, #38bdf8, #818cf8, #ec4899); }
+    .pause { color: var(--amber); font-size: 0.85rem; margin-top: 0.4rem; overflow-wrap: anywhere; }
+    .drop { border: 2px dashed #334155; border-radius: 10px; padding: 1.2rem 1rem; cursor: pointer; background: #0f172a; color: var(--sub); text-align: center; width: 100%; font: inherit; }
+    .drop:hover, .drop.over { border-color: var(--primary); background: #1a253d; }
+    input[type="text"] { width: 100%; padding: 0.65rem 0.9rem; border-radius: 8px; background: #0f172a; border: 1px solid var(--border); color: var(--text); font-size: 0.9rem; margin: 0.6rem 0; }
+    .btn { padding: 0.6rem 1.2rem; border-radius: 8px; font-weight: 600; font-size: 0.85rem; cursor: pointer; border: none; background: var(--primary); color: #0f172a; width: 100%; margin-top: 0.4rem; }
+    .btn:disabled { opacity: 0.6; cursor: default; }
+    table { width: 100%; border-collapse: collapse; }
+    td { padding: 0.7rem 0.5rem; border-bottom: 1px solid var(--border); overflow-wrap: anywhere; }
+    .badge { display: inline-block; padding: 0.3rem 0.7rem; border-radius: 6px; font-size: 0.75rem; font-weight: 600; text-decoration: none; color: #fff; margin: 0.1rem; }
+    .YouTube { background: #dc2626; } .Instagram { background: #db2777; } .Facebook { background: #2563eb; }
+    .tag { display: inline-block; background: #1e293b; padding: 0.3rem 0.7rem; border-radius: 6px; font-size: 0.8rem; margin: 0.2rem; border: 1px solid var(--border); }
+    ul { padding-left: 1.25rem; font-size: 0.85rem; line-height: 1.7; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1><span class="dot"></span> Money Printer</h1>
+      <div class="sub">{{TIME}}</div>
+      <div class="activity"><strong>Now:</strong> {{ACTIVITY}}</div>
+    </header>
+
+    <div class="grid">{{PLATFORMS}}</div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Your own video</h2>
+        <button class="drop" id="drop" type="button">Click here, or drop a video file</button>
+        <input type="file" id="file" accept=".mp4,.mov,.mkv,.webm,.avi" hidden>
+      </div>
+      <div class="card">
+        <h2>A YouTube video</h2>
+        <form id="link">
+          <input type="text" name="url" placeholder="https://www.youtube.com/watch?v=..." aria-label="YouTube address" required>
+          <button class="btn">Make shorts from it</button>
+        </form>
+      </div>
+      <div class="card">
+        <h2>Next round</h2>
+        <p class="sub">A round posts what is due, checks the channels and makes new shorts. It runs by itself every ten minutes.</p>
+        <button class="btn" id="now" type="button">Start a round now</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Posted</h2>
+      <table><tbody>{{POSTS}}</tbody></table>
+    </div>
+
+    <div class="grid">
+      <div class="card"><h2>Channels</h2>{{CHANNELS}}</div>
+      <div class="card"><h2>Next videos</h2><ul>{{WAITING}}</ul></div>
+    </div>
+  </div>
+
+  <script>
+    let busy = false;
+    async function send(address, body, element, done) {
+      const before = element.textContent;
+      busy = element.disabled = true;
+      element.textContent = 'One moment…';
+      try {
+        const reply = await fetch(address, { method: 'POST', body });
+        element.textContent = reply.ok ? done : await reply.text();
+      } catch {
+        element.textContent = 'The program does not answer.';
+      }
+      setTimeout(() => { element.textContent = before; busy = element.disabled = false; }, 3000);
+    }
+    const drop = document.getElementById('drop');
+    const file = document.getElementById('file');
+    const upload = (video) => video && send('/file?name=' + encodeURIComponent(video.name), video, drop, 'Got it.');
+    drop.onclick = () => file.click();
+    file.onchange = () => upload(file.files[0]);
+    drop.ondragover = (event) => { event.preventDefault(); drop.classList.add('over'); };
+    drop.ondragleave = () => drop.classList.remove('over');
+    drop.ondrop = (event) => { event.preventDefault(); drop.classList.remove('over'); upload(event.dataTransfer.files[0]); };
+    const link = document.getElementById('link');
+    link.onsubmit = (event) => {
+      event.preventDefault();
+      send('/link', link.url.value, link.querySelector('button'), 'Got it.');
+      link.reset();
+    };
+    const now = document.getElementById('now');
+    now.onclick = () => send('/round', '', now, 'Started.');
+    // Fresh numbers, but never while something is being typed or sent.
+    setInterval(() => { if (!busy && !link.url.value) location.reload(); }, 10000);
+  </script>
+</body>
+</html>

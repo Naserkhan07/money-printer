@@ -1,205 +1,148 @@
-name: 🚀 Autopilot — Autonomous Video Engine
+name: Money Printer
 
 on:
   schedule:
-    # 24/7 Watchdog Heartbeat: ensures continuous 30-minute posting engine is always active
-    - cron: '*/25 * * * *'
+    # Twice an hour. GitHub often starts late or skips a time; the next run makes up for it.
+    - cron: '7,37 * * * *'
   push:
-    paths:
-      - 'links.txt'
+    branches: [main]
+    paths: ['links.txt']
   workflow_dispatch:
     inputs:
       youtube_url:
-        description: 'Optional: Direct YouTube URL to process immediately'
-        required: false
+        description: 'A YouTube video to use next (optional)'
         type: string
-      mode:
-        description: 'Execution mode'
-        required: true
-        default: 'continuous_30min'
-        type: choice
-        options:
-          - continuous_30min
-          - once
+      practice:
+        description: 'Practice: make shorts, but post nothing'
+        type: boolean
+        default: false
 
+# Never two at the same time, or shorts would be posted twice.
 concurrency:
-  group: money-printer-pipeline
+  group: money-printer-pipeline${{ inputs.practice && '-practice' || '' }}
   cancel-in-progress: false
 
 permissions:
-  contents: write
-  actions: write
+  contents: write # save state/state.json, and lend Instagram a video through a release
+  actions: write # delete old copies of the finished shorts
+
+env:
+  GH_TOKEN: ${{ github.token }}
 
 jobs:
-  run-pipeline:
-    name: 🎬 Autopilot, Clip & Multi-Post
-    runs-on: ubuntu-latest
-    timeout-minutes: 360
-
-    env:
-      RIGHTS_ACKNOWLEDGED: 'true'
-      UPLOAD_YOUTUBE: 'true'
-      UPLOAD_INSTAGRAM: 'true'
-      UPLOAD_FACEBOOK: 'true'
-      CYCLE_INTERVAL_MINUTES: '30'
-      MAX_UPLOADS_PER_CYCLE: '1'
-      MAX_CONTINUOUS_CYCLES: '8'
-      GTA_ONLY: 'true'
-      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      GROQ_MODEL: 'qwen/qwen3.8-27b'
-      GROQ_FALLBACK_MODEL: 'qwen/qwen3.8-27b'
-      GROQ_METADATA_DELAY_SECONDS: '1'
-      SHORTS_SELECTION_MODE: 'full_coverage'
-      MAX_SHORTS_PER_VIDEO: '0'
-      CLIP_DURATION_SECONDS: '60'
-      VIDEO_LAYOUT: 'blurred_background'
-      ENABLE_GAMEPLAY: 'false'
-      GAMEPLAY_ROTATION: 'gta5,minecraft,subway_surfers'
-      ENABLE_CAPTIONS: 'true'
-      CAPTION_FONT: 'Arial Black'
-      CAPTION_FONT_SIZE: '58'
-      CAPTION_HIGHLIGHT_COLORS: '&H001818FF&,&H0000FF33&,&H0000E6FF&,&H00FFFF00&'
-      VIDEO_CRF: '22'
-      VIDEO_PRESET: 'veryfast'
-      VIDEO_ALLOW_UPSCALE: 'false'
-      FREE_LLM_BASE_URL: ${{ secrets.FREE_LLM_BASE_URL || 'https://oai.endpoints.kepler.ai.cloud.ovh.net/v1' }}
-      FREE_LLM_MODEL: ${{ secrets.FREE_LLM_MODEL || 'Meta-Llama-3_3-70B-Instruct' }}
-      FREE_LLM_API_KEY: ${{ secrets.FREE_LLM_API_KEY || '' }}
-      YOUTUBE_TOKEN_CONTENT: ${{ secrets.YOUTUBE_TOKEN_JSON }}
-      CLIENT_SECRET_CONTENT: ${{ secrets.CLIENT_SECRET_JSON }}
-      INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
-      INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID || '17841432791787477' }}
-      FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID || '1231108530089378' }}
-      FACEBOOK_ACCESS_TOKEN: ${{ secrets.FACEBOOK_ACCESS_TOKEN }}
-      CLOUDINARY_CLOUD_NAME: ${{ secrets.CLOUDINARY_CLOUD_NAME || '' }}
-      CLOUDINARY_API_KEY: ${{ secrets.CLOUDINARY_API_KEY || '' }}
-      CLOUDINARY_API_SECRET: ${{ secrets.CLOUDINARY_API_SECRET || '' }}
-      YOUTUBE_PO_TOKEN: ${{ secrets.YOUTUBE_PO_TOKEN }}
-      YOUTUBE_VISITOR_DATA: ${{ secrets.YOUTUBE_VISITOR_DATA }}
-      PO_TOKEN_PROVIDER_URL: 'http://127.0.0.1:4416'
-      YTDLP_COOKIES: ${{ secrets.YTDLP_COOKIES || '' }}
-      PROXY: ${{ secrets.PROXY || secrets.YOUTUBE_PROXY || '' }}
-      COBALT_API_URL: ${{ secrets.COBALT_API_URL || '' }}
-      COBALT_API_KEY: ${{ secrets.COBALT_API_KEY || '' }}
-
+  round:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 70
     steps:
-      - name: 📥 Checkout Repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
-          fetch-depth: 0
+          # The newest state of the branch, also when this run had to wait for another one.
+          ref: ${{ github.ref_name }}
 
-      - name: 🐍 Set up Python 3.12
-        uses: actions/setup-python@v5
+      - name: Get the finished program
+        id: program
+        uses: actions/cache@v6
         with:
-          python-version: '3.12'
-          cache: 'pip'
+          path: money-printer
+          key: program-${{ runner.os }}-${{ hashFiles('Cargo.toml', 'Cargo.lock', 'src/**') }}
 
-      - name: 🎥 Install FFmpeg, Node.js & Subtitle Fonts
+      - name: Build the program
+        if: steps.program.outputs.cache-hit != 'true'
         run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg fonts-liberation fonts-dejavu-core fontconfig nodejs
-          fc-cache -f
+          rustup toolchain install stable --profile minimal
+          cargo +stable build --release --locked
+          cp target/release/money-printer money-printer
 
-      - name: 📦 Install Python Dependencies
-        run: |
-          python -m pip install --upgrade pip setuptools wheel
-          pip install -r requirements.txt
-          pip install -e .
-
-      - name: 🛡️ Launch PO Token Provider Container (Docker)
-        run: |
-          docker run --name bgutil-provider -d --restart always -p 127.0.0.1:4416:4416 brainicism/bgutil-ytdlp-pot-provider || true
-          sleep 4
-          curl -s http://127.0.0.1:4416/ping || true
-
-      - name: 💾 Cache Gameplay Video Footage
-        uses: actions/cache@v4
+      - uses: actions/setup-node@v7
         with:
-          path: assets/gameplay
-          key: gameplay-footage-${{ hashFiles('assets/gameplay/README.md') }}
-          restore-keys: |
-            gameplay-footage-
+          node-version: 24
 
-      - name: 💾 Restore Database & Jobs Cache
-        uses: actions/cache@v4
-        with:
-          path: |
-            work/jobs.db
-            work/jobs
-            work/pending_uploads
-          key: jobs-v2-gta-${{ github.run_id }}
-          restore-keys: |
-            jobs-v2-gta-
-
-      - name: 📁 Prepare Directories & Credentials
+      - name: Install FFmpeg, fonts and yt-dlp
         run: |
-          mkdir -p work queue assets/gameplay/gta5 assets/gameplay/minecraft assets/gameplay/subway_surfers
-          if [ -n "$YOUTUBE_TOKEN_CONTENT" ]; then
-            echo "$YOUTUBE_TOKEN_CONTENT" > youtube_token.json
-            echo "✅ Materialized youtube_token.json"
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends ffmpeg fonts-liberation fonts-dejavu-core fontconfig
+          # The newest yt-dlp, and one that is known to work for the days when the newest is broken.
+          python3 -m venv "$RUNNER_TEMP/newest"
+          "$RUNNER_TEMP/newest/bin/pip" install -q "yt-dlp[default]"
+          python3 -m venv "$RUNNER_TEMP/known"
+          "$RUNNER_TEMP/known/bin/pip" install -q "yt-dlp[default]==2026.11.23"
+          echo "YT_DLP=$RUNNER_TEMP/newest/bin/yt-dlp,$RUNNER_TEMP/known/bin/yt-dlp" >> "$GITHUB_ENV"
+
+      - name: Get the finished shorts of earlier runs
+        uses: actions/cache/restore@v6
+        with:
+          path: work/clips
+          key: shorts-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: shorts-
+
+      - name: Run
+        timeout-minutes: 50
+        env:
+          RIGHTS_ACKNOWLEDGED: 'true'
+          GITHUB_TOKEN: ${{ github.token }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          FACEBOOK_ACCESS_TOKEN: ${{ secrets.FACEBOOK_ACCESS_TOKEN }}
+          YTDLP_COOKIES: ${{ secrets.YTDLP_COOKIES }}
+          YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+          YOUTUBE_URL: ${{ inputs.youtube_url }}
+          PRACTICE: ${{ inputs.practice }}
+        run: |
+          printf '%s' "$YOUTUBE_TOKEN_JSON" > youtube_token.json
+          unset YOUTUBE_TOKEN_JSON
+          if [ -n "$YOUTUBE_URL" ]; then printf '\n%s\n' "$YOUTUBE_URL" >> links.txt; fi
+          if [ "$PRACTICE" = "true" ]; then
+            ./money-printer check || true
+            ./money-printer run --practice
           else
-            echo "::warning ::YOUTUBE_TOKEN_JSON secret is empty in GitHub Secrets!"
+            ./money-printer run
           fi
 
-          if [ -n "$CLIENT_SECRET_CONTENT" ]; then
-            echo "$CLIENT_SECRET_CONTENT" > client_secret.json
-            echo "✅ Materialized client_secret.json"
-          else
-            echo "::warning ::CLIENT_SECRET_JSON secret is empty in GitHub Secrets!"
-          fi
-
-          if [ "$GTA_ONLY" = "true" ]; then
-            echo "Purging legacy pre-rendered jobs to enforce new translucent blurred background layout..."
-            rm -rf work/jobs/* work/pending_uploads/* || true
-          fi
-
-
-
-      - name: 🔗 Queue Manual Input URL (if provided)
-        if: ${{ inputs.youtube_url != '' }}
+      # The steps below also run when something above went wrong. Without them the bot would
+      # forget what it posted.
+      - name: Save what was posted
+        if: always() && !inputs.practice
+        env:
+          BRANCH: ${{ github.ref_name }}
         run: |
-          echo "Queueing direct URL: ${{ inputs.youtube_url }}"
-          echo -e "\n${{ inputs.youtube_url }}" >> links.txt
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add state/state.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m 'Save what was posted [skip ci]'
+          git checkout -q -- .
+          for attempt in 1 2 3 4 5; do
+            git pull -q --rebase origin "$BRANCH" && git push -q origin "HEAD:$BRANCH" && exit 0
+            sleep $((attempt * 5))
+          done
+          exit 1
 
-      - name: 🚀 Run Health & Diagnostic Preflight
-        run: |
-          python -m shorts_bot.preflight
+      - name: Look for finished shorts
+        id: shorts
+        if: always() && !inputs.practice
+        run: echo "count=$(find work/clips -name '*.mp4' 2>/dev/null | wc -l)" >> "$GITHUB_OUTPUT"
 
-      - name: ⚡ Execute Autonomous Drip Pipeline
-        run: |
-          if [ "${{ inputs.mode }}" = "once" ]; then
-            echo "Running single drip cycle (--once)..."
-            python -m shorts_bot.file_queue --once
-          else
-            echo "Running continuous 30-minute drip engine..."
-            python main.py
-          fi
-
-      - name: 📊 Publish Markdown Mission Control Summary
-        if: always()
-        run: |
-          python dashboard.py --summary >> $GITHUB_STEP_SUMMARY || true
-
-      - name: 📦 Upload Pending Uploads Artifacts (if any)
-        if: always()
-        uses: actions/upload-artifact@v4
+      - name: Keep the finished shorts for the next run
+        id: keep
+        if: always() && steps.shorts.outputs.count > 0
+        uses: actions/cache/save@v6
         with:
-          name: pending-shorts
-          path: work/pending_uploads/
+          path: work/clips
+          key: shorts-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Delete older copies of the finished shorts
+        if: steps.keep.outcome == 'success'
+        run: |
+          gh cache list --key shorts- --limit 100 --json key,id \
+            --jq '.[] | select(.key != "shorts-${{ github.run_id }}-${{ github.run_attempt }}") | .id' |
+            xargs -r -n1 gh cache delete || true
+
+      - name: Offer the practice shorts for download
+        if: always() && inputs.practice
+        uses: actions/upload-artifact@v7
+        with:
+          name: practice-shorts
+          path: work/practice/clips/
           retention-days: 3
           if-no-files-found: ignore
-
-      - name: 💾 Sync Updated Download Ledger & Queue
-        if: always()
-        run: |
-          python -m shorts_bot.sync_ledger
-
-      - name: 🔁 Dispatch Next Cycle Relay
-        if: always() && github.event_name != 'pull_request'
-        env:
-          GH_TOKEN: ${{ secrets.PAT || secrets.GH_PAT || secrets.GITHUB_TOKEN }}
-        run: |
-          echo "Dispatching relay runner to keep the 30-minute cycle active 24/7..."
-          gh workflow run autopilot.yml -f mode=continuous_30min || true
-

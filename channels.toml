@@ -1,150 +1,213 @@
-# Fill in the non-secret account IDs below.
-# Never put a YouTube, Google, Facebook, or Instagram password in this file.
+# All settings that are not secret. Keys and passwords never belong in this file;
+# they go into .env on a computer, or into the repository secrets on GitHub.
 
-[youtube]
-# YouTube Studio -> Settings -> Channel -> Advanced settings
-channel_id = "UCnKgkuthG1nbaytUi4J_3zg"
+[accounts]
+youtube_channel_id = "UCnKgkuthG1nbaytUi4J_3zg"
+instagram_user_id = "17841432791787477"
+facebook_page_id = "1231108530089378"
 
-[instagram]
-# Numeric Instagram Professional Account ID from the Meta Graph API
-user_id = "17841432791787477"
+[posting]
+# Shorts per day on each platform. 0 switches a platform off.
+# YouTube's own limit for the channel was reached at about this number before.
+youtube_per_day = 10
+instagram_per_day = 12
+facebook_per_day = 12
+# Fewer than this on a day is reported as a problem on the next day.
+minimum_per_day = 10
+timezone = "Asia/Kolkata"
+# The first short of the day goes out at `from`, the last one at `until`,
+# and the others at equal distances in between.
+from = "08:00:00"
+until = "21:30:00"
+# Seconds between two uploads to the same platform.
+gap_seconds = 20
 
-[facebook]
-# Numeric Facebook Page ID connected to the Instagram professional account
-page_id = "1231108530089378"
+[clips]
+# Shorts made from one video, and how long they are at most.
+per_video = 4
+seconds = 60.0
+# Finished shorts kept in hand, about one day's worth.
+keep_ready = 12
+shortest_video_minutes = 3.0
+longest_video_minutes = 90.0
+check_channels_minutes = 60
 
-# ----------------------------------------------------------------------
-# AI / LLM Configuration
-# Primary Engine: Official Groq API
-# ----------------------------------------------------------------------
+[look]
+font = "Arial Black"
+font_size = 58
+# The colors of the word being spoken, one after the other (written blue-green-red).
+highlight_colors = ["&H001818FF&", "&H0000FF33&", "&H0000E6FF&", "&H00FFFF00&"]
+crf = 22
+preset = "veryfast"
+
 [ai]
-provider = "groq"
-model    = "qwen/qwen3.8-27b"
+groq_model = "qwen/qwen3.8-27b"
+whisper_model = "whisper-large-v3-turbo"
+gemini_model = "gemini-2.5-flash"
 
-# ----------------------------------------------------------------------
-# Optimal Audience Timing & Rate-Limit Scheduler
-# ----------------------------------------------------------------------
-[scheduler]
-enabled = false                 # Disabled for compulsory immediate uploads to all platforms
-timezone = "Asia/Kolkata"       # All times are in IST (UTC+05:30)
-advance_prep_minutes = 60       # Wake up 60 min before slot to prepare/render video
+# ---------------------------------------------------------------- channels
+# The 18 creators in the README.
 
-# Max uploads per day per platform — evenly spread across defined slots:
-#   YouTube  : 11-12 slots/day x 3 videos/slot = ~35/day
-#   Instagram: 10 slots/day x 3 videos/slot = ~30/day
-#   Facebook : 10 slots/day x 3 videos/slot = ~30/day
-max_daily_youtube   = 50
-max_daily_instagram = 50
-max_daily_facebook  = 50
-min_uploads_per_slot = 3
+[[channels]]
+name = "MrBeast"
+id = "UCX6OQ3DkcsbYNE6H8uQQuVA"
 
-# ----------------------------------------------------------------------
-# Hands-Free Channel Auto-Pilot
-# Automatically watches creator channels and queues new uploads into links.txt
-# ----------------------------------------------------------------------
-[autopilot]
-enabled = true
-poll_interval_minutes = 15      # Check every 15 minutes
-ignore_shorts = true            # Strictly filter out Shorts; only take full-length regular videos
-queue_latest_on_start = true    # Automatically queues latest videos on start, no manual links.txt entry needed!
+[[channels]]
+name = "Outdoor Boys"
+id = "UCfpCQ89W9wjkHc8J_6eTbBg"
 
-[[autopilot.channels]]
-name = "Techno Gamerz"
-channel_id = "UCX8pnu3DYUnx8qy8V_c6oHg"
-handle = "@TechnoGamerzOfficial"
+[[channels]]
+name = "Nick DiGiovanni"
+id = "UCMyOj6fhvKFMjxUCp3b_3gA"
 
-[[autopilot.channels]]
-name = "CarryisLive"
-channel_id = "UC0IWRLai-BAwci_e9MylNGw"
-handle = "@CarryisLive"
-
-[[autopilot.channels]]
-name = "Mortal"
-channel_id = "UCM9AAVUfidrKTD4-W73e_HA"
-handle = "@MortalgamingYT"
-
-[[autopilot.channels]]
-name = "Scout"
-channel_id = "UCgcF9fEt9IKZeT4qXk6-N0w"
-handle = "@scoutofficial"
-
-[[autopilot.channels]]
-name = "Live Insaan"
-channel_id = "UCFwKgzKe-EdTz83r6wzhmOw"
-handle = "@LiveInsaan"
-
-[[autopilot.channels]]
-name = "Mythpat"
-channel_id = "UCx6F-rETGiz7xf_vkMmX2yQ"
-handle = "@Mythpat"
-
-[[autopilot.channels]]
-name = "Total Gaming"
-channel_id = "UC5c9VlYTSvBSCaoMu_GI6gQ"
-handle = "@TotalGaming093"
-
-[[autopilot.channels]]
-name = "TheRawKnee Games"
-channel_id = "UCZaHw7tdjy3TNMH3ncsI4Bg"
-handle = "@TheRawKneeGames"
-
-[[autopilot.channels]]
-name = "Chapati Hindustani Gamer"
-channel_id = "UC3MTnx9PIs8_9w24mKADZiQ"
-handle = "@ChapatiHindustaniGamer"
-
-[[autopilot.channels]]
-name = "GamerFleet"
-channel_id = "UCWxcAUWjF3B_S6fFLqOh7Rw"
-handle = "@GamerFleet"
-
-[[autopilot.channels]]
-name = "TGG"
-channel_id = "UChLDRvS2OeJ0f5Xi2j7uofA"
-handle = "@TGG"
-
-[[autopilot.channels]]
-name = "DarkViperAU"
-channel_id = "UCV6mNrW8CrmWtcxWfQXy11g"
-handle = "@DarkViperAU"
-
-[[autopilot.channels]]
-name = "Typical Gamer"
-channel_id = "UC2wKfjlioOCLP4xQMOWNcgg"
-handle = "@TypicalGamer"
-
-[[autopilot.channels]]
+[[channels]]
 name = "IShowSpeed"
-channel_id = "UCWsDFcIhY2DBi3GB5uykGXA"
-handle = "@IShowSpeed"
+id = "UCWsDFcIhY2DBi3GB5uykGXA"
 
-[[autopilot.channels]]
+[[channels]]
 name = "BeastBoyShub"
-channel_id = "UCI86prlqXhbkREDMTaORvLQ"
-handle = "@BeastBoyShub"
+id = "UCI86prlqXhbkREDMTaORvLQ"
 
-[[autopilot.channels]]
+[[channels]]
+name = "GothamChess"
+id = "UCQHX6ViZmPsWiYSFAyS0a3Q"
+
+[[channels]]
+name = "Dream"
+id = "UCTkXRDQl0luXxVQrRQvWS6w"
+
+[[channels]]
+name = "Not Your Type"
+id = "UCKnNrlSJF_hWoBSz1lY_D7g"
+
+[[channels]]
+name = "HardToonz"
+id = "UCIPqzmQYnE2HyZyLkoCJ3Iw"
+
+[[channels]]
+name = "Samay Raina"
+id = "UCAov2BBv1ZJav0c_yHEciAw"
+
+[[channels]]
+name = "CarryMinati"
+id = "UCj22tfcQrWG7EMEKS0qLeEg"
+
+[[channels]]
+name = "Warangal Diaries"
+id = "UCWSyWK6oS5VL3RrJZuWsdSA"
+
+[[channels]]
+name = "DiscoveryChannelInd"
+id = "UCBLF5teKEUzTN5gZ2zgR0kQ"
+
+[[channels]]
+name = "Shakeel Bhai"
+id = "UCAkMKodEd1z5lDo-e0MY5WA"
+
+[[channels]]
+name = "Grox"
+id = "UCK5vUVoJsEVc7JeXQ8XiX7w"
+
+[[channels]]
+name = "Wemmbu"
+id = "UCkzzNLnuM-VsATWC53ehwOQ"
+
+[[channels]]
+name = "FlameFrags"
+id = "UCvYPobTo42NM36X7VC4dLhA"
+
+[[channels]]
+name = "Donut"
+id = "UCL6JmiMXKoXS6bpP1D3bk8g"
+
+# The GTA channels from before. They are switched off; remove "enabled = false" to use one.
+
+[[channels]]
+name = "Techno Gamerz"
+id = "UCX8pnu3DYUnx8qy8V_c6oHg"
+enabled = false
+
+[[channels]]
+name = "CarryisLive"
+id = "UC0IWRLai-BAwci_e9MylNGw"
+enabled = false
+
+[[channels]]
+name = "Mortal"
+id = "UCM9AAVUfidrKTD4-W73e_HA"
+enabled = false
+
+[[channels]]
+name = "Scout"
+id = "UCgcF9fEt9IKZeT4qXk6-N0w"
+enabled = false
+
+[[channels]]
+name = "Live Insaan"
+id = "UCFwKgzKe-EdTz83r6wzhmOw"
+enabled = false
+
+[[channels]]
+name = "Mythpat"
+id = "UCx6F-rETGiz7xf_vkMmX2yQ"
+enabled = false
+
+[[channels]]
+name = "Total Gaming"
+id = "UC5c9VlYTSvBSCaoMu_GI6gQ"
+enabled = false
+
+[[channels]]
+name = "TheRawKnee Games"
+id = "UCZaHw7tdjy3TNMH3ncsI4Bg"
+enabled = false
+
+[[channels]]
+name = "Chapati Hindustani Gamer"
+id = "UC3MTnx9PIs8_9w24mKADZiQ"
+enabled = false
+
+[[channels]]
+name = "GamerFleet"
+id = "UCWxcAUWjF3B_S6fFLqOh7Rw"
+enabled = false
+
+[[channels]]
+name = "TGG"
+id = "UChLDRvS2OeJ0f5Xi2j7uofA"
+enabled = false
+
+[[channels]]
+name = "DarkViperAU"
+id = "UCV6mNrW8CrmWtcxWfQXy11g"
+enabled = false
+
+[[channels]]
+name = "Typical Gamer"
+id = "UC2wKfjlioOCLP4xQMOWNcgg"
+enabled = false
+
+[[channels]]
 name = "GTA Series Videos"
-channel_id = "UCuWcjpKbIDAbZfHoru1toFg"
-handle = "@GTASeriesVideos"
+id = "UCuWcjpKbIDAbZfHoru1toFg"
+enabled = false
 
-[[autopilot.channels]]
+[[channels]]
 name = "RadShed"
-channel_id = "UC0uIpFajGIq03LY2EEgA1Gg"
-handle = "@RadShed"
+id = "UC0uIpFajGIq03LY2EEgA1Gg"
+enabled = false
 
-[[autopilot.channels]]
+[[channels]]
 name = "Astro Soup"
-channel_id = "UCo7Chok8a-Q_Nvtf4PYt0WQ"
-handle = "@AstroSoup"
+id = "UCo7Chok8a-Q_Nvtf4PYt0WQ"
+enabled = false
 
-[[autopilot.channels]]
+[[channels]]
 name = "Badger Goodger"
-channel_id = "UCVu0MlrvD-2siRakaJ6JeoA"
-handle = "@BadgerGoodger"
+id = "UCVu0MlrvD-2siRakaJ6JeoA"
+enabled = false
 
-[[autopilot.channels]]
+[[channels]]
 name = "Vikkstar123"
-channel_id = "UCvwgF_0NOZe2vN4Q3g1bY-A"
-handle = "@Vikkstar123"
-
+id = "UCvwgF_0NOZe2vN4Q3g1bY-A"
+enabled = false

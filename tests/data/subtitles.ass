@@ -1,0 +1,49 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial Black,58,&H00FFFFFF&,&H000000FF,&H00000000&,&H80000000,1,0,0,0,100,100,1.5,0,1,5,2,2,50,50,260,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.45,Default,,0,0,0,,{\fnImpact\blur1\c&H00FFFFFF&\3c&H00000000&}{\c&H001818FF&\3c&H00000000&\blur2\fscx110\fscy110}IS{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1} ACTUALLY INSANE\NLOOK AT THAT
+Dialogue: 0,0:00:00.45,0:00:00.71,Default,,0,0,0,,{\fnImpact\blur1\c&H00FFFFFF&\3c&H00000000&}IS {\c&H0000FF33&\3c&H00000000&\blur2\fscx110\fscy110}ACTUALLY{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1} INSANE\NLOOK AT THAT
+Dialogue: 0,0:00:00.71,0:00:01.16,Default,,0,0,0,,{\fnImpact\blur1\c&H00FFFFFF&\3c&H00000000&}IS ACTUALLY {\c&H0000E6FF&\3c&H00000000&\blur2\fscx110\fscy110}INSANE{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1}\NLOOK AT THAT
+Dialogue: 0,0:00:01.16,0:00:01.36,Default,,0,0,0,,{\fnImpact\blur1\c&H00FFFFFF&\3c&H00000000&}IS ACTUALLY INSANE\N{\c&H00FFFF00&\3c&H00000000&\blur2\fscx110\fscy110}LOOK{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1} AT THAT
+Dialogue: 0,0:00:01.36,0:00:01.71,Default,,0,0,0,,{\fnImpact\blur1\c&H00FFFFFF&\3c&H00000000&}IS ACTUALLY INSANE\NLOOK {\c&H001818FF&\3c&H00000000&\blur2\fscx110\fscy110}AT{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1} THAT
+Dialogue: 0,0:00:01.71,0:00:02.22,Default,,0,0,0,,{\fnImpact\blur1\c&H00FFFFFF&\3c&H00000000&}IS ACTUALLY INSANE\NLOOK AT {\c&H0000FF33&\3c&H00000000&\blur2\fscx110\fscy110}THAT{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1}
+Dialogue: 0,0:00:02.24,0:00:02.54,Default,,0,0,0,,{\fnArial Black\blur1\c&H00FFFFFF&\3c&H00000000&}{\c&H0000E6FF&\3c&H00000000&\blur2\fscx110\fscy110}JUMP{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1}
+Dialogue: 0,0:00:03.60,0:00:04.03,Default,,0,0,0,,{\fnTrebuchet MS\blur1\c&H00FFFFFF&\3c&H00000000&}{\c&H00FFFF00&\3c&H00000000&\blur2\fscx110\fscy110}MAIN{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1} AAJ EK\NNAYAA GEM KHEL
+Dialogue: 0,0:00:04.03,0:00:04.23,Default,,0,0,0,,{\fnTrebuchet MS\blur1\c&H00FFFFFF&\3c&H00000000&}MAIN {\c&H001818FF&\3c&H00000000&\blur2\fscx110\fscy110}AAJ{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1} EK\NNAYAA GEM KHEL
+Dialogue: 0,0:00:04.23,0:00:04.60,Default,,0,0,0,,{\fnTrebuchet MS\blur1\c&H00FFFFFF&\3c&H00000000&}MAIN AAJ {\c&H0000FF33&\3c&H00000000&\blur2\fscx110\fscy110}EK{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1}\NNAYAA GEM KHEL
+Dialogue: 0,0:00:04.60,0:00:05.11,Default,,0,0,0,,{\fnTrebuchet MS\blur1\c&H00FFFFFF&\3c&H00000000&}MAIN AAJ EK\N{\c&H0000E6FF&\3c&H00000000&\blur2\fscx110\fscy110}NAYAA{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1} GEM KHEL
+Dialogue: 0,0:00:05.11,0:00:05.39,Default,,0,0,0,,{\fnTrebuchet MS\blur1\c&H00FFFFFF&\3c&H00000000&}MAIN AAJ EK\NNAYAA {\c&H00FFFF00&\3c&H00000000&\blur2\fscx110\fscy110}GEM{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1} KHEL
+Dialogue: 0,0:00:05.39,0:00:05.82,Default,,0,0,0,,{\fnTrebuchet MS\blur1\c&H00FFFFFF&\3c&H00000000&}MAIN AAJ EK\NNAYAA GEM {\c&H001818FF&\3c&H00000000&\blur2\fscx110\fscy110}KHEL{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1}
+Dialogue: 0,0:00:05.84,0:00:06.02,Default,,0,0,0,,{\fnVerdana\blur1\c&H00FFFFFF&\3c&H00000000&}{\c&H0000FF33&\3c&H00000000&\blur2\fscx110\fscy110}RAHAA{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1} HOON AND
+Dialogue: 0,0:00:06.02,0:00:06.39,Default,,0,0,0,,{\fnVerdana\blur1\c&H00FFFFFF&\3c&H00000000&}RAHAA {\c&H0000E6FF&\3c&H00000000&\blur2\fscx110\fscy110}HOON{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1} AND
+Dialogue: 0,0:00:06.39,0:00:06.90,Default,,0,0,0,,{\fnVerdana\blur1\c&H00FFFFFF&\3c&H00000000&}RAHAA HOON {\c&H00FFFF00&\3c&H00000000&\blur2\fscx110\fscy110}AND{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1}
+Dialogue: 0,0:00:08.00,0:00:08.26,Default,,0,0,0,,{\fnArial\blur1\c&H00FFFFFF&\3c&H00000000&}{\c&H001818FF&\3c&H00000000&\blur2\fscx110\fscy110}HE{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1} JUST WON\NTHE WHOLE MATCH
+Dialogue: 0,0:00:08.26,0:00:08.71,Default,,0,0,0,,{\fnArial\blur1\c&H00FFFFFF&\3c&H00000000&}HE {\c&H0000FF33&\3c&H00000000&\blur2\fscx110\fscy110}JUST{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1} WON\NTHE WHOLE MATCH
+Dialogue: 0,0:00:08.71,0:00:08.91,Default,,0,0,0,,{\fnArial\blur1\c&H00FFFFFF&\3c&H00000000&}HE JUST {\c&H0000E6FF&\3c&H00000000&\blur2\fscx110\fscy110}WON{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1}\NTHE WHOLE MATCH
+Dialogue: 0,0:00:08.91,0:00:09.26,Default,,0,0,0,,{\fnArial\blur1\c&H00FFFFFF&\3c&H00000000&}HE JUST WON\N{\c&H00FFFF00&\3c&H00000000&\blur2\fscx110\fscy110}THE{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1} WHOLE MATCH
+Dialogue: 0,0:00:09.26,0:00:09.79,Default,,0,0,0,,{\fnArial\blur1\c&H00FFFFFF&\3c&H00000000&}HE JUST WON\NTHE {\c&H001818FF&\3c&H00000000&\blur2\fscx110\fscy110}WHOLE{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1} MATCH
+Dialogue: 0,0:00:09.79,0:00:10.05,Default,,0,0,0,,{\fnArial\blur1\c&H00FFFFFF&\3c&H00000000&}HE JUST WON\NTHE WHOLE {\c&H0000FF33&\3c&H00000000&\blur2\fscx110\fscy110}MATCH{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1}
+Dialogue: 0,0:00:10.07,0:00:10.50,Default,,0,0,0,,{\fnImpact\blur1\c&H00FFFFFF&\3c&H00000000&}{\c&H0000E6FF&\3c&H00000000&\blur2\fscx110\fscy110}WAIT{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1} WHAT NO\NWAY ZINDAGEE MEN
+Dialogue: 0,0:00:10.50,0:00:10.70,Default,,0,0,0,,{\fnImpact\blur1\c&H00FFFFFF&\3c&H00000000&}WAIT {\c&H00FFFF00&\3c&H00000000&\blur2\fscx110\fscy110}WHAT{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1} NO\NWAY ZINDAGEE MEN
+Dialogue: 0,0:00:10.70,0:00:11.07,Default,,0,0,0,,{\fnImpact\blur1\c&H00FFFFFF&\3c&H00000000&}WAIT WHAT {\c&H001818FF&\3c&H00000000&\blur2\fscx110\fscy110}NO{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1}\NWAY ZINDAGEE MEN
+Dialogue: 0,0:00:11.07,0:00:11.58,Default,,0,0,0,,{\fnImpact\blur1\c&H00FFFFFF&\3c&H00000000&}WAIT WHAT NO\N{\c&H0000FF33&\3c&H00000000&\blur2\fscx110\fscy110}WAY{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1} ZINDAGEE MEN
+Dialogue: 0,0:00:11.58,0:00:11.86,Default,,0,0,0,,{\fnImpact\blur1\c&H00FFFFFF&\3c&H00000000&}WAIT WHAT NO\NWAY {\c&H0000E6FF&\3c&H00000000&\blur2\fscx110\fscy110}ZINDAGEE{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1} MEN
+Dialogue: 0,0:00:11.86,0:00:12.29,Default,,0,0,0,,{\fnImpact\blur1\c&H00FFFFFF&\3c&H00000000&}WAIT WHAT NO\NWAY ZINDAGEE {\c&H00FFFF00&\3c&H00000000&\blur2\fscx110\fscy110}MEN{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1}
+Dialogue: 0,0:00:12.31,0:00:12.49,Default,,0,0,0,,{\fnArial Black\blur1\c&H00FFFFFF&\3c&H00000000&}{\c&H001818FF&\3c&H00000000&\blur2\fscx110\fscy110}PAHALEE{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1} BAAR THANK\NYOU SO MUCH
+Dialogue: 0,0:00:12.49,0:00:12.86,Default,,0,0,0,,{\fnArial Black\blur1\c&H00FFFFFF&\3c&H00000000&}PAHALEE {\c&H0000FF33&\3c&H00000000&\blur2\fscx110\fscy110}BAAR{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1} THANK\NYOU SO MUCH
+Dialogue: 0,0:00:12.86,0:00:13.39,Default,,0,0,0,,{\fnArial Black\blur1\c&H00FFFFFF&\3c&H00000000&}PAHALEE BAAR {\c&H0000E6FF&\3c&H00000000&\blur2\fscx110\fscy110}THANK{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1}\NYOU SO MUCH
+Dialogue: 0,0:00:13.39,0:00:13.65,Default,,0,0,0,,{\fnArial Black\blur1\c&H00FFFFFF&\3c&H00000000&}PAHALEE BAAR THANK\N{\c&H00FFFF00&\3c&H00000000&\blur2\fscx110\fscy110}YOU{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1} SO MUCH
+Dialogue: 0,0:00:13.65,0:00:14.10,Default,,0,0,0,,{\fnArial Black\blur1\c&H00FFFFFF&\3c&H00000000&}PAHALEE BAAR THANK\NYOU {\c&H001818FF&\3c&H00000000&\blur2\fscx110\fscy110}SO{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1} MUCH
+Dialogue: 0,0:00:14.10,0:00:14.28,Default,,0,0,0,,{\fnArial Black\blur1\c&H00FFFFFF&\3c&H00000000&}PAHALEE BAAR THANK\NYOU SO {\c&H0000FF33&\3c&H00000000&\blur2\fscx110\fscy110}MUCH{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1}
+Dialogue: 0,0:00:14.30,0:00:14.65,Default,,0,0,0,,{\fnTrebuchet MS\blur1\c&H00FFFFFF&\3c&H00000000&}{\c&H0000E6FF&\3c&H00000000&\blur2\fscx110\fscy110}FOR{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1} WATCHING EVERYONE
+Dialogue: 0,0:00:14.65,0:00:15.18,Default,,0,0,0,,{\fnTrebuchet MS\blur1\c&H00FFFFFF&\3c&H00000000&}FOR {\c&H00FFFF00&\3c&H00000000&\blur2\fscx110\fscy110}WATCHING{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1} EVERYONE
+Dialogue: 0,0:00:15.18,0:00:15.44,Default,,0,0,0,,{\fnTrebuchet MS\blur1\c&H00FFFFFF&\3c&H00000000&}FOR WATCHING {\c&H001818FF&\3c&H00000000&\blur2\fscx110\fscy110}EVERYONE{\c&H00FFFFFF&\3c&H00000000&\fscx100\fscy100\blur1}

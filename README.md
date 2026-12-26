@@ -1,125 +1,42 @@
-# 💸 Money Printer — Autonomous Social Media Shorts & Reels Engine
+# 💸 Money Printer
 
 <p align="center">
-  <img src="assets/banner.svg" alt="Money Printer Banner" width="100%" />
+  <img src="assets/banner.svg" alt="Money Printer" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3.12+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.12+" />
-  <img src="https://img.shields.io/badge/FFmpeg-9.0+-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
-  <img src="https://img.shields.io/badge/Groq-Whisper_v3-F55036?style=for-the-badge&logo=fastapi&logoColor=white" alt="Groq Whisper" />
-  <img src="https://img.shields.io/badge/YouTube_Shorts-Ready-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Shorts" />
-  <img src="https://img.shields.io/badge/Instagram_Reels-Ready-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Reels" />
-  <img src="https://img.shields.io/badge/Facebook_Reels-Ready-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook Reels" />
+  <img src="https://img.shields.io/badge/Rust-2024-B7410E?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
+  <img src="https://img.shields.io/badge/YouTube_Shorts-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Shorts" />
+  <img src="https://img.shields.io/badge/Instagram_Reels-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram Reels" />
+  <img src="https://img.shields.io/badge/Facebook_Reels-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook Reels" />
 </p>
 
-<p align="center">
-  <b>A 100% self-hosted, autonomous content machine. Automatically monitors top creators, clips viral 60-second highlights, composites high-retention split-screen gameplay, burns kinetic karaoke captions, and broadcasts simultaneously to YouTube, Instagram, and Facebook with zero disk accumulation.</b>
-</p>
+Every day this program takes new long videos from the 18 channels below, cuts the best moments out of
+them, adds subtitles, and posts them: **at least 10 shorts a day on each of YouTube, Instagram and
+Facebook**.
 
----
+> Only post what you may post. Most creators do not allow others to upload their videos, and a few
+> copyright strikes close a channel. `RIGHTS_ACKNOWLEDGED=true` says that you have the right to do it.
 
-## 🎬 The Viral Split-Screen Format
+## What it does
 
-<p align="center">
-  <img src="assets/split_preview.svg" alt="Split-Screen Layout Format" width="380" />
-</p>
+<img src="assets/design.svg" alt="The design of a short" width="200" align="right" />
 
-The engine formats every clip into the industry-standard **9:16 vertical canvas (1080×1920)** with dynamic visual balance designed for peak audience retention:
+1. **Looks for new videos** once an hour. Shorts and live streams are left out. Brand-new videos go
+   first; after that every channel gets its turn. No video is used twice.
+2. **Listens** to the video (Whisper) and lets an AI choose the 4 best moments of up to 60 seconds.
+3. **Draws the short** in 1080×1920: the video in the middle, a blurred and darkened copy of it
+   behind, and big subtitles in which the spoken word lights up. Hindi is written in Roman letters.
+4. **Writes** a title, a description, a caption and hashtags for each short, and names the creator.
+5. **Posts** evenly between 8:00 and 21:30 Indian time: 10 a day on YouTube, 12 on Instagram, 12 on
+   Facebook. What was missed is made up for later the same day.
 
-```text
-┌─────────────────────────────────────────┐
-│                                         │
-│               TOP HALF                  │  1080 × 960 px
-│         Creator Video Content           │  Original Creator Audio
-│                                         │
-├─────────────────────────────────────────┤
-│       ★ KINETIC KARAOKE SUBTITLES ★     │  Word-synced neon highlights
-├─────────────────────────────────────────┤
-│                                         │
-│              BOTTOM HALF                │  1080 × 960 px
-│      Satisfying Gameplay Footage        │  Rotates GTA 5, Minecraft &
-│                                         │  Subway Surfers (Muted)
-└─────────────────────────────────────────┘
-```
+About a day's worth of finished shorts is always kept ready, so a day without downloads does not
+stop the posting. When something is wrong (an expired key, YouTube refusing downloads, fewer than 10
+shorts yesterday), the run on GitHub turns red once a day and GitHub sends you an email.
 
----
-
-## ⚡ High-Level System Architecture
-
-```mermaid
-flowchart TD
-    subgraph INGESTION ["📡 1. Automated Detection & Ingestion"]
-        A[18 Monitored Creator Channels] -->|YouTube Data API v3 & RSS| B(Autopilot Poller)
-        C[Local Dropzone: queue/] -->|Spool Watcher| B
-        B -->|Detect New Videos| D[Format & Duration Probe]
-        D -->|Filter Shorts <= 60s| E[Target Full-Length Regular Videos]
-    end
-
-    subgraph PROCESSING ["🧠 2. AI Intelligence & Rendering"]
-        E -->|yt-dlp 8-Fragment Stream| F[Download 1080p Source]
-        F -->|Audio Extraction| G[Groq Whisper-Large-v3-Turbo]
-        G -->|Timestamped Word Transcript| H[Qwen 3.8 27B AI Planner]
-        H -->|Identify Top 3 Viral Moments| I[60-Second Segment Plans]
-        I -->|FFmpeg Multi-Threaded Compositor| J[Split Screen Rendering Engine]
-        K[Local Gameplay Bank: GTA 5 / Minecraft / Subway Surfers] -->|Full-Timeline Random Offset| J
-        G -->|ASS Subtitle Generator| L[Neon Karaoke Subtitles]
-        L --> J
-    end
-
-    subgraph DISTRIBUTION ["🚀 3. Multi-Platform Distribution"]
-        J -->|1080x1920 MP4| M{Optimal Schedule Timetable}
-        M -->|OAuth v3| N[YouTube Shorts: Splitzzz]
-        M -->|Meta Graph API v26.0| O[Instagram Reels: @splitzz.isodope]
-        M -->|Page API v26.0| P[Facebook Reels: Splitzz]
-    end
-
-    subgraph PURGE ["🧹 4. Zero-Disk Auto-Purge"]
-        N & O & P --> Q[Post-Upload Verification]
-        Q -->|Instant Deletion| R[Purge Raw Source, Audio & Rendered Clips]
-        R --> S[(SQLite Ledger: Never Repeat Posted Videos)]
-    end
-```
-
----
-
-## 🌟 Core Features & Superpowers
-
-### 🤖 1. Hands-Free Channel Autopilot
-- Continuously tracks **18 top creator channels** (MrBeast, Outdoor Boys, CarryMinati, IShowSpeed, BeastBoyShub, GothamChess, Dream, etc.).
-- Probes official YouTube Data API metadata to filter out existing Shorts and grab only **full-length regular videos**.
-- Seamlessly adds new videos into `links.txt` without requiring browser cookies or hitting scraping timeouts.
-
-### 🎮 2. Dynamic Gameplay Rotation & Random Seeking
-- **Automatic Game Cycling**: Rotates across **GTA 5 Stunts**, **Minecraft Parkour**, and **Subway Surfers** so consecutive clips never feature the same game.
-- **12+ Local Gameplay Videos**: Cycles across multiple high-bitrate footage files in `assets/gameplay/`.
-- **Full-Timeline Random Offset**: Rather than playing from the same spot, the engine seeks randomly across the **entire 10–30 minute length** of the gameplay file (`random.uniform(0.0, max_start)`). Every Short gets an exciting, unique scene!
-
-### ⚡ 3. Blazing Fast Rendering & Dual AI Pipeline
-- **Dual AI Engine (Groq + Free LLM APIs)**: Integrates official Groq (`qwen/qwen3.8-27b`) alongside permanent free OpenAI-compatible LLMs (from [awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis) such as OVHcloud `Meta-Llama-3_3-70B-Instruct`, OpenRouter, Mistral, or Gemini). If Groq hits a token ceiling, the engine switches to the free LLM endpoint automatically without user intervention or dropped jobs.
-- **Top 3 Viral Highlight Extraction**: Instead of chopping an entire video into 45 redundant parts, AI extracts the **top 3 viral 60-second highlights** (15x faster turnaround!).
-- **Hardware-Accelerated FFmpeg**: Configured with `-preset veryfast`, `-sws_flags bicubic`, and `-threads 0` multi-core CPU encoding.
-- **Instant Transcription**: Uses Groq `whisper-large-v3-turbo` with built-in compression to process even 90-minute episodes under Groq's 25 MB file limit.
-
-### ⏰ 4. Non-Stop 24/7 Production & Batch Slot Publishing
-- **Continuous Background Production**: The pipeline operates 24/7 downloading, transcribing, clipping, and rendering 1080×1920 MP4s into a ready-to-publish queue regardless of whether an upload slot is open.
-- **3 Videos Minimum Per Scheduled Slot**: When an audience engagement window arrives (IST), the publisher uploads **at least 3 videos minimum** for that platform (with 15-second natural spacing between uploads in the batch), then pauses uploads on that platform until its next window while continuing background production.
-- **Safety Daily Limits**: Configured with up to 50 uploads per day per platform across morning, afternoon, and evening peak slots.
-
-### 🗑️ 5. Zero-Disk Accumulation (Auto-Purge)
-- Automatically purges raw source downloads, intermediate audio files, thumbnails, and rendered MP4s immediately after uploading.
-- Prevents disk exhaustion (`[Errno 28] No space left on device`) and keeps your drive clean.
-- SQLite audit records prevent ever repeating or re-downloading previously processed content.
-
-### 🌐 6. Live Mission Control Web Dashboard (`http://localhost:5050`)
-- **Real-Time Health Status**: Live status monitors for YouTube, Instagram, Facebook, Groq AI, and FFmpeg.
-- **Dropzone File Upload**: Drag-and-drop local video files directly from your browser.
-- **Quick Queue**: Paste any YouTube link to process on-demand.
-- **Published Ledger**: Direct permalinks to all live published Shorts and Reels.
-
----
-
-## 📺 Configured 18 Monitored Creators
+## The 18 channels
 
 | # | Creator | Channel ID | YouTube Handle | Category |
 | :---: | :--- | :--- | :--- | :--- |
@@ -142,183 +59,65 @@ flowchart TD
 | 17 | **FlameFrags** | `UCvYPobTo42NM36X7VC4dLhA` | `@flamefragsmc` | Minecraft Tournaments |
 | 18 | **Donut** | `UCL6JmiMXKoXS6bpP1D3bk8g` | `@donut` | Automotive / Restoration / Racing |
 
----
+Add or switch off channels in [`channels.toml`](channels.toml). All other settings are there too:
+shorts per day, times, length, colors.
 
-## 🚀 Quick Start Guide
+## Running it on GitHub
 
-### 1. Prerequisites
-- **Python 3.12+**
-- **FFmpeg & FFprobe** installed and added to your system `PATH`.
-- **Node.js** (for yt-dlp player challenge extraction).
+The workflow [`autopilot.yml`](.github/workflows/autopilot.yml) runs twice an hour. It needs these
+[repository secrets](https://github.com/Naserkhan07/money-printer/settings/secrets/actions):
 
-### 2. Installation
-```powershell
-# Clone the repository
-git clone https://github.com/Naserkhan07/money-printer.git
-cd money-printer
-
-# Set up virtual environment
-python -m venv .venv
-.\.venv\Scripts\activate
-
-# Install dependencies
-pip install -r requirements.txt # or pip install -e .
-```
-
-### 3. Setup Environment Variables
-Copy `.env.example` to `.env` and fill in your API credentials:
-```powershell
-cp .env.example .env
-```
-Key credentials required:
-- `GROQ_API_KEY`: Primary AI transcription and metadata generation ([Groq Console](https://console.groq.com/)).
-- `FREE_LLM_BASE_URL`: Zero-key OpenAI-compatible endpoint from [awesome-free-llm-apis](https://github.com/mnfst/awesome-free-llm-apis) (defaults to OVHcloud Kepler `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1`).
-- `FREE_LLM_MODEL`: Model name (defaults to `Meta-Llama-3_3-70B-Instruct`).
-- `MIN_UPLOADS_PER_SLOT`: Minimum number of videos to upload when a slot opens (defaults to `3`).
-- `client_secret.json`: Downloaded from Google Cloud Console with YouTube Data API enabled.
-- `INSTAGRAM_ACCESS_TOKEN`: Meta Graph API token for Instagram Professional accounts.
-- `FACEBOOK_PAGE_ID` & `FACEBOOK_ACCESS_TOKEN`: Page token for Facebook Reels.
-
-### 4. Verify System & Token Health
-Run the built-in diagnostic preflight tool:
-```powershell
-.\preflight.bat
-```
-*(or run: `python -m shorts_bot.preflight`)*
-
-Expected output:
-```text
-============================================================
-🚀 AUTO-POSTER System & Token Health Preflight
-============================================================
-Overall Status: HEALTHY
-
-[TOOLS]
-  ✅ ffmpeg: READY
-  ✅ ffprobe: READY
-
-[SERVICES & PLATFORMS]
-  ✅ Groq: READY (qwen/qwen3.8-27b (+Free LLM ready (Meta-Llama-3_3-70B-Instruct)) | whisper-large-v3-turbo)
-  ✅ YouTube: READY (Splitzzz)
-  ✅ Instagram: READY (@splitzz.isodope)
-  ✅ Facebook: READY (Splitzz)
-  ✅ Cloudinary: CONFIGURED (Root)
-============================================================
-```
-
----
-
-## ⚡ Autonomous Cloud Automation via GitHub Actions
-
-Money Printer can run **100% autonomously in the cloud via GitHub Actions** without needing external hosting, credit cards, or keeping your local computer powered on.
-
----
-
-### 🌟 How the GitHub Actions Cloud Engine Works
-
-- **24/7 Scheduled Execution:** Runs every **30 minutes** via GitHub Actions cron to monitor all 18 creator channels, pull regular long-form videos, extract top 3 viral highlights, and multi-post to YouTube, Instagram, and Facebook during scheduled audience windows.
-- **Instant On-Demand Processing (`workflow_dispatch`):** Go to the **Actions** tab $\rightarrow$ select **💸 Money Printer** $\rightarrow$ click **Run workflow**. You can optionally paste any YouTube link to process immediately!
-- **Push to Queue (`links.txt`):** If you commit or edit `links.txt` on GitHub, the workflow triggers instantly to process the new video.
-- **Rich Mission Control Run Summary:** Every workflow run prints the full Mission Control Markdown report with live pipeline stages, upload schedules, and published links right in the GitHub Actions summary tab!
-- **State Persistence:** Automatically commits updated download ledgers and caches `assets/gameplay` and `work/jobs.db` across runs so content is never repeated.
-
----
-
-### 🔑 1-Minute Setup: Add GitHub Repository Secrets
-
-Go to your repository: [**Settings $\rightarrow$ Secrets and variables $\rightarrow$ Actions $\rightarrow$ New repository secret**](https://github.com/Naserkhan07/money-printer/settings/secrets/actions) and add:
-
-| Secret Name | Description / Value |
+| Secret | What it is |
 | :--- | :--- |
-| `GROQ_API_KEY` | Your Groq API key (`gsk_...`) |
-| `YOUTUBE_TOKEN_JSON` | Raw JSON text from your local `youtube_token.json` |
-| `CLIENT_SECRET_JSON` | Raw JSON text from your local `client_secret.json` |
-| `INSTAGRAM_ACCESS_TOKEN` | Meta Graph API user token for `@splitzz.isodope` |
-| `FACEBOOK_ACCESS_TOKEN` | Facebook Page access token for `Splitzz` |
-| `INSTAGRAM_USER_ID` | `17841432791787477` *(optional, has default)* |
-| `FACEBOOK_PAGE_ID` | `1231108530089378` *(optional, has default)* |
-| `FREE_LLM_BASE_URL` | `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1` *(optional, has default)* |
-| `FREE_LLM_MODEL` | `Meta-Llama-3_3-70B-Instruct` *(optional, has default)* |
-| `CLOUDINARY_CLOUD_NAME` | `Root` *(optional)* |
-| `CLOUDINARY_API_KEY` | `576862343758742` *(optional)* |
-| `CLOUDINARY_API_SECRET` | `0BjwQ0SKiNmG__XaV_pYgWWlrbM` *(optional)* |
+| `YOUTUBE_TOKEN_JSON` | Content of `youtube_token.json` (see below) |
+| `INSTAGRAM_ACCESS_TOKEN` | Lasting key of the Facebook page that is connected to Instagram |
+| `FACEBOOK_ACCESS_TOKEN` | The same key |
+| `GROQ_API_KEY` | From the [Groq console](https://console.groq.com/): subtitles and texts |
+| `GEMINI_API_KEY` | Optional, from [Google AI Studio](https://aistudio.google.com/app/api-keys): choosing the best moments |
+| `YTDLP_COOKIES` | Content of a `cookies.txt` of a signed-in YouTube account. YouTube often refuses GitHub's computers without it, and it has to be exported again when it is out of date |
 
----
+Under *Settings → Actions → General → Workflow permissions*, choose *Read and write permissions*.
 
-### ⚙️ Enable Workflow Read & Write Permissions
+To try it without posting: *Actions → Money Printer → Run workflow*, and tick *Practice*. That also
+tests all keys. The shorts can then be downloaded from the page of the run.
 
-To allow the workflow to commit updated queue ledgers back to the repository:
-1. In your GitHub repo, go to **Settings** $\rightarrow$ **Actions** $\rightarrow$ **General**.
-2. Scroll to **Workflow permissions**.
-3. Select **Read and write permissions**.
-4. Click **Save**.
+## Running it on your own computer
 
-That's it! Your autonomous Money Printer machine is active and running in GitHub Actions!
+YouTube refuses a home connection much less often than GitHub. Install
+[Rust](https://rustup.rs), [FFmpeg](https://ffmpeg.org/download.html), [Node.js](https://nodejs.org)
+and yt-dlp (`pip install -U "yt-dlp[default]"`), copy `.env.example` to `.env` and fill it in. Then:
 
----
+| Command | What it does |
+| :--- | :--- |
+| `start.bat` or `cargo run --release -- start` | Keeps going, with a dashboard at <http://localhost:5050> |
+| `cargo run --release -- check` | Tests all programs, keys and channels; posts nothing |
+| `cargo run --release -- run --practice` | Makes shorts into `work/practice/clips`; posts nothing |
+| `cargo run --release -- run` | One round of posting and making |
+| `cargo run --release -- status` | What was posted, and what is ready |
+| `cargo run --release -- login youtube` | Signs in to YouTube with `client_secret.json` and makes `youtube_token.json` |
+| `cargo run --release -- login meta` | Makes a lasting key for Instagram and Facebook |
 
-## 🎮 Launching Locally
+**Never let GitHub and your computer run at the same time**: each keeps its own notes, so everything
+would be posted twice. To switch GitHub off: *Actions → Money Printer → ⋯ → Disable workflow*.
 
-### Option 1: One-Click Startup (Recommended)
-Double-click [`start.bat`](file:///c:/Users/Naveed/Documents/money%20printer/start.bat). It automatically starts:
-1. **Live Mission Control Dashboard** at `http://localhost:5050`.
-2. **Autonomous Background Worker** (Autopilot poller + queue downloader + uploader).
+To make shorts of a certain video, add its address to `links.txt`, or put a video file into `queue/`.
 
-### Option 2: Running Individual Services
-- **Start Web Dashboard only**:
-  ```powershell
-  .\start_dashboard.bat
-  ```
-- **Start Background Automation Worker only**:
-  ```powershell
-  .\start_worker.bat
-  ```
+## How the code is laid out
 
----
+| File | Job |
+| :--- | :--- |
+| `engine.rs` | One round of work: what to post, which video is next, what to do when something fails |
+| `schedule.rs` | How many shorts are due by which time |
+| `state.rs` | The bot's memory, `state/state.json` |
+| `youtube.rs` | Reading channels, and downloading with yt-dlp |
+| `studio.rs` | From a video to finished shorts |
+| `media.rs`, `captions.rs`, `hindi.rs` | The design, the subtitles, Hindi in Roman letters |
+| `ai.rs`, `text.rs` | Whisper, choosing moments, titles, descriptions, captions |
+| `platforms/` | Posting to YouTube, Instagram and Facebook |
+| `dashboard.rs`, `report.rs`, `login.rs` | The dashboard, the overview, getting keys |
 
-## 📁 Repository Structure
+`cargo test` runs all tests. They post nothing and need no internet.
 
-```text
-money-printer/
-├── assets/
-│   └── gameplay/               # High-res local gameplay (GTA 5, Minecraft, Subway Surfers)
-├── queue/                      # Dropzone for local video processing
-├── shorts_bot/                 # Core modular engine package
-│   ├── ai.py                   # Groq Whisper transcription & Qwen metadata planner
-│   ├── autopilot.py            # Zero-quota 18-channel YouTube monitor
-│   ├── captions.py             # Word-synced ASS karaoke subtitles generator
-│   ├── config.py               # Central configuration parser
-│   ├── dashboard.py            # Mission Control web dashboard & API
-│   ├── db.py                   # SQLite repository & deduplication ledger
-│   ├── downloader.py           # yt-dlp multi-fragment stream downloader
-│   ├── facebook.py             # Facebook Reels Graph API publisher
-│   ├── file_queue.py           # Execution coordinator & retry orchestrator
-│   ├── gameplay.py             # Split-screen gameplay manager & random seeker
-│   ├── instagram.py            # Instagram Reels Graph API publisher
-│   ├── media.py                # Multi-threaded FFmpeg rendering engine
-│   ├── preflight.py            # Diagnostic health checker
-│   ├── scheduler.py            # Multi-slot audience timetable scheduler
-│   ├── spool.py                # Local queue/ dropzone watcher
-│   └── youtube.py              # YouTube Data API v3 publisher
-├── .github/workflows/
-│   └── autopilot.yml           # Autonomous 24/7 GitHub Actions Cloud Workflow
-├── .env.example                # Safe environment variable template
-├── channels.toml               # Creator channels list & scheduling settings
-├── dashboard.py                # Dashboard runner
-├── instagram_captions.txt      # Caption rotation lines
-├── instagram_hashtags.txt      # High-engagement hashtag bank
-├── links.txt                   # Active queue of URLs to download
-├── main.py                     # Main CLI entrypoint
-├── preflight.bat               # Health check launcher
-├── pyproject.toml              # Build & dependency metadata
-├── requirements.txt            # Production Python package dependencies
-├── start.bat                   # One-click dual launcher
-├── start_dashboard.bat         # Dashboard batch launcher
-└── start_worker.bat            # Worker batch launcher
-```
+## License
 
----
-
-## 📄 License
-
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
+MIT, see [LICENSE](LICENSE).

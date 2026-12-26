@@ -1,6 +1,6 @@
-# Every Instagram Reel receives 30 unique hashtags from this requested pool.
-# Instagram permits at most 30 hashtags per caption, so the workflow removes duplicates
-# and rotates the pool between clips instead of discarding the six tags beyond that limit.
+# The hashtags for Instagram and Facebook, one on each line.
+# Instagram allows five on a reel: two are about the short itself, three come from this list,
+# and every short gets different ones.
 #viral
 #viralllllllllllllllllllll
 #trending
