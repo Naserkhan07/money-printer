@@ -1,13 +1,234 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-26T14:54:57.941870680Z",
+  "last_check": "2026-12-26T16:03:51.814762050Z",
   "failures": 0,
   "pauses": {},
   "reported": {
     "login": "2026-12-26",
     "stock": "2026-12-26"
   },
-  "clips": [],
+  "clips": [
+    {
+      "id": "ausVIMcpl1Y-1",
+      "video_id": "ausVIMcpl1Y",
+      "channel": "DiscoveryChannelInd",
+      "number": 1,
+      "seconds": 45.0,
+      "title": "The 1846 Gold Rush: A 2,000-Mile Journey to California #Shorts",
+      "youtube_description": "Explore the perilous 1846 migration of 1,600 pioneers crossing the American West. This clip from Expedition Unknown details the 2,000-mile trek to California, highlighting the lack of modern infrastructure and the urgent need to beat winter storms.\n\nSource: Historic Finds Worth Chasing! | Expedition Unknown S1, S2, S4, S7 & S8 | Discovery Channel India — DiscoveryChannelInd\nhttps://www.youtube.com/watch?v=ausVIMcpl1Y\n\n#Shorts",
+      "instagram_caption": "Imagine a 2,000-mile journey on foot and by wagon with no roads or railroads. In 1846, 1,600 pioneers faced the untamed wilderness to reach California. Discover the history behind this massive migration in Expedition Unknown.\n\nCredit: DiscoveryChannelInd\n\n#history #expedition #viral #viralllllllllllllllllllll #trending",
+      "facebook_caption": "The 1846 Gold Rush: A 2,000-Mile Journey to California\n\nExplore the perilous 1846 migration of 1,600 pioneers crossing the American West. This clip from Expedition Unknown details the 2,000-mile trek to California, highlighting the lack of modern infrastructure and the urgent need to beat winter storms.\n\nCredit: DiscoveryChannelInd\n\n#history #expedition #viral #viralllllllllllllllllllll #trending",
+      "made": "2026-12-26T16:11:44.943640450Z",
+      "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-26T16:22:35.004035792Z",
+          "url": "https://www.youtube.com/shorts/mKyz-1LGHtI"
+        },
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-26T16:23:45.128305272Z",
+          "url": "https://www.instagram.com/reel/DhaxiOUBUzW/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-26T16:27:56.084575436Z",
+          "url": "https://www.facebook.com/reel/2754876698261880/"
+        }
+      }
+    },
+    {
+      "id": "ausVIMcpl1Y-2",
+      "video_id": "ausVIMcpl1Y",
+      "channel": "DiscoveryChannelInd",
+      "number": 2,
+      "seconds": 50.0,
+      "title": "Donner Party: The Storm That Changed History | Expedition Unknown #Shorts",
+      "youtube_description": "Historian Frank Mullen explains how a late start and a massive snowstorm trapped the Donner Party in the Sierra Nevadas. Discover the specific weather conditions that turned their journey into a historic tragedy.\n\nSource: Historic Finds Worth Chasing! | Expedition Unknown S1, S2, S4, S7 & S8 | Discovery Channel India — DiscoveryChannelInd\nhttps://www.youtube.com/watch?v=ausVIMcpl1Y\n\n#Shorts",
+      "instagram_caption": "They were just a few miles from the summit when the storm hit. 🏔️ Historian Frank Mullen reveals why the Donner Party’s timing was their greatest enemy.\n\nCredit: DiscoveryChannelInd\n\n#history #expedition #explorepage #fyp #creator",
+      "facebook_caption": "Donner Party: The Storm That Changed History | Expedition Unknown\n\nHistorian Frank Mullen explains how a late start and a massive snowstorm trapped the Donner Party in the Sierra Nevadas. Discover the specific weather conditions that turned their journey into a historic tragedy.\n\nCredit: DiscoveryChannelInd\n\n#history #expedition #explorepage #fyp #creator",
+      "made": "2026-12-26T16:11:45.359932612Z",
+      "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-26T16:23:19.641567880Z",
+          "url": "https://www.youtube.com/shorts/tjN-4Du8_Is"
+        },
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-26T16:26:03.798700759Z",
+          "url": "https://www.instagram.com/reel/DhaxzJsBJoo/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-26T16:29:53.264279214Z",
+          "url": "https://www.facebook.com/reel/1733848204774169/"
+        }
+      }
+    },
+    {
+      "id": "ausVIMcpl1Y-3",
+      "video_id": "ausVIMcpl1Y",
+      "channel": "DiscoveryChannelInd",
+      "number": 3,
+      "seconds": 55.0,
+      "title": "Inside the Spruce Goose: The World's Largest Wooden Plane #Shorts",
+      "youtube_description": "Josh joins aviation expert Bud Vardy aboard the Spruce Goose to explore its massive 320-foot wingspan. Discover why this record-breaking seaplane is made of wood and sit in Howard Hughes' original pilot's chair.\n\nSource: Historic Finds Worth Chasing! | Expedition Unknown S1, S2, S4, S7 & S8 | Discovery Channel India — DiscoveryChannelInd\nhttps://www.youtube.com/watch?v=ausVIMcpl1Y\n\n#Shorts",
+      "instagram_caption": "It’s bigger than a football field and made of wood! 🪵✈️ Josh gets to sit in Howard Hughes' pilot's chair on the legendary Spruce Goose. Would you dare to fly the largest propeller-driven plane ever built?\n\nCredit: DiscoveryChannelInd\n\n#aviation #history #contentcreator #smallcreator #smallcreatorindia",
+      "facebook_caption": "Inside the Spruce Goose: The World's Largest Wooden Plane\n\nJosh joins aviation expert Bud Vardy aboard the Spruce Goose to explore its massive 320-foot wingspan. Discover why this record-breaking seaplane is made of wood and sit in Howard Hughes' original pilot's chair.\n\nCredit: DiscoveryChannelInd\n\n#aviation #history #contentcreator #smallcreator #smallcreatorindia",
+      "made": "2026-12-26T16:11:45.851544713Z",
+      "posts": {}
+    },
+    {
+      "id": "ausVIMcpl1Y-4",
+      "video_id": "ausVIMcpl1Y",
+      "channel": "DiscoveryChannelInd",
+      "number": 4,
+      "seconds": 45.0,
+      "title": "Expedition Unknown: The Deadly Danger of Yamashita's Treasure Hunt #Shorts",
+      "youtube_description": "In this clip from Expedition Unknown, the team experiences a powerful shockwave while searching for Yamashita's treasure. They discuss the lethal risks of unexploded ordnance and head to the Alaminos coast to investigate new leads on the buried gold.\n\nSource: Historic Finds Worth Chasing! | Expedition Unknown S1, S2, S4, S7 & S8 | Discovery Channel India — DiscoveryChannelInd\nhttps://www.youtube.com/watch?v=ausVIMcpl1Y\n\n#Shorts",
+      "instagram_caption": "That shockwave was felt from 40 feet away! 🚨 If you were standing right on top of that helmet, you'd be dead. Join the team as they navigate the deadly dangers of the Yamashita treasure hunt in the Philippines.\n\nCredit: DiscoveryChannelInd\n\n#treasure #discovery #growingcreator #reelsinstagram #instagood",
+      "facebook_caption": "Expedition Unknown: The Deadly Danger of Yamashita's Treasure Hunt\n\nIn this clip from Expedition Unknown, the team experiences a powerful shockwave while searching for Yamashita's treasure. They discuss the lethal risks of unexploded ordnance and head to the Alaminos coast to investigate new leads on the buried gold.\n\nCredit: DiscoveryChannelInd\n\n#treasure #discovery #growingcreator #reelsinstagram #instagood",
+      "made": "2026-12-26T16:11:46.243071371Z",
+      "posts": {}
+    },
+    {
+      "id": "nH02HGeAa-o-1",
+      "video_id": "nH02HGeAa-o",
+      "channel": "GothamChess",
+      "number": 1,
+      "seconds": 33.8,
+      "title": "GothamChess Reveals 8 Billion Total Views and 10M Subscribers #Shorts",
+      "youtube_description": "In this unfiltered AMA clip, GothamChess reflects on a record-breaking year, sharing that the channel has surpassed 10 million subscribers and recently hit 8 billion total views across all platforms.\n\nSource: GothamChess Unfiltered: Ask Me Anything — GothamChess\nhttps://www.youtube.com/watch?v=nH02HGeAa-o\n\n#Shorts",
+      "instagram_caption": "From 7 million to over 10 million subscribers in just one year. 🚀 GothamChess breaks down the mind-blowing stats behind 8 billion total views and calls it the craziest year of his life.\n\nCredit: GothamChess\n\n#chess #gothamchess #viralreels #socialmedia #explore",
+      "facebook_caption": "GothamChess Reveals 8 Billion Total Views and 10M Subscribers\n\nIn this unfiltered AMA clip, GothamChess reflects on a record-breaking year, sharing that the channel has surpassed 10 million subscribers and recently hit 8 billion total views across all platforms.\n\nCredit: GothamChess\n\n#chess #gothamchess #viralreels #socialmedia #explore",
+      "made": "2026-12-26T16:19:14.520371852Z",
+      "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-26T16:22:57.777154313Z",
+          "url": "https://www.youtube.com/shorts/Xm5qiEGx7L0"
+        },
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-26T16:24:55.432909173Z",
+          "url": "https://www.instagram.com/reel/DhaxqtDBK4k/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-26T16:29:11.057364412Z",
+          "url": "https://www.facebook.com/reel/1041788681698657/"
+        }
+      }
+    },
+    {
+      "id": "nH02HGeAa-o-2",
+      "video_id": "nH02HGeAa-o",
+      "channel": "GothamChess",
+      "number": 2,
+      "seconds": 47.7,
+      "title": "GothamChess Reveals the Blunder That Almost Beat Magnus Carlsen #Shorts",
+      "youtube_description": "In this AMA clip, GothamChess shares his most haunting chess blunder from eight years ago. He recounts a bullet game against Magnus Carlsen where he sacrificed a rook and was winning, only to miss the conversion with 20 seconds left on the clock.\n\nSource: GothamChess Unfiltered: Ask Me Anything — GothamChess\nhttps://www.youtube.com/watch?v=nH02HGeAa-o\n\n#Shorts",
+      "instagram_caption": "I was this close to beating Magnus Carlsen in his prime. 🤯 I sacrificed my rook, was completely winning, and had 20 seconds to convert. Instead, I made the blunder that still haunts me to this day. Watch the full story here!\n\nCredit: GothamChess\n\n#chess #gothamchess #dailycontent #creative #growth",
+      "facebook_caption": "GothamChess Reveals the Blunder That Almost Beat Magnus Carlsen\n\nIn this AMA clip, GothamChess shares his most haunting chess blunder from eight years ago. He recounts a bullet game against Magnus Carlsen where he sacrificed a rook and was winning, only to miss the conversion with 20 seconds left on the clock.\n\nCredit: GothamChess\n\n#chess #gothamchess #dailycontent #creative #growth",
+      "made": "2026-12-26T16:19:14.922387130Z",
+      "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-26T16:23:42.316735624Z",
+          "url": "https://www.youtube.com/shorts/g8Dz9CSEXhA"
+        },
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-26T16:27:02.493227270Z",
+          "url": "https://www.instagram.com/reel/Dhax6zYBpFv/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-26T16:31:10.018310976Z",
+          "url": "https://www.facebook.com/reel/1723048496200843/"
+        }
+      }
+    },
+    {
+      "id": "nH02HGeAa-o-3",
+      "video_id": "nH02HGeAa-o",
+      "channel": "GothamChess",
+      "number": 3,
+      "seconds": 25.2,
+      "title": "Why I Named My Channel Gotham Chess | The Origin Story #Shorts",
+      "youtube_description": "GothamChess reveals the humble origin of his channel name. He explains that in 2020, he simply combined his New York roots with his love for chess, never expecting anyone to watch. Now, he shares how the name has become so recognizable that he is recognized by fans on the street.\n\nSource: GothamChess Unfiltered: Ask Me Anything — GothamChess\nhttps://www.youtube.com/watch?v=nH02HGeAa-o\n\n#Shorts",
+      "instagram_caption": "I never thought anyone would actually watch my channel. 🤯 Back in 2020, I just combined my NYC roots with my love for chess and called it a day. Now people recognize me on the street! What a time to be alive. ♟️\n\nCredit: GothamChess\n\n#chess #gothamchess #instagramreels #reels #reelitfeelit",
+      "facebook_caption": "Why I Named My Channel Gotham Chess | The Origin Story\n\nGothamChess reveals the humble origin of his channel name. He explains that in 2020, he simply combined his New York roots with his love for chess, never expecting anyone to watch. Now, he shares how the name has become so recognizable that he is recognized by fans on the street.\n\nCredit: GothamChess\n\n#chess #gothamchess #instagramreels #reels #reelitfeelit",
+      "made": "2026-12-26T16:19:15.389965473Z",
+      "posts": {}
+    },
+    {
+      "id": "nH02HGeAa-o-4",
+      "video_id": "nH02HGeAa-o",
+      "channel": "GothamChess",
+      "number": 4,
+      "seconds": 57.4,
+      "title": "GothamChess Shares Heartwarming Fan Message About Chess Family #Shorts",
+      "youtube_description": "Levy Rozman reads a touching DM from a fan whose 12-year-old brother-in-law played chess with him. He reflects on how chess connects generations and thanks his community for supporting him through a busy year.\n\nSource: GothamChess Unfiltered: Ask Me Anything — GothamChess\nhttps://www.youtube.com/watch?v=nH02HGeAa-o\n\n#Shorts",
+      "instagram_caption": "A 12-year-old beating his 30-year-old brother-in-law at chess? That’s the beauty of the game. 🏆 Chess brings all generations together. Thank you for being part of this journey. Merry Christmas! ❤️♟️\n\nCredit: GothamChess\n\n#chess #gothamchess #reelsvideo #trendingreels #foryou",
+      "facebook_caption": "GothamChess Shares Heartwarming Fan Message About Chess Family\n\nLevy Rozman reads a touching DM from a fan whose 12-year-old brother-in-law played chess with him. He reflects on how chess connects generations and thanks his community for supporting him through a busy year.\n\nCredit: GothamChess\n\n#chess #gothamchess #reelsvideo #trendingreels #foryou",
+      "made": "2026-12-26T16:19:15.877508551Z",
+      "posts": {}
+    },
+    {
+      "id": "5Enqxu5CYn0-1",
+      "video_id": "5Enqxu5CYn0",
+      "channel": "Warangal Diaries",
+      "number": 1,
+      "seconds": 26.4,
+      "title": "Warangal Diaries: The Chaos of AJEEB MOHALLA #Shorts",
+      "youtube_description": "A comedic look at the daily struggles in a quirky Hyderabad neighborhood. The clip features local characters discussing municipal issues and street life, capturing the unique humor of Warangal Diaries.\n\nSource: AJEEB MOHALLA - The Weird Street | Hyderabadi Comedy | Warangal Diaries — Warangal Diaries\nhttps://www.youtube.com/watch?v=5Enqxu5CYn0\n\n#Shorts",
+      "instagram_caption": "When the neighborhood gets too real. 🏙️😂 Watch the chaos unfold in this slice of Warangal life.\n\nCredit: Warangal Diaries\n\n#warangal #comedy #digitalcreator #indiancreator #creatorindia",
+      "facebook_caption": "Warangal Diaries: The Chaos of AJEEB MOHALLA\n\nA comedic look at the daily struggles in a quirky Hyderabad neighborhood. The clip features local characters discussing municipal issues and street life, capturing the unique humor of Warangal Diaries.\n\nCredit: Warangal Diaries\n\n#warangal #comedy #digitalcreator #indiancreator #creatorindia",
+      "made": "2026-12-26T16:22:33.671186810Z",
+      "posts": {}
+    },
+    {
+      "id": "5Enqxu5CYn0-2",
+      "video_id": "5Enqxu5CYn0",
+      "channel": "Warangal Diaries",
+      "number": 2,
+      "seconds": 60.0,
+      "title": "AJEEB MOHALLA: The Chaotic Street Argument | Warangal Diaries #Shorts",
+      "youtube_description": "A comedic street scene from Warangal Diaries featuring a heated and humorous argument between neighbors in the 'Ajeeb Mohalla' series. Watch as local dialect and exaggerated reactions drive the funny interaction.\n\nSource: AJEEB MOHALLA - The Weird Street | Hyderabadi Comedy | Warangal Diaries — Warangal Diaries\nhttps://www.youtube.com/watch?v=5Enqxu5CYn0\n\n#Shorts",
+      "instagram_caption": "When the neighborhood gets too loud, you know it's Ajeeb Mohalla time! 😂 Watch this chaotic street banter unfold in Warangal. Who wins the argument? Let us know in the comments! 👇\n\nCredit: Warangal Diaries\n\n#warangal #comedy #contentcreation #contentcreators #newcreator",
+      "facebook_caption": "AJEEB MOHALLA: The Chaotic Street Argument | Warangal Diaries\n\nA comedic street scene from Warangal Diaries featuring a heated and humorous argument between neighbors in the 'Ajeeb Mohalla' series. Watch as local dialect and exaggerated reactions drive the funny interaction.\n\nCredit: Warangal Diaries\n\n#warangal #comedy #contentcreation #contentcreators #newcreator",
+      "made": "2026-12-26T16:22:34.049406750Z",
+      "posts": {}
+    },
+    {
+      "id": "5Enqxu5CYn0-3",
+      "video_id": "5Enqxu5CYn0",
+      "channel": "Warangal Diaries",
+      "number": 3,
+      "seconds": 25.4,
+      "title": "Warangal Diaries: The Bank Loan Mix-Up Comedy #Shorts",
+      "youtube_description": "A hilarious scene from AJEEB MOHALLA where a character gets so engrossed in conversation that they forget they are at the bank, leading to a funny mix-up about loans and customers.\n\nSource: AJEEB MOHALLA - The Weird Street | Hyderabadi Comedy | Warangal Diaries — Warangal Diaries\nhttps://www.youtube.com/watch?v=5Enqxu5CYn0\n\n#Shorts",
+      "instagram_caption": "When you get so lost in the chat that you forget where you are! 😂 Watch this funny moment from Warangal Diaries.\n\nCredit: Warangal Diaries\n\n#warangal #comedy #creatoreconomy #socialmediatips #instagramtips",
+      "facebook_caption": "Warangal Diaries: The Bank Loan Mix-Up Comedy\n\nA hilarious scene from AJEEB MOHALLA where a character gets so engrossed in conversation that they forget they are at the bank, leading to a funny mix-up about loans and customers.\n\nCredit: Warangal Diaries\n\n#warangal #comedy #creatoreconomy #socialmediatips #instagramtips",
+      "made": "2026-12-26T16:22:34.395932967Z",
+      "posts": {}
+    },
+    {
+      "id": "5Enqxu5CYn0-4",
+      "video_id": "5Enqxu5CYn0",
+      "channel": "Warangal Diaries",
+      "number": 4,
+      "seconds": 28.3,
+      "title": "AJEEB MOHALLA: The Ultimate Hyderabadi Comedy Skit #Shorts",
+      "youtube_description": "A hilarious 28-second clip from Warangal Diaries featuring the chaotic and funny interactions of the 'Ajeeb Mohalla' characters. Watch as the neighbors get into a comedic scuffle over clothes and money in this authentic Telugu comedy sketch.\n\nSource: AJEEB MOHALLA - The Weird Street | Hyderabadi Comedy | Warangal Diaries — Warangal Diaries\nhttps://www.youtube.com/watch?v=5Enqxu5CYn0\n\n#Shorts",
+      "instagram_caption": "When your neighbors are a little too curious! 😂 Watch the chaos unfold in this classic Ajeeb Mohalla moment. Who is the real thief here?\n\nCredit: Warangal Diaries\n\n#hyderabadi #comedy #instagramgrowth #reelsgrowth #reelstips",
+      "facebook_caption": "AJEEB MOHALLA: The Ultimate Hyderabadi Comedy Skit\n\nA hilarious 28-second clip from Warangal Diaries featuring the chaotic and funny interactions of the 'Ajeeb Mohalla' characters. Watch as the neighbors get into a comedic scuffle over clothes and money in this authentic Telugu comedy sketch.\n\nCredit: Warangal Diaries\n\n#hyderabadi #comedy #instagramgrowth #reelsgrowth #reelstips",
+      "made": "2026-12-26T16:22:34.786665048Z",
+      "posts": {}
+    }
+  ],
   "videos": {
     "-22OUExCeN0": {
       "title": "Every Indian Mom & Sabzi Bazar | Ft. Street Food",
@@ -651,7 +872,8 @@
       "url": "https://www.youtube.com/watch?v=5Enqxu5CYn0",
       "published": "2026-12-24T11:35:55Z",
       "seconds": 0.0,
-      "status": "waiting"
+      "status": "used",
+      "used": "2026-12-26T16:22:34.792704479Z"
     },
     "5IzJZJafIR8": {
       "title": "I Lost Everything 💔 (GTA 6)",
@@ -3701,6 +3923,15 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "ausVIMcpl1Y": {
+      "title": "Historic Finds Worth Chasing! | Expedition Unknown S1, S2, S4, S7 & S8 | Discovery Channel India",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=ausVIMcpl1Y",
+      "published": "2026-12-26T15:30:13Z",
+      "seconds": 0.0,
+      "status": "used",
+      "used": "2026-12-26T16:11:46.289614546Z"
+    },
     "awzpXtSqAwc": {
       "title": "GTA 6 - 100% Walkthrough Part 15 | 4K Livestream [No Commentary]",
       "channel": "",
@@ -4895,7 +5126,8 @@
       "url": "https://www.youtube.com/watch?v=nH02HGeAa-o",
       "published": "2026-12-25T18:52:34Z",
       "seconds": 0.0,
-      "status": "waiting"
+      "status": "used",
+      "used": "2026-12-26T16:19:15.890062789Z"
     },
     "nNfHuQkyins": {
       "title": "🔴 LIVE! - GTA 6 FREE ROAM and EASTER EGGS! (PS5 PRO)",
