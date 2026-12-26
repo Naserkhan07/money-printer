@@ -27,6 +27,7 @@ target/
 # LARGE MEDIA & ASSETS (>100MB exceeds GitHub limits)
 # ==============================================================================
 *.mp4
+!assets/samples/*.mp4
 *.mkv
 *.mov
 *.webm
