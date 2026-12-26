@@ -1,2 +1,7 @@
 * text=auto eol=lf
 *.bat text eol=crlf
+
+# For the language bar on GitHub.
+*.rs linguist-language=Rust
+state/** linguist-generated
+tests/data/** linguist-generated
