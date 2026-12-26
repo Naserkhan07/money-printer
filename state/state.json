@@ -1,6 +1,6 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-26T20:51:13.840109958Z",
+  "last_check": "2026-12-26T22:09:33.076544293Z",
   "login": "c4c2d1dd31ee6249",
   "login_is_old": false,
   "failures": 0,
@@ -4948,6 +4948,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "yrPfJunwc5k": {
+      "title": "UFO Sightings Where Nobody Expected Them | UFO Witness S2 | Discovery Channel India",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=yrPfJunwc5k",
+      "published": "2026-12-26T22:00:29Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "z4b1dhnsHus": {
       "title": "GTA 6 Mission #40 - Mami Knows Best (Chapter 3) [Full Walkthrough - PS5 4K]",
