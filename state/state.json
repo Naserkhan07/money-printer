@@ -1,6 +1,6 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-26T18:45:18.307119166Z",
+  "last_check": "2026-12-26T19:46:44.457953369Z",
   "login": "c4c2d1dd31ee6249",
   "login_is_old": false,
   "failures": 0,
@@ -505,6 +505,14 @@
     }
   ],
   "videos": {
+    "-79b3PjkDIA": {
+      "title": "MY LAST BIG RACE WITH YAGO | GTA 6 - Part 18",
+      "channel": "BeastBoyShub",
+      "url": "https://www.youtube.com/watch?v=-79b3PjkDIA",
+      "published": "2026-12-23T12:00:25Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "-Ea1d9kMECQ": {
       "title": "Part 2 - PLAYING GTA 6 UNTIL I BEAT IT 😎 | GTA 6 MARATHON",
       "channel": "",
@@ -2581,6 +2589,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "SghkyCWFmxA": {
+      "title": "FINALLY STEALING EXPENSIVE SUPERCARS | GTA 6 - Part 19",
+      "channel": "BeastBoyShub",
+      "url": "https://www.youtube.com/watch?v=SghkyCWFmxA",
+      "published": "2026-12-25T05:11:03Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "Sv1_DptbiYE": {
       "title": "GTA 6 Mission #9 - Island Dreams (Chapter 1) [Full Walkthrough - PS5 4K]",
       "channel": "",
@@ -3648,6 +3664,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "hwQcpNVA9fY": {
+      "title": "WORLD CHESS CHAMPIONSHIP DAY 1 RECAP",
+      "channel": "GothamChess",
+      "url": "https://www.youtube.com/watch?v=hwQcpNVA9fY",
+      "published": "2026-12-26T19:07:35Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "hwSg39yIBGU": {
       "title": "🔴PLAYING GTA 6 RIGHT NOW GET IN HERE!",
       "channel": "",
@@ -4509,6 +4533,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "tCyisyXprFQ": {
+      "title": "Is Alaska a Hotspot for Alien Encounters? | Aliens in Alaska S1 | Discovery Channel India",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=tCyisyXprFQ",
+      "published": "2026-12-26T19:30:32Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "tFHIDbWJ6zo": {
       "title": "The Last GTA 5 100% Speedrun - Goodbye Los Santos",
