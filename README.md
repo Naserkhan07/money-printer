@@ -80,6 +80,7 @@ Under *Settings → Actions → General → Workflow permissions*, choose *Read 
 
 To try it without posting: *Actions → Money Printer → Run workflow*, and tick *Practice*. That also
 tests all keys. The shorts can then be downloaded from the page of the run.
+While YouTube refuses the downloads, give the address of any video file to test everything else.
 
 ## Running it on your own computer
 

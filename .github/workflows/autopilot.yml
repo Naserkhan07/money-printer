@@ -16,6 +16,9 @@ on:
         description: 'Practice: make shorts, but post nothing'
         type: boolean
         default: false
+      practice_file:
+        description: 'Practice only: address of a video file (https), to test without YouTube'
+        type: string
 
 # Never two at the same time, or shorts would be posted twice.
 concurrency:
@@ -88,11 +91,15 @@ jobs:
           YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
           YOUTUBE_URL: ${{ inputs.youtube_url }}
           PRACTICE: ${{ inputs.practice }}
+          PRACTICE_FILE: ${{ inputs.practice_file }}
         run: |
           printf '%s' "$YOUTUBE_TOKEN_JSON" > youtube_token.json
           unset YOUTUBE_TOKEN_JSON
           if [ -n "$YOUTUBE_URL" ]; then printf '\n%s\n' "$YOUTUBE_URL" >> links.txt; fi
           if [ "$PRACTICE" = "true" ]; then
+            if [ -n "$PRACTICE_FILE" ]; then
+              curl -fsSL --proto '=https' --max-time 300 --remote-name --output-dir queue --create-dirs -- "$PRACTICE_FILE"
+            fi
             ./money-printer check || true
             ./money-printer run --practice
           else
