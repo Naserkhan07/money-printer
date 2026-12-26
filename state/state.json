@@ -1,10 +1,27 @@
 {
-  "last_check": null,
-  "failures": 0,
-  "pauses": {},
-  "reported": {},
+  "started": "2026-12-26T14:54:57.207036018Z",
+  "last_check": "2026-12-26T14:54:57.941870680Z",
+  "failures": 1,
+  "pauses": {
+    "downloads": {
+      "until": "2026-12-26T15:15:04.532237348Z",
+      "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
+    }
+  },
+  "reported": {
+    "login": "2026-12-26",
+    "stock": "2026-12-26"
+  },
   "clips": [],
   "videos": {
+    "-22OUExCeN0": {
+      "title": "Every Indian Mom & Sabzi Bazar | Ft. Street Food",
+      "channel": "Not Your Type",
+      "url": "https://www.youtube.com/watch?v=-22OUExCeN0",
+      "published": "2024-08-31T07:29:21Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "-2JTv78Fa4g": {
       "title": "CHAPTER 1 ENDING IS CRAZY",
       "channel": "BeastBoyShub",
@@ -56,6 +73,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "-Kp5nPFz8mo": {
+      "title": "EVIL GOTHAM CHESS vs MITTENS: Who Wins?",
+      "channel": "GothamChess",
+      "url": "https://www.youtube.com/watch?v=-Kp5nPFz8mo",
+      "published": "2026-12-13T16:55:05Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "-LIwodrSt4Y": {
       "title": "GTA 6 Mission #84 - Team Building (Chapter 4) [Full Walkthrough - PS5 4K]",
       "channel": "",
@@ -73,6 +98,22 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "-_DaUyAB_DE": {
+      "title": "Minecraft Speedrunner VS 5 Hunters REVIVAL",
+      "channel": "Dream",
+      "url": "https://www.youtube.com/watch?v=-_DaUyAB_DE",
+      "published": "2026-01-26T00:30:11Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "-qkDUnJtp2Q": {
+      "title": "Schools  Hogaye Shuru | Hyderabadi Comedy | Warangal Diaries",
+      "channel": "Warangal Diaries",
+      "url": "https://www.youtube.com/watch?v=-qkDUnJtp2Q",
+      "published": "2026-06-19T15:19:07Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "036z7sMqwfA": {
       "title": "THE BEST STUNT DRIVER IN GTA 6 - Part 17",
@@ -108,6 +149,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "0SOPvIiig2o": {
+      "title": "Mob Tournament in Minecraft",
+      "channel": "Grox",
+      "url": "https://www.youtube.com/watch?v=0SOPvIiig2o",
+      "published": "2022-02-05T04:00:00Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "0V9G0TffnJ4": {
       "title": "GTA 6 Mission #38 - Meet the Heders (Chapter 3) [Full Walkthrough - PS5 4K]",
       "channel": "",
@@ -117,6 +166,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "0cuRBQUrDpk": {
+      "title": "Cheap vs Expensive Drift Upgrades! | HiLow",
+      "channel": "Donut",
+      "url": "https://www.youtube.com/watch?v=0cuRBQUrDpk",
+      "published": "2026-10-06T15:15:24Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "0eTBAg3sAUI": {
       "title": "How Many Ways Can I Break a GTA VI Mission? - Episode 4",
       "channel": "",
@@ -125,6 +182,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "0hNmP9Qz57M": {
+      "title": "Funny Bakrid Scenes Part - 4 | Warangal Diaries Comedy",
+      "channel": "Warangal Diaries",
+      "url": "https://www.youtube.com/watch?v=0hNmP9Qz57M",
+      "published": "2026-05-18T13:51:54Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "0r7M6YgQNQ4": {
       "title": "CARRYMINATI PLAYS GTA 6 #3😎",
@@ -151,6 +216,22 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "10OJhIc_-vw": {
+      "title": "Minecraft Speedrunner VS 6 Hunters REMATCH",
+      "channel": "Dream",
+      "url": "https://www.youtube.com/watch?v=10OJhIc_-vw",
+      "published": "2026-03-30T03:52:19Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "10RCGDZYk8U": {
+      "title": "I made 10,000 villagers worship me",
+      "channel": "Grox",
+      "url": "https://www.youtube.com/watch?v=10RCGDZYk8U",
+      "published": "2022-03-27T00:30:01Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "169ZzvPxvvM": {
       "title": "MY FIRST DAY IN VICE CITY | GTA 6 GAMEPLAY #1",
       "channel": "",
@@ -167,6 +248,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "1fGScw5eX0M": {
+      "title": "10 Levels Of Spicy Food",
+      "channel": "Nick DiGiovanni",
+      "url": "https://www.youtube.com/watch?v=1fGScw5eX0M",
+      "published": "2026-09-12T16:00:00Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "1hS936FTB5Y": {
       "title": "How Hard Is It to Unlock Every GTA VI Ending? - GTA VI Walkthrough #31",
       "channel": "",
@@ -175,6 +264,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "1pFQLJb00ME": {
+      "title": "The Encounters That Still Haunt UFO Witnesses | UFO Witness S1 | Discovery Channel India",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=1pFQLJb00ME",
+      "published": "2026-12-23T22:00:21Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "1w11tH5tUVU": {
       "title": "GTA 6 Mission #19 - Recalibration (Chapter 1) [Full Walkthrough - PS5 4K]",
@@ -191,6 +288,14 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "25TtRuIvVbU": {
+      "title": "Every Indian School Trip Ever",
+      "channel": "Not Your Type",
+      "url": "https://www.youtube.com/watch?v=25TtRuIvVbU",
+      "published": "2025-07-12T06:59:33Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "2BRL4ALMCyA": {
       "title": "iSHOWSPEED x GTA 6 | OFFICIAL TRAILER",
@@ -224,6 +329,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "2ahKrXxpZhU": {
+      "title": "Types Of Indian Cartoons | Ft. Childhood Memories",
+      "channel": "Not Your Type",
+      "url": "https://www.youtube.com/watch?v=2ahKrXxpZhU",
+      "published": "2023-12-26T07:58:50Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "2fGNg-fzOTQ": {
       "title": "Part 3 - PLAYING GTA 6 UNTIL I BEAT IT 😎 | GTA 6 MARATHON",
@@ -295,6 +408,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "3BLoozf3MlM": {
+      "title": "Minecraft Speedrunner VS 2 Hunters REVIVAL",
+      "channel": "Dream",
+      "url": "https://www.youtube.com/watch?v=3BLoozf3MlM",
+      "published": "2025-12-21T19:20:14Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "3JjaYiwzbXo": {
       "title": "Chat Is Bullying Me for My Driving - GTA VI Walkthrough #14",
       "channel": "",
@@ -321,6 +442,30 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "3Uhv1tJo7gc": {
+      "title": "I Joined a 10,000 Player Minecraft Army",
+      "channel": "FlameFrags",
+      "url": "https://www.youtube.com/watch?v=3Uhv1tJo7gc",
+      "published": "2026-05-15T04:30:34Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "3YeVQFv_EYM": {
+      "title": "I Found a Secret Portal in Minecraft",
+      "channel": "Grox",
+      "url": "https://www.youtube.com/watch?v=3YeVQFv_EYM",
+      "published": "2021-10-09T00:37:20Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "3ZLuAKWMZns": {
+      "title": "Squid Game part 1 || shakeel Bhai || Asrar",
+      "channel": "Shakeel Bhai",
+      "url": "https://www.youtube.com/watch?v=3ZLuAKWMZns",
+      "published": "2022-02-05T14:12:53Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "3cdupwyyhFw": {
       "title": "GTA 6 - 100% Walkthrough Part 18 | GTA VI Merch Giveaways [No Commentary]",
       "channel": "",
@@ -338,6 +483,22 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "41LpV4EqkoA": {
+      "title": "3 Minecraft Pros VS 1000 Hunters",
+      "channel": "FlameFrags",
+      "url": "https://www.youtube.com/watch?v=41LpV4EqkoA",
+      "published": "2026-03-22T16:58:30Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "465iEeNOEBg": {
+      "title": "SAAS BAHU AUR SAANP | CARRYMINATI",
+      "channel": "CarryMinati",
+      "url": "https://www.youtube.com/watch?v=465iEeNOEBg",
+      "published": "2025-06-06T08:26:47Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "47chgam7F7A": {
       "title": "Stealing RARE CARS in GTA 6! (Free Roam)",
       "channel": "",
@@ -345,6 +506,14 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "47x4YHTOJ1Q": {
+      "title": "MAN VS WILD PART 4 FT. MAHMOOD BHAI AKA RAJNIKANTH SIR, SHAKEEL BHAI",
+      "channel": "Shakeel Bhai",
+      "url": "https://www.youtube.com/watch?v=47x4YHTOJ1Q",
+      "published": "2020-04-14T12:41:33Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "4I680HOUToM": {
       "title": "GTA Speedrunner Plays The \"Best\" Community Made Deathmatches (Deleted Video)",
@@ -355,6 +524,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "4PKbgn-4Aww": {
+      "title": "Strange Signals and Baffling Finds Defy Logic! | UFO Witness S1 | Discovery Channel India",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=4PKbgn-4Aww",
+      "published": "2026-12-24T22:00:13Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "4ek8qv3evo4": {
       "title": "Will GTA 5 Speedruns Ever Stop Improving? | Viper Rambles #68",
       "channel": "",
@@ -364,6 +541,22 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "4g5GVxKsEU0": {
+      "title": "Indian College & Hostel Stories Ft. Relationships",
+      "channel": "Not Your Type",
+      "url": "https://www.youtube.com/watch?v=4g5GVxKsEU0",
+      "published": "2024-11-03T11:42:01Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "4hJr0kmjKlo": {
+      "title": "I Explored the Minecraft Farlands",
+      "channel": "Wemmbu",
+      "url": "https://www.youtube.com/watch?v=4hJr0kmjKlo",
+      "published": "2026-01-31T14:00:12Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "4kxu_Q8SqXM": {
       "title": "GTA 6 Mission #78 - Fresh Evidence (Chapter 4) [Full Walkthrough - PS5 4K]",
       "channel": "",
@@ -372,6 +565,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "4mGVkTCx2ls": {
+      "title": "$1 vs $100,000 Exotic Food",
+      "channel": "Nick DiGiovanni",
+      "url": "https://www.youtube.com/watch?v=4mGVkTCx2ls",
+      "published": "2026-06-13T16:00:35Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "4n7Q7-viv9k": {
       "title": "GTA 6 Mission #70 - Photo/Shoot (Chapter 4) [Full Walkthrough - PS5 4K]",
@@ -390,6 +591,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "4pew7ex0GGE": {
+      "title": "Stockfish Has Fallen. Chess is Finished.",
+      "channel": "GothamChess",
+      "url": "https://www.youtube.com/watch?v=4pew7ex0GGE",
+      "published": "2026-12-23T20:38:39Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "4t6I6S0JNDo": {
       "title": "GTA 6 - 100% Walkthrough Part 8 | 4K Livestream [No Commentary]",
       "channel": "",
@@ -399,6 +608,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "4v_jk0w7wR0": {
+      "title": "1000 Players Simulate THE PURGE in Minecraft",
+      "channel": "Wemmbu",
+      "url": "https://www.youtube.com/watch?v=4v_jk0w7wR0",
+      "published": "2026-06-06T23:10:50Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "4wcII6XzYuY": {
       "title": "I Jumped Off the Tallest Tower in GTA 6",
       "channel": "",
@@ -406,6 +623,14 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "54U6_Q1iPww": {
+      "title": "2 Weeks in Australia - Swimming with Crocodiles, Racing Rally Cars & Petting Kangaroos",
+      "channel": "Outdoor Boys",
+      "url": "https://www.youtube.com/watch?v=54U6_Q1iPww",
+      "published": "2025-04-19T11:00:07Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "56-Ag8WMOpI": {
       "title": "GTA 6 Mission #93 - Doggie Bag (Chapter 5) [Full Walkthrough - PS5 4K]",
@@ -425,6 +650,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "5Enqxu5CYn0": {
+      "title": "AJEEB MOHALLA - The Weird Street | Hyderabadi Comedy | Warangal Diaries",
+      "channel": "Warangal Diaries",
+      "url": "https://www.youtube.com/watch?v=5Enqxu5CYn0",
+      "published": "2026-12-24T11:35:55Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "5IzJZJafIR8": {
       "title": "I Lost Everything 💔 (GTA 6)",
       "channel": "",
@@ -440,6 +673,22 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "5XVoRGhrhZk": {
+      "title": "DAILY VLOGGERS PARODY 😘 | CARRYMINATI",
+      "channel": "CarryMinati",
+      "url": "https://www.youtube.com/watch?v=5XVoRGhrhZk",
+      "published": "2023-07-15T06:58:55Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "5_4WS58JiGI": {
+      "title": "MITTENS vs GOTHAM CHESS INSANE BATTLE",
+      "channel": "GothamChess",
+      "url": "https://www.youtube.com/watch?v=5_4WS58JiGI",
+      "published": "2026-12-21T19:53:14Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "5deRemcYu5M": {
       "title": "GTA Online 2 Will Be Delayed - Rockstar News #gta6 #gtavi #gtaonline",
@@ -458,6 +707,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "5mmWjrhfQ14": {
+      "title": "Scary Indian High School | EP 03 | ft.Love Letter & Torture | HardToonz",
+      "channel": "HardToonz",
+      "url": "https://www.youtube.com/watch?v=5mmWjrhfQ14",
+      "published": "2026-03-29T13:01:19Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "5o2AX0Kt88s": {
       "title": "GTA 6 Mission #48 - First Impressions (Chapter 3) [Full Walkthrough - PS5 4K]",
       "channel": "",
@@ -475,6 +732,38 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "61KMdnL0MRU": {
+      "title": "MAN VERSUS WILD part 2  SHAKEEL BHAI",
+      "channel": "Shakeel Bhai",
+      "url": "https://www.youtube.com/watch?v=61KMdnL0MRU",
+      "published": "2020-01-12T04:36:52Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "6C-xmYnZ_Rc": {
+      "title": "Drive Around Earth In Lamborghini, Keep It!",
+      "channel": "MrBeast",
+      "url": "https://www.youtube.com/watch?v=6C-xmYnZ_Rc",
+      "published": "2026-11-28T17:00:01Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "6EcUcVkdk-I": {
+      "title": "The Most Unsettling Ghost Encounters of S5 | Expedition X S5 | Discovery Channel India",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=6EcUcVkdk-I",
+      "published": "2026-12-25T18:30:05Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "6FJ-kY7TNA0": {
+      "title": "4 Days Camping, Hunting for Dead Walrus & Trolling for Bears",
+      "channel": "Outdoor Boys",
+      "url": "https://www.youtube.com/watch?v=6FJ-kY7TNA0",
+      "published": "2025-11-15T12:00:23Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "6K40bTXa5Hs": {
       "title": "GTA 6 Mission #56 - Company Property (Chapter 3) [Full Walkthrough - PS5 4K]",
@@ -528,6 +817,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "73tpsJeIsHU": {
+      "title": "I Cooked Against The Sidemen",
+      "channel": "Nick DiGiovanni",
+      "url": "https://www.youtube.com/watch?v=73tpsJeIsHU",
+      "published": "2025-12-13T17:00:19Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "78XC4O0BJ28": {
       "title": "GTA 6 Mission #62 - Bricked Up (Chapter 3) [Full Walkthrough - PS5 4K]",
       "channel": "",
@@ -561,6 +858,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "7_6DqfzyYAE": {
+      "title": "Gamerhood Season 5 Episode 4 #StateFarmPartner @statefarm",
+      "channel": "IShowSpeed",
+      "url": "https://www.youtube.com/watch?v=7_6DqfzyYAE",
+      "published": "2026-08-21T22:03:57Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "7aQW8fl900A": {
       "title": "GTA 6 - All 24 Los Santos Corkers Card Locations (Collectibles Guide)",
@@ -607,6 +912,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "8hvbcAvkuJs": {
+      "title": "Camping on Frozen Ocean - 6 Days Fishing for King Crab & Hunting Ptarmigan",
+      "channel": "Outdoor Boys",
+      "url": "https://www.youtube.com/watch?v=8hvbcAvkuJs",
+      "published": "2025-03-22T11:00:10Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "8jdUtLm5oPM": {
       "title": "I Became Nick Eh 30 in GTA 6...",
       "channel": "",
@@ -616,6 +929,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "8jqjCrNOlb4": {
+      "title": "Escaping a Villager Prison in Minecraft",
+      "channel": "Grox",
+      "url": "https://www.youtube.com/watch?v=8jqjCrNOlb4",
+      "published": "2021-11-12T10:05:08Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "8sGwb0DZb2E": {
       "title": "My First 100% GTA 5 Speedrun in Six Years",
       "channel": "",
@@ -624,6 +945,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "8t8YBu7bdT0": {
+      "title": "Escaping Terminus: The Deadliest Minecraft Prison",
+      "channel": "FlameFrags",
+      "url": "https://www.youtube.com/watch?v=8t8YBu7bdT0",
+      "published": "2026-10-06T13:00:07Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "8ue62ZIM1ms": {
       "title": "https://www.youtube.com/watch?v=8ue62ZIM1ms",
@@ -648,6 +977,14 @@
       "channel": "IShowSpeed",
       "url": "https://www.youtube.com/watch?v=91c96JtcIFg",
       "published": null,
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "93zzKz-2PZU": {
+      "title": "3 Days Camping & Fishing Alaska's Wilderness (Near Dick Proenneke's Cabin)",
+      "channel": "Outdoor Boys",
+      "url": "https://www.youtube.com/watch?v=93zzKz-2PZU",
+      "published": "2025-11-08T12:00:30Z",
       "seconds": 0.0,
       "status": "waiting"
     },
@@ -699,6 +1036,14 @@
       "channel": "BeastBoyShub",
       "url": "https://www.youtube.com/watch?v=9Uu2eRXPjcM",
       "published": null,
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "9VdFCP6nC-g": {
+      "title": "BIGG BOSS OR YOUTUBE? The Final Verdict | CARRYMINATI Q&A 2023",
+      "channel": "CarryMinati",
+      "url": "https://www.youtube.com/watch?v=9VdFCP6nC-g",
+      "published": "2023-09-16T06:59:54Z",
       "seconds": 0.0,
       "status": "waiting"
     },
@@ -771,6 +1116,30 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "AaMdXZMvT3w": {
+      "title": "Survive 30 Days On An Island With Your Ex, Win $250,000",
+      "channel": "MrBeast",
+      "url": "https://www.youtube.com/watch?v=AaMdXZMvT3w",
+      "published": "2026-05-16T16:00:01Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "Af6i6ChAVTw": {
+      "title": "Last To Leave Mansion, Keeps It",
+      "channel": "MrBeast",
+      "url": "https://www.youtube.com/watch?v=Af6i6ChAVTw",
+      "published": "2026-08-08T16:00:01Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "AhNNITBS9V0": {
+      "title": "$32,000 vs $100,000 Nissan S15 Build | HiLow Finale!",
+      "channel": "Donut",
+      "url": "https://www.youtube.com/watch?v=AhNNITBS9V0",
+      "published": "2026-10-27T15:00:32Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "AhyCnTtUSms": {
       "title": "GTA 6 Mission #87 - VCIA Takedown (Chapter 4) [Full Walkthrough - PS5 4K]",
       "channel": "",
@@ -789,6 +1158,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "AvHqoKPRs5s": {
+      "title": "Cheap vs Expensive Turbo Kits | HiLow",
+      "channel": "Donut",
+      "url": "https://www.youtube.com/watch?v=AvHqoKPRs5s",
+      "published": "2026-09-22T15:00:09Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "AyTcaxn_COI": {
       "title": "GTA 6 Easter Egg Hunt! - The Final Flush, Missing Tourist, Mushroom, GTA Theme, Luchador",
       "channel": "",
@@ -806,6 +1183,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "B6NVvtIz9_Q": {
+      "title": "INDIA’S GOT LATENT S2 EP4 ft. Karan Aujla, Tanmay Bhat, Gurleen Pannu, Rahul Dua",
+      "channel": "Samay Raina",
+      "url": "https://www.youtube.com/watch?v=B6NVvtIz9_Q",
+      "published": "2026-08-02T06:30:07Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "B9KbLxlh3qQ": {
       "title": "GTA 6 Mission #90 - Bird in the Hand (Chapter 5) [Full Walkthrough - PS5 4K]",
       "channel": "",
@@ -815,6 +1200,22 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "BCiRLHaeHkI": {
+      "title": "Minecraft's Best Players Simulate PVP Tournament",
+      "channel": "FlameFrags",
+      "url": "https://www.youtube.com/watch?v=BCiRLHaeHkI",
+      "published": "2026-07-21T13:00:06Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "BMNzuQQL-qg": {
+      "title": "How?",
+      "channel": "GothamChess",
+      "url": "https://www.youtube.com/watch?v=BMNzuQQL-qg",
+      "published": "2026-12-20T18:55:32Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "BgIISP2mi3o": {
       "title": "I Stole The RAREST FERRARI in GTA 6",
       "channel": "",
@@ -822,6 +1223,14 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "BkYekSPynVo": {
+      "title": "I Exposed Minecraft's \"Strongest\" Player",
+      "channel": "FlameFrags",
+      "url": "https://www.youtube.com/watch?v=BkYekSPynVo",
+      "published": "2026-08-14T13:00:40Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "BmbJh4BADIY": {
       "title": "GTA 6 Mission #63 - The Cartel Heist Perfect Run Guide (Chapter 3) [Full Walkthrough - PS5 4K]",
@@ -857,6 +1266,22 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "Bx2ejavSVSw": {
+      "title": "Minecraft Speedrunner VS 3 Hunters REVIVAL",
+      "channel": "Dream",
+      "url": "https://www.youtube.com/watch?v=Bx2ejavSVSw",
+      "published": "2025-12-24T08:40:10Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "C-PW7lDl8g8": {
+      "title": "Exploring Every Island in Hawaii - 9 weeks fishing, camping, hiking, diving & exploring",
+      "channel": "Outdoor Boys",
+      "url": "https://www.youtube.com/watch?v=C-PW7lDl8g8",
+      "published": "2025-01-11T12:00:14Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "C9xDw6DQkjw": {
       "title": "1 Hour of Mansion Robbing in GTA 6 Free Roam!",
       "channel": "",
@@ -875,6 +1300,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "CFoPXeX6hyI": {
+      "title": "Cracking History's Coldest Cases | Expedition Unknown S1, S2, S4 & S7 | Discovery Channel India",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=CFoPXeX6hyI",
+      "published": "2026-12-25T20:30:14Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "CJPnWAbSXGk": {
       "title": "GTA 6 Mission #45 - Car Service (Chapter 3) [Full Walkthrough - PS5 4K]",
       "channel": "",
@@ -883,6 +1316,30 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "CLm57ZHTJvQ": {
+      "title": "Minecraft Pro VS 1000 Players",
+      "channel": "Wemmbu",
+      "url": "https://www.youtube.com/watch?v=CLm57ZHTJvQ",
+      "published": "2026-02-07T14:00:14Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "CM3oAbFG48k": {
+      "title": "1000 Players Simulate MIST War in Minecraft",
+      "channel": "FlameFrags",
+      "url": "https://www.youtube.com/watch?v=CM3oAbFG48k",
+      "published": "2026-04-30T13:00:20Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "CU2HOhS9yOo": {
+      "title": "I Became a Minecraft Killer",
+      "channel": "Wemmbu",
+      "url": "https://www.youtube.com/watch?v=CU2HOhS9yOo",
+      "published": "2026-01-25T14:00:19Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "CZOW0fXczx0": {
       "title": "Can You Drive the Train in GTA 6?",
@@ -916,6 +1373,16 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "CxMdsUXCZU4": {
+      "title": "UFO Hunters Face Clues That Don't Add Up | UFO Witness S1 | Discovery Channel India",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=CxMdsUXCZU4",
+      "published": "2026-12-25T22:00:06Z",
+      "seconds": 0.0,
+      "status": "waiting",
+      "not_before": "2026-12-27T02:55:04.532237348Z",
+      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "DBI371PR9Us": {
       "title": "GTA 6 Mission #11 - Coming Home (Chapter 1) [Full Walkthrough - PS5 4K]",
@@ -956,6 +1423,22 @@
       "channel": "BeastBoyShub",
       "url": "https://www.youtube.com/watch?v=Dc9-daDUeKs",
       "published": null,
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "DrMw8fOxTGk": {
+      "title": "I Ate At Every Country’s Best Restaurant",
+      "channel": "Nick DiGiovanni",
+      "url": "https://www.youtube.com/watch?v=DrMw8fOxTGk",
+      "published": "2026-11-28T17:00:11Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "Dt6N4BKPru8": {
+      "title": "The Most Confusing UFO Evidence | UFO Witness S1 & S2 | Discovery Channel India",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=Dt6N4BKPru8",
+      "published": "2026-12-25T16:30:17Z",
       "seconds": 0.0,
       "status": "waiting"
     },
@@ -1024,6 +1507,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "Eq6VexgRK3Y": {
+      "title": "NEW KING OF CHESS.",
+      "channel": "GothamChess",
+      "url": "https://www.youtube.com/watch?v=Eq6VexgRK3Y",
+      "published": "2026-12-22T19:39:15Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "Et347yOhkF4": {
       "title": "GTA 6 Online: What's Actually Confirmed",
       "channel": "",
@@ -1041,6 +1532,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "F1awawd96H8": {
+      "title": "I Joined the Minecraft LAW",
+      "channel": "FlameFrags",
+      "url": "https://www.youtube.com/watch?v=F1awawd96H8",
+      "published": "2026-03-14T20:38:16Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "F3B4crdmEj8": {
       "title": "Best Store Robberies in GTA 6 Free Roam! (Easy Money)",
@@ -1093,6 +1592,22 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "FjbuPFCb8sA": {
+      "title": "Deadly Ruins Turn Hunts Perilous! | Expedition Unknown S1, S2, S4, S7 & S8 | Discovery Channel India",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=FjbuPFCb8sA",
+      "published": "2026-12-25T15:30:05Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "Ft4VW8d1R5s": {
+      "title": "Berozgaar's Everywhere Part - 2 | Hyderabadi Comedy | Warangal Diaries",
+      "channel": "Warangal Diaries",
+      "url": "https://www.youtube.com/watch?v=Ft4VW8d1R5s",
+      "published": "2026-08-23T07:54:21Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "FxkaWrfre60": {
       "title": "GTA 5 Hid Its Best Dialogue in a Feature Nobody Uses",
       "channel": "",
@@ -1136,6 +1651,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "GPgW3MWmQwM": {
+      "title": "I Ate Rare Food In EVERY Color",
+      "channel": "Nick DiGiovanni",
+      "url": "https://www.youtube.com/watch?v=GPgW3MWmQwM",
+      "published": "2026-04-25T16:00:18Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "GdT4cfaADfk": {
       "title": "Why Is the Final Stretch of GTA Online So Brutal? - 100% Career Progress Challenge #71",
       "channel": "",
@@ -1152,6 +1675,30 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "GpQSUjNsNm0": {
+      "title": "7 Days Stranded in The Arctic",
+      "channel": "MrBeast",
+      "url": "https://www.youtube.com/watch?v=GpQSUjNsNm0",
+      "published": "2026-05-30T16:00:02Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "H1XEgTGlNzk": {
+      "title": "Haunted Boys Hostel Vs Girls Hostel | HardToonz",
+      "channel": "HardToonz",
+      "url": "https://www.youtube.com/watch?v=H1XEgTGlNzk",
+      "published": "2026-01-09T07:30:08Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "HJwADg8D-5g": {
+      "title": "Best of Great Khali",
+      "channel": "Shakeel Bhai",
+      "url": "https://www.youtube.com/watch?v=HJwADg8D-5g",
+      "published": "2022-12-23T06:19:56Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "HKvWN48ln8A": {
       "title": "GTA 6 Mission #15 - Clear Skies (Chapter 1) [Full Walkthrough - PS5 4K]",
@@ -1220,6 +1767,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "HvfY1vjP0EQ": {
+      "title": "iShowSpeed vs World's Most Athletic Robots..",
+      "channel": "IShowSpeed",
+      "url": "https://www.youtube.com/watch?v=HvfY1vjP0EQ",
+      "published": "2026-12-20T19:59:50Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "HzzzoomJ-Os": {
       "title": "🔴 LIVE! - GTA 6 EARLY ACCESS with TYPICAL GAMER! (PS5 PRO)",
       "channel": "",
@@ -1245,6 +1800,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "I65vUf-bQZ4": {
+      "title": "I Secretly Built a 470 HP Honda Civic",
+      "channel": "Donut",
+      "url": "https://www.youtube.com/watch?v=I65vUf-bQZ4",
+      "published": "2026-12-15T16:00:25Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "I9LAZ-O-Onk": {
       "title": "GTA VI Facts and Glitches You Don't Know #2",
@@ -1281,6 +1844,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "IPHrBwrCADc": {
+      "title": "Attempting to Fix a Barn Find Nissan 240SX",
+      "channel": "Donut",
+      "url": "https://www.youtube.com/watch?v=IPHrBwrCADc",
+      "published": "2026-12-08T16:00:07Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "IPbZ5cKHixU": {
       "title": "New Magnus Carlsen Drama Just Dropped",
       "channel": "",
@@ -1306,6 +1877,22 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "I_r_fTf1d4c": {
+      "title": "Paawn Star Episode 2 , Shakeel Bhai",
+      "channel": "Shakeel Bhai",
+      "url": "https://www.youtube.com/watch?v=I_r_fTf1d4c",
+      "published": "2020-01-27T09:22:09Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "IaigtoNPAZw": {
+      "title": "Kolkata Is Bad !",
+      "channel": "Not Your Type",
+      "url": "https://www.youtube.com/watch?v=IaigtoNPAZw",
+      "published": "2026-06-27T07:31:24Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "IeIUIkoQjnY": {
       "title": "The BEST GTA VI LAUNCH Of All Time [PS5 Pro] [Part 6]",
       "channel": "",
@@ -1322,6 +1909,22 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "IqcS1d3eXYc": {
+      "title": "Minecraft Speedrunner Swap VS 3 Hunters",
+      "channel": "Dream",
+      "url": "https://www.youtube.com/watch?v=IqcS1d3eXYc",
+      "published": "2026-08-09T16:30:06Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "IrjeB6fgeTk": {
+      "title": "$800 vs $6000 Car Interior | HiLow",
+      "channel": "Donut",
+      "url": "https://www.youtube.com/watch?v=IrjeB6fgeTk",
+      "published": "2026-09-29T15:00:29Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "Iv0lXFdfrWk": {
       "title": "GTA 6 PS5 Pro Gameplay Walkthrough, Part 13!",
@@ -1341,6 +1944,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "IzGqMpBIs8o": {
+      "title": "I Challenged EVERY YouTube Chef",
+      "channel": "Nick DiGiovanni",
+      "url": "https://www.youtube.com/watch?v=IzGqMpBIs8o",
+      "published": "2026-04-04T16:00:34Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "J5xuqdKTXUk": {
       "title": "How to Find Aliens in GTA 6! (Easter Egg)",
       "channel": "",
@@ -1349,6 +1960,22 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "J75GuCvhLAE": {
+      "title": "1,000,000 Villager MANHUNT",
+      "channel": "Grox",
+      "url": "https://www.youtube.com/watch?v=J75GuCvhLAE",
+      "published": "2025-04-13T18:06:55Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "JGFtIcZDz00": {
+      "title": "Can Big Ness's Gold Mining Operation Hit $1.2 Million? | Gold Rush S9 | Discovery Channel India",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=JGFtIcZDz00",
+      "published": "2026-12-25T17:30:02Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "JVXbhH7NRGw": {
       "title": "🔴 LIVE! - PLAYING GTA 6 RIGHT NOW!",
@@ -1454,6 +2081,30 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "KYOtIolR4oA": {
+      "title": "THE CHOICE OF DEATH | Would You Rather",
+      "channel": "BeastBoyShub",
+      "url": "https://www.youtube.com/watch?v=KYOtIolR4oA",
+      "published": "2026-12-20T14:00:12Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "KqTAVprbJmg": {
+      "title": "$1 vs $100,000 Hotel Food",
+      "channel": "Nick DiGiovanni",
+      "url": "https://www.youtube.com/watch?v=KqTAVprbJmg",
+      "published": "2026-08-08T16:00:00Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "L9frHE1LMtY": {
+      "title": "traffic in minecraft",
+      "channel": "Grox",
+      "url": "https://www.youtube.com/watch?v=L9frHE1LMtY",
+      "published": "2021-08-03T01:00:07Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "LMbea5SozeM": {
       "title": "Welcome to Vice City! GTA 6 LIVE with Mythpat",
       "channel": "",
@@ -1495,6 +2146,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "La1zClF8jdY": {
+      "title": "I Joined a 100,000 Player Minecraft Server",
+      "channel": "Wemmbu",
+      "url": "https://www.youtube.com/watch?v=La1zClF8jdY",
+      "published": "2026-02-21T14:00:28Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "LbAxw8MxmGE": {
       "title": "Josh Gates Takes On History's Biggest Mysteries! | Expedition Unknown S1 | Discovery Channel India",
       "channel": "",
@@ -1511,6 +2170,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "LhpZJwUboeI": {
+      "title": "Samay Raina - STILL ALIVE (Full Special)",
+      "channel": "Samay Raina",
+      "url": "https://www.youtube.com/watch?v=LhpZJwUboeI",
+      "published": "2026-04-07T13:45:06Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "Lknt-MiuEBc": {
       "title": "Breaking GTA 6 and finding Speedrun Strats - Chapter 3 (Second Playthrough)",
@@ -1572,6 +2239,30 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "MKAv1K9BjYI": {
+      "title": "Indian Schools , Winter Holidays & Christmas",
+      "channel": "Not Your Type",
+      "url": "https://www.youtube.com/watch?v=MKAv1K9BjYI",
+      "published": "2024-01-25T07:56:11Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "MZSYHFBzaHE": {
+      "title": "Apne Auto Wale Part - 2 | Hyderabadi Comedy | Warangal Diaries",
+      "channel": "Warangal Diaries",
+      "url": "https://www.youtube.com/watch?v=MZSYHFBzaHE",
+      "published": "2026-09-08T09:07:24Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "MjadgkqoWzs": {
+      "title": "FUNNIEST GUESS THE ELO OF ALL TIME",
+      "channel": "GothamChess",
+      "url": "https://www.youtube.com/watch?v=MjadgkqoWzs",
+      "published": "2026-12-24T18:40:30Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "Ml_-mTV__rA": {
       "title": "Breaking GTA 6 and finding Speedrun Strats - Chapter 3 (Second Playthrough)",
       "channel": "",
@@ -1598,6 +2289,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "N6e79RxgnXI": {
+      "title": "Frozen Frontier Hotspots Fuel UFO Sightings! | Aliens in Alaska S1 | Discovery Channel India",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=N6e79RxgnXI",
+      "published": "2026-12-24T19:30:10Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "NFt9yEeA2sA": {
       "title": "Stealing a Private Jet in GTA 6",
       "channel": "",
@@ -1614,6 +2313,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "NQ6gWHMvna8": {
+      "title": "INDIA’S GOT LATENT S2 Bonus EP 4 ft. Ayushmann Khurrana, Suhani Shah, Kullu, Rajat Sood",
+      "channel": "Samay Raina",
+      "url": "https://www.youtube.com/watch?v=NQ6gWHMvna8",
+      "published": "2026-12-11T13:30:35Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "NQqzjetNjoA": {
       "title": "GTA 6 Mission #37 - Dealer's Choice (Chapter 3) [Full Walkthrough - PS5 4K]",
@@ -1700,6 +2407,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "OMRwo4zW4bc": {
+      "title": "WITTYALIEN vs GOTHAM CHESS BATTLE",
+      "channel": "GothamChess",
+      "url": "https://www.youtube.com/watch?v=OMRwo4zW4bc",
+      "published": "2026-12-14T17:40:08Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "OP9HlFSSME8": {
       "title": "Jason Finally Gets to Use His Military Training - GTA VI Walkthrough #27",
       "channel": "",
@@ -1723,6 +2438,14 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "OZahxEpKnqE": {
+      "title": "I JOINED BTS!",
+      "channel": "IShowSpeed",
+      "url": "https://www.youtube.com/watch?v=OZahxEpKnqE",
+      "published": "2026-12-24T00:00:07Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "OgUs1yxnjVM": {
       "title": "Stealing the Purple McLaren Senna in GTA 6",
@@ -1758,6 +2481,22 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "P6EfPeYnf0c": {
+      "title": "JALWA - CARRYMINATI X WILY FRENZY",
+      "channel": "CarryMinati",
+      "url": "https://www.youtube.com/watch?v=P6EfPeYnf0c",
+      "published": "2023-08-11T07:06:01Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "P8P_S1Fjl_Q": {
+      "title": "MOTIVATIONAL SPEAKER PARODY | CARRYMINATI",
+      "channel": "CarryMinati",
+      "url": "https://www.youtube.com/watch?v=P8P_S1Fjl_Q",
+      "published": "2023-11-23T07:00:32Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "PDN9C5Iq9gA": {
       "title": "1.5 Hours of GTA 6 Free Roam! (No Spoilers)",
       "channel": "",
@@ -1790,6 +2529,14 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "PHSsdHu2Er0": {
+      "title": "I RACED USAIN BOLT!",
+      "channel": "IShowSpeed",
+      "url": "https://www.youtube.com/watch?v=PHSsdHu2Er0",
+      "published": "2026-11-22T18:00:06Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "PIfk0s6Qe8Y": {
       "title": "GTA 6 - Tommy Vercetti Shirt Unlock & Full Malibu Club Easter Egg Guide (All Kent Paul Calls)",
@@ -1825,6 +2572,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "Q60HDBCwQqg": {
+      "title": "Scary Indian High School | EP 02 | ft.Board Exam Chaos | HardToonz",
+      "channel": "HardToonz",
+      "url": "https://www.youtube.com/watch?v=Q60HDBCwQqg",
+      "published": "2026-01-25T11:29:05Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "Q6WKc6qFutY": {
       "title": "I Finally Played Grand Theft Auto VI, and it's AWESOME!",
@@ -1894,6 +2649,22 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "QoqokgcX96M": {
+      "title": "JUST MARRIED 😍😂  | Q&A 2024 CARRYMINATI",
+      "channel": "CarryMinati",
+      "url": "https://www.youtube.com/watch?v=QoqokgcX96M",
+      "published": "2024-12-14T08:18:16Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "Qtl8lJwbd4g": {
+      "title": "Escape 100 Cops, Win $500,000",
+      "channel": "MrBeast",
+      "url": "https://www.youtube.com/watch?v=Qtl8lJwbd4g",
+      "published": "2026-08-22T16:00:05Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "R723gFm-u5s": {
       "title": "The Dark Stories Behind These Haunted Places! | Ghost Adventures S12 | Discovery Channel India",
       "channel": "",
@@ -1901,6 +2672,22 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "RE3_PGwDwhw": {
+      "title": "Lose 150 Lbs Together, Win $250,000",
+      "channel": "MrBeast",
+      "url": "https://www.youtube.com/watch?v=RE3_PGwDwhw",
+      "published": "2026-10-17T16:00:18Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "RLFX7CncawA": {
+      "title": "JYNXZI ROAD TO 1000 ELO ft. GOTHAMCHESS",
+      "channel": "GothamChess",
+      "url": "https://www.youtube.com/watch?v=RLFX7CncawA",
+      "published": "2026-12-16T19:14:00Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "RRcsAACH8Rs": {
       "title": "I Am the Best Jet Pilot in GTA 6",
@@ -1917,6 +2704,22 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "R_DbzVz_1bo": {
+      "title": "New Gotham Chess Bot (It's Terrifying)",
+      "channel": "GothamChess",
+      "url": "https://www.youtube.com/watch?v=R_DbzVz_1bo",
+      "published": "2026-12-11T18:35:39Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "RhDdGk7faSw": {
+      "title": "VERY Middle Class Family :(  MIDDLE CLASS ROUND TABLE |  EP 02 | HardToonz",
+      "channel": "HardToonz",
+      "url": "https://www.youtube.com/watch?v=RhDdGk7faSw",
+      "published": "2026-10-04T04:59:20Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "Rlz9sa0iKvE": {
       "title": "GTA 6 PS5 Pro Gameplay Walkthrough, Part 5!",
@@ -1959,6 +2762,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "S19nPbFFmT8": {
+      "title": "Buying and Fixing a Wrecked Baja Bug!",
+      "channel": "Donut",
+      "url": "https://www.youtube.com/watch?v=S19nPbFFmT8",
+      "published": "2026-11-03T16:45:18Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "S3WljS3vxEk": {
       "title": "GTA 6 PS5 Pro Gameplay Walkthrough, Part 10!",
       "channel": "",
@@ -1976,6 +2787,30 @@
       "seconds": 0.0,
       "status": "waiting"
     },
+    "SG03HM5lOTs": {
+      "title": "How To Enslave Villagers in Minecraft",
+      "channel": "Grox",
+      "url": "https://www.youtube.com/watch?v=SG03HM5lOTs",
+      "published": "2021-09-07T01:00:05Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "SRGfm8u-Yqs": {
+      "title": "Desi Friends With Benefits | Ep 1",
+      "channel": "Not Your Type",
+      "url": "https://www.youtube.com/watch?v=SRGfm8u-Yqs",
+      "published": "2024-03-28T11:27:18Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "SSnxH0eXc4g": {
+      "title": "The Richest Villager in Minecraft",
+      "channel": "Grox",
+      "url": "https://www.youtube.com/watch?v=SSnxH0eXc4g",
+      "published": "2021-12-16T02:39:07Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "ST3nGYrmCRA": {
       "title": "Lucia's First Taste of Freedom Gets Wild - GTA VI Walkthrough #4",
       "channel": "",
@@ -1983,6 +2818,14 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "SVihhbs64aU": {
+      "title": "Minecraft Speedrunner VS Hunter REVIVAL",
+      "channel": "Dream",
+      "url": "https://www.youtube.com/watch?v=SVihhbs64aU",
+      "published": "2025-12-15T22:09:11Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "Se-zLoWvB68": {
       "title": "GTA 6 Mission #14 - Down to Earth (Chapter 1) [Full Walkthrough - PS5 4K]",
@@ -2094,6 +2937,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "UKkwswt2qnQ": {
+      "title": "SPENDING ALL OF MY MONEY ON LUCIA - Part 14",
+      "channel": "BeastBoyShub",
+      "url": "https://www.youtube.com/watch?v=UKkwswt2qnQ",
+      "published": "2026-12-16T13:10:08Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "UQ4fJHDPQGY": {
       "title": "How Easily Can You BREAK GTA 6? - Episode 2",
       "channel": "",
@@ -2129,6 +2980,22 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "UiY1ocp0eUU": {
+      "title": "Kirak Churke Part 9 | Hyderabadi Comedy Video | Warangal Diaries",
+      "channel": "Warangal Diaries",
+      "url": "https://www.youtube.com/watch?v=UiY1ocp0eUU",
+      "published": "2026-11-29T10:42:53Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "UnFIrVKA9Zc": {
+      "title": "1000 VS 1000 Player Minecraft Civil War",
+      "channel": "FlameFrags",
+      "url": "https://www.youtube.com/watch?v=UnFIrVKA9Zc",
+      "published": "2026-06-01T04:10:04Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "UqM-FcpR87w": {
       "title": "GTA 6 Mission #44 - Yasmani's Jewelry Jobs (Chapter 3) [Full Walkthrough - PS5 4K]",
       "channel": "",
@@ -2154,6 +3021,14 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "VJ9VC9OqdAA": {
+      "title": "INDIA’S GOT LATENT S2 EP5 ft. Orry, Archana Puran Singh, Sharon Verma, Nishant Suri",
+      "channel": "Samay Raina",
+      "url": "https://www.youtube.com/watch?v=VJ9VC9OqdAA",
+      "published": "2026-08-28T13:30:06Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "VQ4IF9OCrAg": {
       "title": "GTA 6 Mission #58 - South Leonida Real Estate (Chapter 3) [Full Walkthrough - PS5 4K]",
@@ -2224,6 +3099,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "VwC8jwnXfo4": {
+      "title": "Goodbye",
+      "channel": "Outdoor Boys",
+      "url": "https://www.youtube.com/watch?v=VwC8jwnXfo4",
+      "published": "2025-05-17T11:00:52Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "VxChUHDOOqg": {
       "title": "GTA 6 🛑 We Back in Vice City Live (Day 2)",
       "channel": "",
@@ -2275,6 +3158,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "WX7DBPcsiEs": {
+      "title": "VADA PAV AUR CHAI 😍 | CARRYMINATI",
+      "channel": "CarryMinati",
+      "url": "https://www.youtube.com/watch?v=WX7DBPcsiEs",
+      "published": "2024-07-17T08:27:14Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "WdQj7mBZcvQ": {
       "title": "We Now Know How Much GTA 6 Made...",
       "channel": "",
@@ -2282,6 +3173,14 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "WsbefhS3fFE": {
+      "title": "Dhadkan Part1 , Shakeel Bhai , Asrar",
+      "channel": "Shakeel Bhai",
+      "url": "https://www.youtube.com/watch?v=WsbefhS3fFE",
+      "published": "2022-12-28T15:31:29Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "WtAoS_I8VAI": {
       "title": "Breaking GTA 6! - Chapter 4 - Speedrun Strat Finding",
@@ -2350,6 +3249,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "XPyHEf2dzzM": {
+      "title": "Scary Indian High School | EP 05 | Labours Exposed ! | HardToonz",
+      "channel": "HardToonz",
+      "url": "https://www.youtube.com/watch?v=XPyHEf2dzzM",
+      "published": "2026-07-01T13:51:57Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "XRHhauomI0E": {
       "title": "GTA 6 Mission #83 - Delivery Method (Chapter 4) [Full Walkthrough - PS5 4K]",
       "channel": "",
@@ -2384,6 +3291,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "XbNyc7Azh7A": {
+      "title": "Protecting the Tomb of the Minecraft Mafia",
+      "channel": "FlameFrags",
+      "url": "https://www.youtube.com/watch?v=XbNyc7Azh7A",
+      "published": "2026-12-07T14:00:12Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "Xcv4Hi5NWao": {
       "title": "1 Hour of GTA 6 Free Roam Easter Eggs! (Secret Bunker)",
       "channel": "",
@@ -2392,6 +3307,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "Xnpg1gnOq-I": {
+      "title": "Paawn Star Episode 1 ,Shakeel Bhai",
+      "channel": "Shakeel Bhai",
+      "url": "https://www.youtube.com/watch?v=Xnpg1gnOq-I",
+      "published": "2020-01-26T18:13:59Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "Xrt3T5Wun94": {
       "title": "I Hate Tourists! (In GTA) | Viper Rambles #65",
@@ -2402,6 +3325,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "XuQSqsLOo9s": {
+      "title": "Dream - Adrenaline [ft. PmBata] (Official Music Video)",
+      "channel": "Dream",
+      "url": "https://www.youtube.com/watch?v=XuQSqsLOo9s",
+      "published": "2026-02-08T00:23:47Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "XvR_iUsbV00": {
       "title": "GTA 6 - 100% Walkthrough Part 3 | 4K Livestream [No Commentary]",
       "channel": "",
@@ -2409,6 +3340,22 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "Y6EyRUJSDn8": {
+      "title": "Trash Talk with Samay ft. Hansal & Jai Mehta",
+      "channel": "Samay Raina",
+      "url": "https://www.youtube.com/watch?v=Y6EyRUJSDn8",
+      "published": "2024-04-01T11:39:39Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "YAxYGFdytVo": {
+      "title": "We have a big problem",
+      "channel": "Donut",
+      "url": "https://www.youtube.com/watch?v=YAxYGFdytVo",
+      "published": "2026-11-28T16:00:18Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "YGnzZraR-Ok": {
       "title": "Time for the Biggest Mafia Heist in GTA 6 🛑 (Day 7)",
@@ -2445,6 +3392,22 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "Ym2wmd19S_c": {
+      "title": "I Became the Strongest on the Unstable SMP",
+      "channel": "FlameFrags",
+      "url": "https://www.youtube.com/watch?v=Ym2wmd19S_c",
+      "published": "2026-06-09T10:11:46Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "Ytm8WiQLNZA": {
+      "title": "How I Destroyed an Entire Minecraft Civilization",
+      "channel": "Wemmbu",
+      "url": "https://www.youtube.com/watch?v=Ytm8WiQLNZA",
+      "published": "2026-08-22T14:07:09Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "YuS9EunFmrs": {
       "title": "GTA 6 Mission #23 - What's in the Bag? (Chapter 2) [Full Walkthrough - PS5 4K]",
       "channel": "",
@@ -2452,6 +3415,30 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "YybtWcJtB6o": {
+      "title": "Bigg Boss part 1- ft Dolly Bindra & Shweta tiwari , Shakeel Bhai",
+      "channel": "Shakeel Bhai",
+      "url": "https://www.youtube.com/watch?v=YybtWcJtB6o",
+      "published": "2022-06-13T18:39:23Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "Z4aMdO8K0XE": {
+      "title": "INDIA’S GOT LATENT S2 EP8 ft. MC Stan, Tanmay Bhat, Madhur Virli, Arpit Bala",
+      "channel": "Samay Raina",
+      "url": "https://www.youtube.com/watch?v=Z4aMdO8K0XE",
+      "published": "2026-10-25T13:30:07Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "ZB6HeCEaDXo": {
+      "title": "Indian Winter Struggles | HardToonz",
+      "channel": "HardToonz",
+      "url": "https://www.youtube.com/watch?v=ZB6HeCEaDXo",
+      "published": "2026-12-20T07:50:46Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "ZCGuCyNSajQ": {
       "title": "I am in BIG PROBLEM!! Urmila vs Lucia Hogaya 😭 GTA 6",
@@ -2469,6 +3456,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "ZMuLlMaWC0E": {
+      "title": "MAN VERSUS WILD part 1 , SHAKEEL BHAI",
+      "channel": "Shakeel Bhai",
+      "url": "https://www.youtube.com/watch?v=ZMuLlMaWC0E",
+      "published": "2019-12-14T18:25:30Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "ZRIBNLUXbZo": {
       "title": "Building an Off Grid Forge on My Alaskan Homestead",
@@ -2512,6 +3507,22 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "ZjO0dep5VjU": {
+      "title": "Searching For My Friend Who Went Missing",
+      "channel": "Wemmbu",
+      "url": "https://www.youtube.com/watch?v=ZjO0dep5VjU",
+      "published": "2026-05-09T13:01:07Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "Znzy-1S7Ufw": {
+      "title": "Indian Schools , Gully Cricket & Summer Holidays ",
+      "channel": "Not Your Type",
+      "url": "https://www.youtube.com/watch?v=Znzy-1S7Ufw",
+      "published": "2026-08-15T07:33:52Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "ZsRpqCFqw_U": {
       "title": "GTA 6 PS5 Pro Gameplay Walkthrough, Part 6!",
       "channel": "",
@@ -2519,6 +3530,14 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "Zw_HE1mQ7rA": {
+      "title": "I Got Hunted by the World's Deadliest Assassin",
+      "channel": "Wemmbu",
+      "url": "https://www.youtube.com/watch?v=Zw_HE1mQ7rA",
+      "published": "2026-05-02T13:00:54Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "_25LRegkOgg": {
       "title": "https://www.youtube.com/watch?v=_25LRegkOgg",
@@ -2528,6 +3547,22 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "_6ucSC1-7ZI": {
+      "title": "1000 Players Simulate UNDERGROUND Civilization in Minecraft",
+      "channel": "Wemmbu",
+      "url": "https://www.youtube.com/watch?v=_6ucSC1-7ZI",
+      "published": "2026-05-21T14:02:52Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "_9RO0pu6yp8": {
+      "title": "Bad News Hits the Gold Mining Crew | Gold Rush S9 | Discovery Channel India",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=_9RO0pu6yp8",
+      "published": "2026-12-24T17:30:04Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "_BB1d3y6NNU": {
       "title": "Invading the Airport in GTA 6 Free Roam!",
@@ -2563,6 +3598,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "__fmDj0ZJ1Q": {
+      "title": "50 YouTube Legends Fight For $1,000,000",
+      "channel": "MrBeast",
+      "url": "https://www.youtube.com/watch?v=__fmDj0ZJ1Q",
+      "published": "2026-06-13T16:00:00Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "_c2e1NcI3Sc": {
       "title": "Beat Professional Athlete, Win $100,000",
       "channel": "",
@@ -2570,6 +3613,14 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "_hyFGrcVv5U": {
+      "title": "I Went to WAR on a Hardcore Minecraft SMP",
+      "channel": "Wemmbu",
+      "url": "https://www.youtube.com/watch?v=_hyFGrcVv5U",
+      "published": "2026-05-30T13:35:17Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "_nTpocGsvmQ": {
       "title": "Exploring Free Roam Secrets in GTA 6! (No Spoilers)",
@@ -2598,6 +3649,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "a6hB1WU95WY": {
+      "title": "S.I.R - Stress Is Real | Hyderabadi Comedy | Warangal Diaries",
+      "channel": "Warangal Diaries",
+      "url": "https://www.youtube.com/watch?v=a6hB1WU95WY",
+      "published": "2026-07-19T07:48:38Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "aAHIslTkbPo": {
       "title": "What is this SOUND?? (GTA 6)",
       "channel": "",
@@ -2605,6 +3664,22 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "aSR1tndcaLE": {
+      "title": "INDIA’S GOT LATENT S2 EP3 ft. Raghu Ram, Vishal Dadlani, Tanmay Bhat, Yashraj",
+      "channel": "Samay Raina",
+      "url": "https://www.youtube.com/watch?v=aSR1tndcaLE",
+      "published": "2026-07-17T13:30:07Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "aYVXeEKn2CQ": {
+      "title": "Bizarre Field Clues Test Chilling Unexplained Mysteries| Expedition X S5 | Discovery Channel India",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=aYVXeEKn2CQ",
+      "published": "2026-12-24T18:30:01Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "aac5jWUlJGY": {
       "title": "GTA 6 Mission #86 - Headliners (Chapter 4) [Full Walkthrough - PS5 4K]",
@@ -2614,6 +3689,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "acXcYNO83fw": {
+      "title": "Gamerhood Season 5 Episode 5 #StateFarmPartner @statefarm",
+      "channel": "IShowSpeed",
+      "url": "https://www.youtube.com/watch?v=acXcYNO83fw",
+      "published": "2026-08-28T22:00:31Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "amnUt4pXin8": {
       "title": "100 Villagers Vs. Gorilla",
@@ -2639,6 +3722,14 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "bMTlNeKqV4o": {
+      "title": "UNEMPLOYMENT ON PEAK 📈 | CARRYMINATI",
+      "channel": "CarryMinati",
+      "url": "https://www.youtube.com/watch?v=bMTlNeKqV4o",
+      "published": "2026-05-28T07:57:56Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "bPT0HIQkMak": {
       "title": "GTA 6 Mission #69 - Party Hard (Chapter 4) [Full Walkthrough - PS5 4K]",
@@ -2726,6 +3817,22 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "c35fpGWqXnk": {
+      "title": "INDIA’S GOT LATENT S2 EP2 ft. Harssh Limbachiya, Kiku Sharda, Chandan Prabhakar",
+      "channel": "Samay Raina",
+      "url": "https://www.youtube.com/watch?v=c35fpGWqXnk",
+      "published": "2026-07-03T13:28:06Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "c3JjtLX3QgA": {
+      "title": "Every Gold Block = $1",
+      "channel": "Dream",
+      "url": "https://www.youtube.com/watch?v=c3JjtLX3QgA",
+      "published": "2026-04-30T23:33:44Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "cDDx-9lPIu0": {
       "title": "GTA 6 - 100% Walkthrough Part 14 | 4K Livestream [No Commentary]",
       "channel": "",
@@ -2735,6 +3842,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "cIEFPD1UF7k": {
+      "title": "Speedrunning Minecraft but I enslave villagers",
+      "channel": "Grox",
+      "url": "https://www.youtube.com/watch?v=cIEFPD1UF7k",
+      "published": "2022-06-04T01:38:59Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "cWKoyiO-dwQ": {
       "title": "GTA 6 Mission #55 - Security Expert (Chapter 3) [Full Walkthrough - PS5 4K]",
       "channel": "",
@@ -2743,6 +3858,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "c_LUsDXA2CU": {
+      "title": "Samay Raina | World Tour Announcement",
+      "channel": "Samay Raina",
+      "url": "https://www.youtube.com/watch?v=c_LUsDXA2CU",
+      "published": "2025-05-13T06:55:53Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "ceTX7TGIFrk": {
       "title": "PEOPLE ARE CALLING GTA 6 WOKE? 😭",
@@ -2768,6 +3891,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "crDa5J8r0_w": {
+      "title": "Josh Gates Follows the Trail of Ancient Mysteries | Expedition Unknown S8 | Discovery Channel India",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=crDa5J8r0_w",
+      "published": "2026-12-24T15:30:24Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "cuawuTUUzH8": {
       "title": "Street Racing in GTA 6 Free Roam!",
       "channel": "",
@@ -2785,6 +3916,22 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "cyGeCPA_AAw": {
+      "title": "EXPOSED Indian Parents |  Pets  & Babies |  Ft.Childhood | HardToonz",
+      "channel": "HardToonz",
+      "url": "https://www.youtube.com/watch?v=cyGeCPA_AAw",
+      "published": "2025-12-08T07:07:57Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "dAlRcvw4xTo": {
+      "title": "Hyderabadi Ladai Shakeel Bhai",
+      "channel": "Shakeel Bhai",
+      "url": "https://www.youtube.com/watch?v=dAlRcvw4xTo",
+      "published": "2020-01-28T13:31:34Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "dAlw6XXPHeY": {
       "title": "Breaking Into a Mansion in GTA 6",
@@ -2811,6 +3958,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "dmi5FJVXGEQ": {
+      "title": "Night Clips Prove Baffling Alien Encounters! | UFO Witness S2 & S1 | Discovery Channel India",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=dmi5FJVXGEQ",
+      "published": "2026-12-24T16:30:33Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "dpBlmbVhZcM": {
       "title": "GTA 6 Easter Egg Hunt - Devil and Alien Easter Eggs",
       "channel": "",
@@ -2828,6 +3983,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "dzh4wx1bN40": {
+      "title": "JOKER 2 SHAKEEL BHAI || JOAQUIN PHEONIX , THERAPY SESSION, ASRAR ,ASEEM",
+      "channel": "Shakeel Bhai",
+      "url": "https://www.youtube.com/watch?v=dzh4wx1bN40",
+      "published": "2020-01-07T14:00:57Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "eFMv_LH_k8M": {
       "title": "GTA 6 Mission #8 - Hey Arnold! (Chapter 1) [Full Walkthrough - PS5 4K]",
@@ -2854,6 +4017,22 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "eHTXQW58WhA": {
+      "title": "INDIA’S GOT LATENT S2 EP1 ft. Alia Bhatt, Sharvari, Ashish Solanki ",
+      "channel": "Samay Raina",
+      "url": "https://www.youtube.com/watch?v=eHTXQW58WhA",
+      "published": "2026-06-20T13:28:06Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "eKIK2keSOCA": {
+      "title": "Thanks A Lot",
+      "channel": "Shakeel Bhai",
+      "url": "https://www.youtube.com/watch?v=eKIK2keSOCA",
+      "published": "2019-12-30T11:05:28Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "eKwSz617xAY": {
       "title": "GTA 6 PS5 Pro Gameplay Walkthrough, Part 4!",
       "channel": "",
@@ -2871,6 +4050,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "ejJzoB2J--U": {
+      "title": "Minecraft Speedrunner VS 4 Hunters REVIVAL",
+      "channel": "Dream",
+      "url": "https://www.youtube.com/watch?v=ejJzoB2J--U",
+      "published": "2026-01-10T21:30:11Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "ewU_aYnhr4E": {
       "title": "GTA 6 Mission #76 - Amateur Hour (Chapter 4) [Full Walkthrough - PS5 4K]",
       "channel": "",
@@ -2879,6 +4066,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "f-FgXSCFKY0": {
+      "title": "Insane DIWALI Moments | HardToonz",
+      "channel": "HardToonz",
+      "url": "https://www.youtube.com/watch?v=f-FgXSCFKY0",
+      "published": "2026-10-20T13:34:15Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "fIVnQ7UqlWY": {
       "title": "1 Hour of GTA 6 Free Roam! Robbing Mansion & Rare Cars (No Spoilers)",
@@ -2914,6 +4109,22 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "f_aRA-KcTQs": {
+      "title": "Unstable SMP: The LAW",
+      "channel": "Wemmbu",
+      "url": "https://www.youtube.com/watch?v=f_aRA-KcTQs",
+      "published": "2026-02-14T14:00:18Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "f_vdBmuBDng": {
+      "title": "Shaadi Ki Tayyari | Hyderabadi Comedy | Warangal Diaries",
+      "channel": "Warangal Diaries",
+      "url": "https://www.youtube.com/watch?v=f_vdBmuBDng",
+      "published": "2026-10-21T10:10:19Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "fmRmM9TRphE": {
       "title": "GTA 6 Mission #21 - Home Sweet Home (Chapter 1) [Full Walkthrough - PS5 4K]",
       "channel": "",
@@ -2938,6 +4149,22 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "g22Z__ShvVY": {
+      "title": "Minecraft Speedrunner VS 6 Hunters FINALE",
+      "channel": "Dream",
+      "url": "https://www.youtube.com/watch?v=g22Z__ShvVY",
+      "published": "2026-10-20T19:30:08Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "g5XHXSOmONk": {
+      "title": "Scary Indian High School | EP 01 | ft.Van Driver Vs Auto Driver | HardToonz",
+      "channel": "HardToonz",
+      "url": "https://www.youtube.com/watch?v=g5XHXSOmONk",
+      "published": "2025-10-12T05:15:06Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "g84NAydN9Qs": {
       "title": "GTA 6 - How to Unlock the Tallaloko Secret Room ($67,200 + Unique Knife)",
       "channel": "",
@@ -2955,6 +4182,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "gTKS8SAwUzE": {
+      "title": "I Survived The Most Extreme Places On Earth",
+      "channel": "MrBeast",
+      "url": "https://www.youtube.com/watch?v=gTKS8SAwUzE",
+      "published": "2026-09-05T16:00:01Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "gXWwQxuVKzM": {
       "title": "GTA Online Weekly Update - December 16th - Weekly Updates #gta5 #gtav #gtaonline",
@@ -2982,6 +4217,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "h2uhEu_RhGA": {
+      "title": "1,000,000 Villagers Simulate Civilization",
+      "channel": "Grox",
+      "url": "https://www.youtube.com/watch?v=h2uhEu_RhGA",
+      "published": "2023-01-14T15:02:00Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "h3qEwM6k074": {
       "title": "GTA VI FIRST LIVESTREAM 😎 | GamerFleet",
       "channel": "",
@@ -2989,6 +4232,14 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "h68WUZ8b0O0": {
+      "title": "Searching for a Vault that Doesn't Exist",
+      "channel": "FlameFrags",
+      "url": "https://www.youtube.com/watch?v=h68WUZ8b0O0",
+      "published": "2026-09-11T13:00:29Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "h6u6UoA-Kss": {
       "title": "GTA 6 Mission #27 - Moses (Chapter 2) [Full Walkthrough - PS5 4K]",
@@ -2998,6 +4249,30 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "h9I85veqN2Q": {
+      "title": "2 Weeks in Taiwan - Hunting Jade, Shrimp Fishing, Indigenous Survival & More",
+      "channel": "Outdoor Boys",
+      "url": "https://www.youtube.com/watch?v=h9I85veqN2Q",
+      "published": "2025-02-22T12:01:03Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "hO22ksNdfmg": {
+      "title": "FIRST CHESS UPDATE IN 2000 YEARS",
+      "channel": "GothamChess",
+      "url": "https://www.youtube.com/watch?v=hO22ksNdfmg",
+      "published": "2026-12-18T18:30:15Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "hUYP14z7zOQ": {
+      "title": "I Recreated Video Games in Real Life",
+      "channel": "MrBeast",
+      "url": "https://www.youtube.com/watch?v=hUYP14z7zOQ",
+      "published": "2026-12-16T17:00:07Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "hVeh42jnQfs": {
       "title": "GTA 6 Mission #65 - Another Life (Chapter 4) [Full Walkthrough - PS5 4K]",
@@ -3016,6 +4291,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "htqV6nlbHI4": {
+      "title": "$300 vs $3000 Body Kit | HiLow",
+      "channel": "Donut",
+      "url": "https://www.youtube.com/watch?v=htqV6nlbHI4",
+      "published": "2026-10-13T15:00:03Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "huDGz-DNC8w": {
       "title": "GTA 6 - 100% Walkthrough Part 11 | 4K Livestream [No Commentary]",
@@ -3052,6 +4335,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "i2xxhRTs5Uc": {
+      "title": "CARRYMINATI VS SIGMA MALE",
+      "channel": "CarryMinati",
+      "url": "https://www.youtube.com/watch?v=i2xxhRTs5Uc",
+      "published": "2024-05-16T08:24:52Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "i6DakAMhHPA": {
       "title": "Chess Slowrun Is Finished?",
       "channel": "",
@@ -3078,6 +4369,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "iFtH6g5HEVM": {
+      "title": "MC SALMAN FT BIGG BOSS - CARRYMINATI",
+      "channel": "CarryMinati",
+      "url": "https://www.youtube.com/watch?v=iFtH6g5HEVM",
+      "published": "2023-05-30T06:32:26Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "iPB_MGJb0XM": {
       "title": "GTA 6 Is Finally Here: Jason Nearly Died",
       "channel": "",
@@ -3101,6 +4400,30 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "iYlODtkyw_I": {
+      "title": "Survive 30 Days Chained To A Stranger, Win $250,000",
+      "channel": "MrBeast",
+      "url": "https://www.youtube.com/watch?v=iYlODtkyw_I",
+      "published": "2026-06-27T16:00:05Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "iZR9dTIOc8c": {
+      "title": "One with Avengers, Thanos, Dr Strange, Shakeel Bhai",
+      "channel": "Shakeel Bhai",
+      "url": "https://www.youtube.com/watch?v=iZR9dTIOc8c",
+      "published": "2023-07-02T05:56:50Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "ie5gVrewdIU": {
+      "title": "The Real Cars of GTA’s Fake Car Industry",
+      "channel": "Donut",
+      "url": "https://www.youtube.com/watch?v=ie5gVrewdIU",
+      "published": "2026-11-24T16:00:36Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "iiwkwxGGafY": {
       "title": "GTA 6 Mission #66 - Company Cars (Chapter 4) [Full Walkthrough - PS5 4K]",
@@ -3135,6 +4458,30 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "itZpIlBRYyA": {
+      "title": "who wants my minecraft dog?",
+      "channel": "Grox",
+      "url": "https://www.youtube.com/watch?v=itZpIlBRYyA",
+      "published": "2021-07-28T00:55:36Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "ivkNbh8YyUo": {
+      "title": "Every Indian Horror Movie & shows | Ft. @SlayyPointOfficial",
+      "channel": "Not Your Type",
+      "url": "https://www.youtube.com/watch?v=ivkNbh8YyUo",
+      "published": "2025-02-15T08:30:33Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "iys_pmJSp9M": {
+      "title": "3 Days in Arctic Survival Shelter - Solo Bushcraft Camping & Blacksmithing.",
+      "channel": "Outdoor Boys",
+      "url": "https://www.youtube.com/watch?v=iys_pmJSp9M",
+      "published": "2024-12-28T12:01:03Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "izXcd-bU72k": {
       "title": "🔴EXPLORING VICE CITY - GTA 6 STREAM (EASTER EGGS)",
       "channel": "",
@@ -3143,6 +4490,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "izb6NYvXu0U": {
+      "title": "Indian Schools & Ghost Stories | FT. Types Of Ghosts ",
+      "channel": "Not Your Type",
+      "url": "https://www.youtube.com/watch?v=izb6NYvXu0U",
+      "published": "2026-12-12T07:31:49Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "j5n6Syio8tM": {
       "title": "MONEY GLITCH IN GTA VI",
       "channel": "",
@@ -3150,6 +4505,22 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "j9AqHvI8ds4": {
+      "title": "The Past Has Stories We Haven't Uncovered | Expedition Unknown S8 | Discovery Channel India",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=j9AqHvI8ds4",
+      "published": "2026-12-24T20:30:35Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "jJ-zWCw85qA": {
+      "title": "Can I Return a 120 MPH Serve From Serena Williams?",
+      "channel": "IShowSpeed",
+      "url": "https://www.youtube.com/watch?v=jJ-zWCw85qA",
+      "published": "2026-11-11T18:00:07Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "jK13g1ArwQs": {
       "title": "🔴 LIVE! - GTA 6 FREE ROAM (NO SPOILERS) LIVE with TYPICAL GAMER!",
@@ -3165,6 +4536,22 @@
       "channel": "BeastBoyShub",
       "url": "https://www.youtube.com/watch?v=jL4FvKQVf7U",
       "published": null,
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "jOjJY3xEI8o": {
+      "title": "50 Ways To Use Chocolate",
+      "channel": "Nick DiGiovanni",
+      "url": "https://www.youtube.com/watch?v=jOjJY3xEI8o",
+      "published": "2025-12-20T17:01:13Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "jP7vCTQHBbI": {
+      "title": "Funny Cafe Scenes | Hyderabadi Comedy | Warangal Diaries",
+      "channel": "Warangal Diaries",
+      "url": "https://www.youtube.com/watch?v=jP7vCTQHBbI",
+      "published": "2026-07-05T14:25:13Z",
       "seconds": 0.0,
       "status": "waiting"
     },
@@ -3192,6 +4579,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "jz4OQe66Svo": {
+      "title": "GHAR DAMAD Ki Kahani (Part-1) | Warangal Diaries Comedy",
+      "channel": "Warangal Diaries",
+      "url": "https://www.youtube.com/watch?v=jz4OQe66Svo",
+      "published": "2026-09-29T13:22:44Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "kCqjmMe1XBc": {
       "title": "(GTA VI) My Favorite Free Roam Chase So Far",
       "channel": "",
@@ -3199,6 +4594,14 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "kIB-ypmiIzo": {
+      "title": "I Ate Breakfast From Every Country",
+      "channel": "Nick DiGiovanni",
+      "url": "https://www.youtube.com/watch?v=kIB-ypmiIzo",
+      "published": "2026-02-07T17:01:07Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "kJH_3jugPVE": {
       "title": "GTA 6 Online Has Been DELAYED...",
@@ -3217,6 +4620,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "km1IlBAZJH0": {
+      "title": "How Minecraft Manhunt is Made...",
+      "channel": "Dream",
+      "url": "https://www.youtube.com/watch?v=km1IlBAZJH0",
+      "published": "2026-01-19T23:00:35Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "ko4T5z4oFzg": {
       "title": "Stealing ALL Vehicles from the Military Base in GTA 6!",
@@ -3253,6 +4664,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "lD4hM0P7hBI": {
+      "title": "Minecraft Speedrunner VS 6 Hunters FINALE REMATCH",
+      "channel": "Dream",
+      "url": "https://www.youtube.com/watch?v=lD4hM0P7hBI",
+      "published": "2026-12-21T17:30:08Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "lDaAuJRMdcs": {
       "title": "GTA 6 PS5 Pro Gameplay Walkthrough, Part 14!",
       "channel": "",
@@ -3261,6 +4680,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "lLM5pHGNRPk": {
+      "title": "funeral in minecraft",
+      "channel": "Grox",
+      "url": "https://www.youtube.com/watch?v=lLM5pHGNRPk",
+      "published": "2021-07-30T00:52:07Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "lNdGgRHtK1o": {
       "title": "GTA 6 Mission #47 - Dubious Provenance Part 2 (Chapter 3) [Full Walkthrough - PS5 4K]",
@@ -3271,6 +4698,46 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "lPNcLFWGMJs": {
+      "title": "Cheap vs Expensive Paint Jobs! | HiLow",
+      "channel": "Donut",
+      "url": "https://www.youtube.com/watch?v=lPNcLFWGMJs",
+      "published": "2026-10-20T15:00:27Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "lVylRtlPOIE": {
+      "title": "I Granted 100 Kids Their Biggest Wish!",
+      "channel": "MrBeast",
+      "url": "https://www.youtube.com/watch?v=lVylRtlPOIE",
+      "published": "2026-07-25T16:00:05Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "lWBj9z2xDDs": {
+      "title": "WEIRDEST INDIAN STREET FOOD 😵 | CARRYMINATI",
+      "channel": "CarryMinati",
+      "url": "https://www.youtube.com/watch?v=lWBj9z2xDDs",
+      "published": "2026-03-21T08:29:32Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "lg-GBDdvUyg": {
+      "title": "Ehsaas - Father’s Last Wish | Hyderabadi Comedy | Warangal Diaries",
+      "channel": "Warangal Diaries",
+      "url": "https://www.youtube.com/watch?v=lg-GBDdvUyg",
+      "published": "2026-09-20T12:10:01Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "lgDdNK3l3zw": {
+      "title": "Gareeb College | EP 01 | HardToonz",
+      "channel": "HardToonz",
+      "url": "https://www.youtube.com/watch?v=lgDdNK3l3zw",
+      "published": "2026-07-09T12:41:03Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "lh3QeJ2kKww": {
       "title": "Robbing The BEST Stores in GTA 6 FREE ROAM! (Max Money)",
       "channel": "",
@@ -3278,6 +4745,14 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "ljppGDO4HlU": {
+      "title": "I Got Hunted By the World's Deadliest Minecraft Player",
+      "channel": "FlameFrags",
+      "url": "https://www.youtube.com/watch?v=ljppGDO4HlU",
+      "published": "2026-06-19T04:32:41Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "m9BRVdfYfV0": {
       "title": "Breaking GTA 6! - Chapter 4 - Speedrun Strat Finding",
@@ -3287,6 +4762,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "m9s1NQG3TNY": {
+      "title": "MR BEAST PARODY 🤑 Ft. INDIAN CREATORS | CARRYMINATI",
+      "channel": "CarryMinati",
+      "url": "https://www.youtube.com/watch?v=m9s1NQG3TNY",
+      "published": "2024-10-23T07:59:19Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "mHda20ExHYw": {
       "title": "MY LAST DAY IN LOS SANTOS BEFORE GTA 6 | GTA 5 PART 31 (HINDI DUBBED)",
@@ -3304,6 +4787,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "mR3Smq_yBiA": {
+      "title": "Rebuilding Off-Grid Cabin & Digging Well at Alaskan Homestead",
+      "channel": "Outdoor Boys",
+      "url": "https://www.youtube.com/watch?v=mR3Smq_yBiA",
+      "published": "2025-02-08T12:01:05Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "mRno_h-_46c": {
       "title": "GTA 6 - 100% Walkthrough Part 9 | 4K Livestream [No Commentary]",
@@ -3330,6 +4821,30 @@
       "seconds": 0.0,
       "status": "waiting"
     },
+    "miEoodma_q0": {
+      "title": "MIDDLE CLASS  ROUND TABLE  | EP 01 | HardToonz",
+      "channel": "HardToonz",
+      "url": "https://www.youtube.com/watch?v=miEoodma_q0",
+      "published": "2026-09-03T06:30:06Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "mskEXYqt9ak": {
+      "title": "I Went Undercover as Spiderman For Halloween!",
+      "channel": "IShowSpeed",
+      "url": "https://www.youtube.com/watch?v=mskEXYqt9ak",
+      "published": "2026-11-10T22:00:48Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "muYg21EVrZQ": {
+      "title": "Indian Families & Andhwishvas",
+      "channel": "Not Your Type",
+      "url": "https://www.youtube.com/watch?v=muYg21EVrZQ",
+      "published": "2024-06-08T12:12:18Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "myfBrWkJnBY": {
       "title": "THE END Part 6 - PLAYING GTA 6 UNTIL I BEAT IT 😎 | GTA 6 MARATHON",
       "channel": "",
@@ -3345,6 +4860,14 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "n3Z4vVzx4nw": {
+      "title": "10 YouTubers vs 2 Imposters - Minecraft Murder Mystery",
+      "channel": "Dream",
+      "url": "https://www.youtube.com/watch?v=n3Z4vVzx4nw",
+      "published": "2026-07-04T19:05:07Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "n4kcJb5CWUQ": {
       "title": "GTA 6 PS5 Pro Gameplay Walkthrough, Part 3!",
@@ -3371,6 +4894,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "nH02HGeAa-o": {
+      "title": "GothamChess Unfiltered: Ask Me Anything",
+      "channel": "GothamChess",
+      "url": "https://www.youtube.com/watch?v=nH02HGeAa-o",
+      "published": "2026-12-25T18:52:34Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "nNfHuQkyins": {
       "title": "🔴 LIVE! - GTA 6 FREE ROAM and EASTER EGGS! (PS5 PRO)",
       "channel": "",
@@ -3387,6 +4918,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "naMRevH-UAU": {
+      "title": "Wild Streets of India | GYM  & RAJIV MOMOS  | HardToonz",
+      "channel": "HardToonz",
+      "url": "https://www.youtube.com/watch?v=naMRevH-UAU",
+      "published": "2026-05-02T11:59:29Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "nos0yFH9Ka8": {
       "title": "Ranking Every GTA 6 Ending (Spoilers Obviously)",
       "channel": "",
@@ -3394,6 +4933,14 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "nxiHzjX71F4": {
+      "title": "finding a minecraft girlfriend",
+      "channel": "Grox",
+      "url": "https://www.youtube.com/watch?v=nxiHzjX71F4",
+      "published": "2021-08-04T01:00:09Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "o0UeucVxYCA": {
       "title": "I JUST MET WITH PRESIDENT OBAMA",
@@ -3435,6 +4982,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "oJhdpGp2r-8": {
+      "title": "I Cooked For EVERY Soccer Star",
+      "channel": "Nick DiGiovanni",
+      "url": "https://www.youtube.com/watch?v=oJhdpGp2r-8",
+      "published": "2026-07-08T13:00:12Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "oLwJr_oEGVs": {
       "title": "I Possess the GTA VI Glass, Behold! | Viper Rambles #69",
       "channel": "",
@@ -3469,6 +5024,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "otawyZaOxvs": {
+      "title": "INDIA’S GOT LATENT S2 Bonus EP2 ft. Badshah, Sourav Joshi, Harssh Limbachiyaa, Rajat Sood",
+      "channel": "Samay Raina",
+      "url": "https://www.youtube.com/watch?v=otawyZaOxvs",
+      "published": "2026-12-11T13:30:51Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "otimQ4G4KT4": {
       "title": "GTA 6 - All 16 Endings (All Scenes & How to Get All Outcomes) [PS5 4K]",
       "channel": "",
@@ -3486,6 +5049,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "p0Q0LexfUP0": {
+      "title": "6 Days in Palau - Searching Jungle for WWII Battlefields, Fishing, Kayaking & Snorkeling",
+      "channel": "Outdoor Boys",
+      "url": "https://www.youtube.com/watch?v=p0Q0LexfUP0",
+      "published": "2024-12-14T12:01:04Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "p3r4U5b6Wr0": {
       "title": "GTA 6 Mission #60 - The Missing Link (Chapter 3) [Full Walkthrough - PS5 4K]",
@@ -3512,6 +5083,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "p9yaDeStS7A": {
+      "title": "No tent, No sleeping bag - Extreme Winter Survival Camping (0F/-18C)",
+      "channel": "Outdoor Boys",
+      "url": "https://www.youtube.com/watch?v=p9yaDeStS7A",
+      "published": "2024-11-30T12:00:56Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "pCfh-OVcvoI": {
       "title": "GTA 6 - 100% Walkthrough Part 19 | GTA VI Merch Giveaways [No Commentary]",
       "channel": "",
@@ -3530,6 +5109,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "pF4nILj1FgM": {
+      "title": "NEW WORLD CHESS CHAMPION!!!!!!!!!!!!!!!!!!!!!!!!",
+      "channel": "GothamChess",
+      "url": "https://www.youtube.com/watch?v=pF4nILj1FgM",
+      "published": "2026-12-10T19:33:22Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "pJD6uWCpinI": {
       "title": "GTA 6 GAMEPLAY LIVE 🔥 Robbing and making money",
       "channel": "",
@@ -3545,6 +5132,14 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "pS1bWc29g0Q": {
+      "title": "I Explored the Minecraft Mist",
+      "channel": "FlameFrags",
+      "url": "https://www.youtube.com/watch?v=pS1bWc29g0Q",
+      "published": "2026-04-08T10:52:57Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "pY-yRo7jodk": {
       "title": "GTA 6 - All 5 Throwback Vehicles from GTA Vice City & GTA 5 (Locations & Unlock Guide)",
@@ -3572,6 +5167,14 @@
       "seconds": 0.0,
       "status": "waiting"
     },
+    "plN7JMbadRg": {
+      "title": "Eat Everything In A Grocery Store, Win $1,000,000",
+      "channel": "MrBeast",
+      "url": "https://www.youtube.com/watch?v=plN7JMbadRg",
+      "published": "2026-10-03T16:00:01Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "pqoScDX3_fY": {
       "title": "The Iconic Chase From the Trailer Is Finally Here - GTA VI Walkthrough #12",
       "channel": "",
@@ -3587,6 +5190,14 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "pvAJ6NnPdMA": {
+      "title": "Minecraft Speedrunner VS 6 Hunters",
+      "channel": "Dream",
+      "url": "https://www.youtube.com/watch?v=pvAJ6NnPdMA",
+      "published": "2026-03-08T18:53:02Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "pvPFUeSx3wQ": {
       "title": "GTA 6 - 100% Walkthrough Part 4 | 4K Livestream [No Commentary]",
@@ -3612,6 +5223,14 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "q8amKPDt_iY": {
+      "title": "INDIA’S GOT LATENT S2 Bonus EP1 ft. Raghav Juyal, Munawar, Niharika NM, Rohan Joshi",
+      "channel": "Samay Raina",
+      "url": "https://www.youtube.com/watch?v=q8amKPDt_iY",
+      "published": "2026-12-11T13:31:07Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "qFApxxdf8ss": {
       "title": "Find Aliens in GTA 6",
@@ -3657,6 +5276,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "qkXpSSmDKXw": {
+      "title": "Minecraft Pro VS 1000 Player Civilization",
+      "channel": "Wemmbu",
+      "url": "https://www.youtube.com/watch?v=qkXpSSmDKXw",
+      "published": "2026-03-15T13:07:02Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "qnKTK0fy7TA": {
       "title": "Our Dream Life Is Off to a Terrible Start - GTA VI Walkthrough #10",
       "channel": "",
@@ -3665,6 +5292,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "qo2YqpDEG6A": {
+      "title": "Testing Our Junkyard Baja Bug vs $1 Million Trophy Truck!",
+      "channel": "Donut",
+      "url": "https://www.youtube.com/watch?v=qo2YqpDEG6A",
+      "published": "2026-11-10T16:00:00Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "r8-4P78L6Zc": {
       "title": "The Race Against Winter Is On! | Gold Rush S3 & S6 | Discovery Channel India",
       "channel": "",
@@ -3672,6 +5307,14 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "r89md0bsEgg": {
+      "title": "Testing a Homemade Bulletproof Car (ft Kentucky Ballistics)",
+      "channel": "Donut",
+      "url": "https://www.youtube.com/watch?v=r89md0bsEgg",
+      "published": "2026-12-22T16:00:05Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "rBTjingQjto": {
       "title": "Did the GTA VI Trailer Hide the Best Part? - GTA VI Walkthrough #20",
@@ -3699,6 +5342,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "rRcSULCJcAI": {
+      "title": "I Explored Beyond the Minecraft Nether",
+      "channel": "Wemmbu",
+      "url": "https://www.youtube.com/watch?v=rRcSULCJcAI",
+      "published": "2026-12-05T14:20:28Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "rT7mEeUlagU": {
       "title": "GTA 6 Mission #24 - Ambulance Chasers (Chapter 2) [Full Walkthrough - PS5 4K]",
       "channel": "",
@@ -3716,6 +5367,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "rb3N-HIODGM": {
+      "title": "THE RETURN TO ASIA - OFFICIAL TRAILER",
+      "channel": "IShowSpeed",
+      "url": "https://www.youtube.com/watch?v=rb3N-HIODGM",
+      "published": "2026-12-03T18:00:33Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "rbZ14GAvvpU": {
       "title": "GTA 6 Mission #54 - Sinfrontera National Bank (Chapter 3) [Full Walkthrough - PS5 4K]",
       "channel": "",
@@ -3724,6 +5383,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "rkKZIMPecRA": {
+      "title": "INDIA’S GOT LATENT S2 EP7 ft. Nawazuddin Siddiqui, Bhuvan Bam, Mukesh Chhabra, Kaustubh Agarwal",
+      "channel": "Samay Raina",
+      "url": "https://www.youtube.com/watch?v=rkKZIMPecRA",
+      "published": "2026-09-18T13:30:07Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "rnTJf2o9om8": {
       "title": "Is This a KFC Commercial Or Something?- GTA VI Walkthrough #17",
@@ -3758,6 +5425,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "s0UdN6baK2c": {
+      "title": "Unstable SMP: The Battle for The Great Sea",
+      "channel": "Wemmbu",
+      "url": "https://www.youtube.com/watch?v=s0UdN6baK2c",
+      "published": "2025-12-28T14:01:32Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "s383rL0WgV0": {
       "title": "Taking Over the GTA 6 Cruise Ship! (Free Roam)",
       "channel": "",
@@ -3765,6 +5440,14 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "s7HEBiPu41Y": {
+      "title": "NEVER MAKE A DEAL WITH THIS FISH 😱 | Loan Shark",
+      "channel": "BeastBoyShub",
+      "url": "https://www.youtube.com/watch?v=s7HEBiPu41Y",
+      "published": "2026-12-12T06:30:05Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "sA3WiqQPJkM": {
       "title": "I Became a Pirate in GTA 6! (Free Roam)",
@@ -3828,6 +5511,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "scfCKQEHvwI": {
+      "title": "Hi Me In 3 Years",
+      "channel": "IShowSpeed",
+      "url": "https://www.youtube.com/watch?v=scfCKQEHvwI",
+      "published": "2026-09-27T04:00:02Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "senq3Ohr8jc": {
       "title": "GTA 6 - 100% Walkthrough Part 12 | 4K Livestream [No Commentary]",
       "channel": "",
@@ -3860,6 +5551,22 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "szOPIl8Iehg": {
+      "title": "Rebuilding Off-Grid Cabin at our Abandoned Homestead (prepping for Alaska's winter)",
+      "channel": "Outdoor Boys",
+      "url": "https://www.youtube.com/watch?v=szOPIl8Iehg",
+      "published": "2024-11-16T12:01:10Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "szVYMKqJRj4": {
+      "title": "Scary Indian High School | EP 04  | FT.Wildest Village Incidents | HardToonz",
+      "channel": "HardToonz",
+      "url": "https://www.youtube.com/watch?v=szVYMKqJRj4",
+      "published": "2026-05-11T08:39:46Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "t73SuVRYfCQ": {
       "title": "NO BLUR CLUB PARTY | GTA 6 PART 4 (HINDI DUBBED)",
@@ -3914,6 +5621,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "tP_x_ctVz3Y": {
+      "title": "I Ranked EVERY YouTuber's Last Meal",
+      "channel": "Nick DiGiovanni",
+      "url": "https://www.youtube.com/watch?v=tP_x_ctVz3Y",
+      "published": "2026-10-03T16:00:12Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "tg2MwT5FPdY": {
       "title": "PODCAST OF THE DECADE🥵| CARRYMINATI",
       "channel": "",
@@ -3939,6 +5654,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "tngbQE-51Bc": {
+      "title": "tax season for the villagers part 6",
+      "channel": "Grox",
+      "url": "https://www.youtube.com/watch?v=tngbQE-51Bc",
+      "published": "2021-08-19T00:44:05Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "tvDneHajX_s": {
       "title": "Free Roam Track Racing in GTA 6! (Easy Money)",
       "channel": "",
@@ -3956,6 +5679,30 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "uIxOL9fKfEk": {
+      "title": "Indian Schools & Board Exams Ft Coaching",
+      "channel": "Not Your Type",
+      "url": "https://www.youtube.com/watch?v=uIxOL9fKfEk",
+      "published": "2025-04-26T07:25:29Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "uSuEdw6HAFE": {
+      "title": "Camping in Arctic Circle with No Tent (-26 Degrees)",
+      "channel": "Outdoor Boys",
+      "url": "https://www.youtube.com/watch?v=uSuEdw6HAFE",
+      "published": "2025-05-03T11:01:27Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "uUoSTJjml7c": {
+      "title": "GRANDMASTER GOTHAM CHESS.",
+      "channel": "GothamChess",
+      "url": "https://www.youtube.com/watch?v=uUoSTJjml7c",
+      "published": "2026-12-15T18:01:33Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "ueQNEaPDPkc": {
       "title": "GTA 6 Mission #92 - VC Baby (Chapter 5) [Full Walkthrough - PS5 4K]",
       "channel": "",
@@ -3965,11 +5712,43 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "uefE3Id1yDw": {
+      "title": "Indian Siblings & Childhood Memories | Ft. Boarding School ",
+      "channel": "Not Your Type",
+      "url": "https://www.youtube.com/watch?v=uefE3Id1yDw",
+      "published": "2025-09-27T07:29:44Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "uhMzbucFP88": {
+      "title": "SPEED GOES PRO SEASON 2 (OFFICIAL TRAILER)",
+      "channel": "IShowSpeed",
+      "url": "https://www.youtube.com/watch?v=uhMzbucFP88",
+      "published": "2026-11-02T18:31:42Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "uqC2WA8Q0RE": {
+      "title": "The Three-Peat | STREAMER AWARDS 2026 VLOG",
+      "channel": "IShowSpeed",
+      "url": "https://www.youtube.com/watch?v=uqC2WA8Q0RE",
+      "published": "2026-11-16T00:53:15Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "ustWTWYGifM": {
       "title": "DO NOT MESS WITH THE GTA 6 POLICE - Part 11",
       "channel": "BeastBoyShub",
       "url": "https://www.youtube.com/watch?v=ustWTWYGifM",
       "published": null,
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "utxpRNBF08c": {
+      "title": "Man Vs Wild Part 3 | Shakeel Bhai |  Syed Asrar",
+      "channel": "Shakeel Bhai",
+      "url": "https://www.youtube.com/watch?v=utxpRNBF08c",
+      "published": "2020-03-09T11:05:10Z",
       "seconds": 0.0,
       "status": "waiting"
     },
@@ -3997,6 +5776,14 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "v9QtM6qnG50": {
+      "title": "I Built A City To Save Kids From Illegal Labor",
+      "channel": "MrBeast",
+      "url": "https://www.youtube.com/watch?v=v9QtM6qnG50",
+      "published": "2026-09-19T16:00:01Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "vEs32pO6pWA": {
       "title": "Breaking GTA 6! - Chapter 4 - Speedrun Strat Finding",
@@ -4033,6 +5820,22 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "vVgtZC5vHa8": {
+      "title": "Career Options in India vs Indian Parents  | HardToonz",
+      "channel": "HardToonz",
+      "url": "https://www.youtube.com/watch?v=vVgtZC5vHa8",
+      "published": "2026-08-01T12:36:41Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "vYuLOp5GISE": {
+      "title": "I Tried Becoming a Pro Baseball Player ft. Derek Jeter!",
+      "channel": "IShowSpeed",
+      "url": "https://www.youtube.com/watch?v=vYuLOp5GISE",
+      "published": "2026-11-04T17:00:09Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "va6UREd1WWA": {
       "title": "GTA 6 Easter Egg - The Shadow Creature in the Lighthouse [Tenebrae Lux \"Break the Fourth Wall\"]",
       "channel": "",
@@ -4042,6 +5845,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "vcLRWiTNCbQ": {
+      "title": "RARE INDIAN STREET FOOD....YUMMYY🤤| CARRYMINATI",
+      "channel": "CarryMinati",
+      "url": "https://www.youtube.com/watch?v=vcLRWiTNCbQ",
+      "published": "2023-12-24T07:00:01Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "vcWhI3j6Eoo": {
       "title": "GTA 6 Mission #72 - Too Much Baggage (Chapter 4) [Full Walkthrough - PS5 4K]",
       "channel": "",
@@ -4050,6 +5861,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "vfl8SgCxnK8": {
+      "title": "Summer Holidays Part-2 | Hyderabadi Comedy | Warangal Diaries",
+      "channel": "Warangal Diaries",
+      "url": "https://www.youtube.com/watch?v=vfl8SgCxnK8",
+      "published": "2026-05-09T11:15:39Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "vmUzrN1S4aY": {
       "title": "SUPERCAR RACING IN VICE CITY! | GTA 6 GAMEPLAY #6",
@@ -4085,6 +5904,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "wGVoO3e7Wl0": {
+      "title": "Our Tiny Fake GTR has Arrived",
+      "channel": "Donut",
+      "url": "https://www.youtube.com/watch?v=wGVoO3e7Wl0",
+      "published": "2026-12-01T16:00:06Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "wLZ47pVK9gk": {
       "title": "Robbing a GOLD LAMBORGHINI in GTA 6!",
@@ -4128,6 +5955,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "weAb6lw617k": {
+      "title": "I Cooked Against Gordon Ramsay",
+      "channel": "Nick DiGiovanni",
+      "url": "https://www.youtube.com/watch?v=weAb6lw617k",
+      "published": "2026-12-19T17:00:21Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "wg8e038kJdU": {
       "title": "How Did a Rescue Mission Get This Insane? - GTA VI Walkthrough #23",
@@ -4173,6 +6008,14 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "x5QL-QpnO7E": {
+      "title": "Gamerhood Season 5 Episode 3 #StateFarmPartner @statefarm",
+      "channel": "IShowSpeed",
+      "url": "https://www.youtube.com/watch?v=x5QL-QpnO7E",
+      "published": "2026-08-14T22:00:13Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "xO3gE7Y3Cuc": {
       "title": "I'm Starting to Worry About the Ending - GTA VI Walkthrough #29",
       "channel": "",
@@ -4190,6 +6033,30 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "xR9XBqI0zus": {
+      "title": "DADDY DAUGHTER LOVE STORY  | CARRYMINATI",
+      "channel": "CarryMinati",
+      "url": "https://www.youtube.com/watch?v=xR9XBqI0zus",
+      "published": "2024-03-16T06:34:03Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "xReCiWbe1UQ": {
+      "title": "Which YouTuber Is The Best Cook?",
+      "channel": "Nick DiGiovanni",
+      "url": "https://www.youtube.com/watch?v=xReCiWbe1UQ",
+      "published": "2026-05-23T16:01:07Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "xZMG_QQedZ8": {
+      "title": "Minecraft in GTA…",
+      "channel": "Dream",
+      "url": "https://www.youtube.com/watch?v=xZMG_QQedZ8",
+      "published": "2026-11-23T01:38:59Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "xZYaayyrYEY": {
       "title": "How Many Robberies Is Enough? - GTA VI Walkthrough #13",
@@ -4242,6 +6109,30 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "xtRj9geaeDA": {
+      "title": "Alien Evidence Hiding in Plain Sight | Aliens in Alaska S1 | Discovery Channel India",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=xtRj9geaeDA",
+      "published": "2026-12-25T19:30:11Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "xylDzIKjQEU": {
+      "title": "Yendaako - Official Telugu Music Video | Nabeel Afridi ft. Divya Sree | Warangal Diaries",
+      "channel": "Warangal Diaries",
+      "url": "https://www.youtube.com/watch?v=xylDzIKjQEU",
+      "published": "2026-06-04T07:33:21Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "yBy5NnLTiWQ": {
+      "title": "I Got Trained By a Minecraft Combat Master",
+      "channel": "FlameFrags",
+      "url": "https://www.youtube.com/watch?v=yBy5NnLTiWQ",
+      "published": "2026-07-03T18:04:04Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "yH4rawYz-PA": {
       "title": "I Came for the Robbery and Stayed for the Chips - GTA VI Walkthrough #32",
       "channel": "",
@@ -4286,6 +6177,30 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "yrnQaijeZJc": {
+      "title": "MAGNUS CARLSEN: 5000 ELO ",
+      "channel": "GothamChess",
+      "url": "https://www.youtube.com/watch?v=yrnQaijeZJc",
+      "published": "2026-12-17T18:40:00Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "yv7Ho-GFtVg": {
+      "title": "Mo Salah Is INSANE At Chess",
+      "channel": "GothamChess",
+      "url": "https://www.youtube.com/watch?v=yv7Ho-GFtVg",
+      "published": "2026-12-19T17:35:14Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "z1iJsPdrICY": {
+      "title": "Desi Friends With Benefits | @CarryMinati  ",
+      "channel": "Not Your Type",
+      "url": "https://www.youtube.com/watch?v=z1iJsPdrICY",
+      "published": "2026-02-07T07:31:08Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "z4b1dhnsHus": {
       "title": "GTA 6 Mission #40 - Mami Knows Best (Chapter 3) [Full Walkthrough - PS5 4K]",
       "channel": "",
@@ -4303,6 +6218,30 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
+    "zHt1IEgEISo": {
+      "title": "Forging a Knife & Survival Camping Alone in the Wilderness",
+      "channel": "Outdoor Boys",
+      "url": "https://www.youtube.com/watch?v=zHt1IEgEISo",
+      "published": "2025-03-08T12:01:19Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "zVM4HYtX4Pk": {
+      "title": "finding a minecraft girlfriend part 2",
+      "channel": "Grox",
+      "url": "https://www.youtube.com/watch?v=zVM4HYtX4Pk",
+      "published": "2021-08-09T01:56:45Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
+    "zbIr24Tes7E": {
+      "title": "INDIA’S GOT LATENT S2 EP6 ft. Rakhi Sawant, Ashneer Grover, Kushagra Srivastava",
+      "channel": "Samay Raina",
+      "url": "https://www.youtube.com/watch?v=zbIr24Tes7E",
+      "published": "2026-09-06T13:30:07Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "zbSqHOPuxg4": {
       "title": "GTA 6 - 100% Walkthrough Part 5 | 4K Livestream [No Commentary]",
       "channel": "",
@@ -4319,6 +6258,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "zpIhFHYFeew": {
+      "title": "Which Country Makes The Best Sandwich?",
+      "channel": "Nick DiGiovanni",
+      "url": "https://www.youtube.com/watch?v=zpIhFHYFeew",
+      "published": "2026-03-07T17:01:20Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "zukUxl-KmJM": {
       "title": "GTA 6 Top Cosplay Outfits For Jason and Lucia",
