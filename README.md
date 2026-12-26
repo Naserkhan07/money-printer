@@ -32,28 +32,14 @@
 Made by the bot on its own: it chose the moments, drew the design and wrote the subtitles.
 The previews have no sound; **click a short to download it whole, with sound.**
 
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <a href="assets/samples/liftoff.mp4?raw=true"><img src="assets/samples/liftoff.webp" alt="A short of the Artemis I launch" width="100%" /></a><br />
-      <b>Liftoff</b>
-    </td>
-    <td align="center" width="25%">
-      <a href="assets/samples/black-holes.mp4?raw=true"><img src="assets/samples/black-holes.webp" alt="A short about black holes" width="100%" /></a><br />
-      <b>Black holes</b>
-    </td>
-    <td align="center" width="25%">
-      <a href="assets/samples/rocket-size.mp4?raw=true"><img src="assets/samples/rocket-size.webp" alt="A short that compares the Moon rocket with elephants" width="100%" /></a><br />
-      <b>450 elephants</b>
-    </td>
-    <td align="center" width="25%">
-      <a href="assets/samples/splashdown.mp4?raw=true"><img src="assets/samples/splashdown.webp" alt="A short of the return of the Orion capsule" width="100%" /></a><br />
-      <b>Splashdown</b>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="assets/samples/liftoff.mp4?raw=true"><img src="assets/samples/liftoff.webp" alt="A short of the Artemis I launch" width="24%" /></a>
+  <a href="assets/samples/black-holes.mp4?raw=true"><img src="assets/samples/black-holes.webp" alt="A short about black holes" width="24%" /></a>
+  <a href="assets/samples/rocket-size.mp4?raw=true"><img src="assets/samples/rocket-size.webp" alt="A short that compares the Moon rocket with elephants" width="24%" /></a>
+  <a href="assets/samples/splashdown.mp4?raw=true"><img src="assets/samples/splashdown.webp" alt="A short of the return of the Orion capsule" width="24%" /></a>
+</p>
 
-<sub>Footage: NASA, which does not endorse this project. Credits for single pictures are shown in the videos.</sub>
+<sub>Liftoff, black holes, 450 elephants and splashdown. Footage: NASA, which does not endorse this project. Credits for single pictures are shown in the videos.</sub>
 
 ## How it works
 
