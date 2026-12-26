@@ -29,6 +29,9 @@ pub struct Found {
 pub enum Trouble {
     /// YouTube does not let this computer download at the moment.
     Refused(String),
+    /// The video is said to be unavailable, but not why. Either it is gone, or YouTube refuses
+    /// this computer without saying so.
+    Unclear(String),
     /// This video will never work: private, only for members, too long…
     Unusable(String),
     /// Something else; it may work later.
@@ -38,7 +41,10 @@ pub enum Trouble {
 impl Trouble {
     pub fn why(&self) -> &str {
         match self {
-            Trouble::Refused(why) | Trouble::Unusable(why) | Trouble::Failed(why) => why,
+            Trouble::Refused(why)
+            | Trouble::Unclear(why)
+            | Trouble::Unusable(why)
+            | Trouble::Failed(why) => why,
         }
     }
 }
@@ -298,12 +304,22 @@ fn meaning(output: &str) -> (Trouble, bool) {
     {
         return (Trouble::Refused(why), false);
     }
-    if says(&["private video", "members-only", "join this channel", "confirm your age"])
-        || says(&["age-restricted", "removed", "terminated", "copyright", "who has blocked it"])
-        || says(&["not made this video available", "video unavailable", "premieres in"])
+    if says(&[
+        "private video",
+        "video is private",
+        "members-only",
+        "join this channel",
+        "confirm your age",
+    ]) || says(&["age-restricted", "removed", "terminated", "copyright", "who has blocked it"])
+        || says(&["not made this video available", "premieres in"])
         || says(&["live event will begin", "requires payment", "inappropriate for some users"])
     {
         return (Trouble::Unusable(why), false);
+    }
+    if says(&["video unavailable", "content isn't available", "content is not available"])
+        || says(&["video isn't available", "video is not available"])
+    {
+        return (Trouble::Unclear(why), false);
     }
     let broken = says(&["traceback", "please report this issue", "unable to extract"])
         || says(&["requested format is not available", "keyerror", "no such option"]);
@@ -391,6 +407,10 @@ mod tests {
         assert!(matches!(meaning(age), (Trouble::Unusable(_), false)));
         let busy = "ERROR: [youtube] ADeL0lP2X1Q: Video unavailable. This content isn’t available, try again later. The current session has been rate-limited by YouTube";
         assert!(matches!(meaning(busy), (Trouble::Refused(_), false)));
+        // On 26 December 2026 GitHub's computers got this answer for 228 good videos in a row.
+        let silent =
+            "ERROR: [youtube] ADeL0lP2X1Q: Video unavailable. This content isn’t available.";
+        assert!(matches!(meaning(silent), (Trouble::Unclear(_), false)));
         let gone = "ERROR: [youtube] ADeL0lP2X1Q: Video unavailable. This video has been removed by the uploader";
         assert!(matches!(meaning(gone), (Trouble::Unusable(_), false)));
         let crash = "ERROR: ADeL0lP2X1Q: An extractor error has occurred. (caused by KeyError('x')); please report this issue on  https://github.com/yt-dlp";

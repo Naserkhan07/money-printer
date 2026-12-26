@@ -492,9 +492,17 @@ impl Engine<'_> {
                 video.status = VideoStatus::Skipped;
                 video.note = why;
             }
-            Err(Trouble::Refused(why)) => {
+            Err(trouble @ (Trouble::Refused(_) | Trouble::Unclear(_))) => {
+                let why = trouble.why().to_string();
                 video.not_before = Some(now + Span::hours(12));
                 video.note = why.clone();
+                if matches!(trouble, Trouble::Unclear(_)) {
+                    // Only a video that is unavailable again and again is really gone.
+                    video.tries += 1;
+                    if video.tries >= MAX_TRIES {
+                        video.status = VideoStatus::Skipped;
+                    }
+                }
                 self.state.failures += 1;
                 // Asking again and again makes it worse, so the breaks get longer.
                 let minutes = [20, 60, 180, 360][self.state.failures.clamp(1, 4) as usize - 1];
@@ -629,7 +637,10 @@ mod tests {
         posted: RefCell<Vec<(Platform, String, DateTime<Utc>)>>,
         /// What a platform answers instead of taking the short.
         refuse: RefCell<BTreeMap<Platform, PostError>>,
-        youtube_refuses: Cell<bool>,
+        /// What YouTube answers instead of giving any video.
+        youtube_says: RefCell<Option<Trouble>>,
+        /// A video that is gone, although YouTube does not say so clearly.
+        gone: RefCell<Option<String>>,
         downloads: Cell<u32>,
         folder: RefCell<PathBuf>,
     }
@@ -672,8 +683,11 @@ mod tests {
 
         fn shorts(&self, id: &str, video: &Video, _turn: usize) -> Result<Vec<Clip>, Trouble> {
             self.0.downloads.set(self.0.downloads.get() + 1);
-            if self.0.youtube_refuses.get() {
-                return Err(Trouble::Refused("not a bot".into()));
+            if let Some(trouble) = &*self.0.youtube_says.borrow() {
+                return Err(trouble.clone());
+            }
+            if self.0.gone.borrow().as_deref() == Some(id) {
+                return Err(Trouble::Unclear("Video unavailable".into()));
             }
             let make = |number: usize| {
                 let mut clip = crate::platforms::fake::clip();
@@ -796,12 +810,21 @@ mod tests {
 
     #[test]
     fn a_day_without_youtube_is_bridged_and_youtube_is_left_in_peace() {
-        let mut test = Test::new("refused");
+        youtube_refuses_for_a_day("refused", Trouble::Refused("not a bot".into()));
+    }
+
+    #[test]
+    fn a_refusal_that_looks_like_missing_videos_costs_no_video() {
+        youtube_refuses_for_a_day("unclear", Trouble::Unclear("Video unavailable".into()));
+    }
+
+    fn youtube_refuses_for_a_day(name: &str, answer: Trouble) {
+        let mut test = Test::new(name);
         for _ in 0..48 {
             test.run();
         }
         let before = test.world.downloads.get();
-        test.world.youtube_refuses.set(true);
+        test.world.youtube_says.replace(Some(answer));
         for _ in 0..48 {
             test.run();
         }
@@ -810,12 +833,31 @@ mod tests {
         assert!(test.count(Platform::YouTube, 28) >= 10);
         assert!(test.count(Platform::Instagram, 28) >= 10);
         assert_eq!(test.problems.iter().filter(|p| p.contains("refuses")).count(), 1);
+        let lost = test.state.videos.values().filter(|v| v.status == VideoStatus::Skipped).count();
+        assert_eq!(lost, 0);
 
-        test.world.youtube_refuses.set(false);
+        test.world.youtube_says.replace(None);
         for _ in 0..2 * 48 {
             test.run();
         }
         assert_eq!(test.count(Platform::Instagram, 30), 12);
+    }
+
+    #[test]
+    fn a_video_that_stays_unavailable_is_given_up_and_the_others_go_on() {
+        let mut test = Test::new("gone");
+        test.run();
+        let waiting = |(_, video): &(&String, &Video)| video.status == VideoStatus::Waiting;
+        let gone = test.state.videos.iter().find(waiting).unwrap().0.clone();
+        test.state.videos.get_mut(&gone).unwrap().first = true;
+        test.world.gone.replace(Some(gone.clone()));
+        for _ in 0..4 * 48 {
+            test.run();
+        }
+        assert_eq!(test.state.videos[&gone].status, VideoStatus::Skipped);
+        assert_eq!(test.state.videos[&gone].tries, MAX_TRIES);
+        assert!(test.count(Platform::YouTube, 29) >= 10);
+        assert!(!test.problems.iter().any(|p| p.contains("refuses")), "{:?}", test.problems);
     }
 
     #[test]
