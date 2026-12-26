@@ -3,13 +3,8 @@
   "last_check": "2026-12-26T18:45:18.307119166Z",
   "login": "c4c2d1dd31ee6249",
   "login_is_old": false,
-  "failures": 1,
-  "pauses": {
-    "downloads": {
-      "until": "2026-12-26T19:09:56.256523529Z",
-      "why": "no subtitles could be made: Whisper: 413 {\"error\":{\"message\":\"Request too large for model `whisper-large-v3-turbo` in organization `org_01kmwhtpb2fsa8jd0rv7v9fmy5` service tier `on_demand` on seconds of audio per hour (ASPH): Limit 1800, Req; this video has no subtitles"
-    }
-  },
+  "failures": 0,
+  "pauses": {},
   "reported": {
     "stock": "2026-12-26"
   },
@@ -455,6 +450,58 @@
       "facebook_caption": "Something is responding to the 17 hertz infrasound 😳\n\nDuring an investigation on Expedition X, strange infrasound readings start multiplying and something begins responding. How many pulses did you just hear?\n\nCredit: DiscoveryChannelInd\n\n#discoverychannel #expeditionx #haunted #reelsinstagram #foryou",
       "made": "2026-12-26T18:49:21.387927162Z",
       "posts": {}
+    },
+    {
+      "id": "0UxYjIXX63c-1",
+      "video_id": "0UxYjIXX63c",
+      "channel": "DiscoveryChannelInd",
+      "number": 1,
+      "seconds": 48.0,
+      "title": "NASA Lost Kecksburg Evidence? 🛸 #Shorts",
+      "youtube_description": "UFO Hunters reveal that NASA claims to have lost or destroyed all evidence from the Kecksburg crash, including metal fragments. Two boxes of debris have been missing since 1987. Do you believe the official narrative?\n\nSource: UFO Hunters Face Their Strangest Cases Yet | UFO Witness S1 & S2 | Discovery Channel India — DiscoveryChannelInd\nhttps://www.youtube.com/watch?v=0UxYjIXX63c\n\n#Shorts #discovery #ufo #mystery",
+      "instagram_caption": "NASA says they lost the Kecksburg evidence.\n\nTwo boxes of metal fragments have been missing since 1987. The files even name an eyewitness from 1965.\n\nDo you trust the government's story?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #trendingreels #explore",
+      "facebook_caption": "NASA Lost Kecksburg Evidence? 🛸\n\nUFO Hunters reveal that NASA claims to have lost or destroyed all evidence from the Kecksburg crash, including metal fragments. Two boxes of debris have been missing since 1987. Do you believe the official narrative?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #trendingreels #explore",
+      "made": "2026-12-26T19:17:46.697193245Z",
+      "posts": {}
+    },
+    {
+      "id": "0UxYjIXX63c-2",
+      "video_id": "0UxYjIXX63c",
+      "channel": "DiscoveryChannelInd",
+      "number": 2,
+      "seconds": 57.0,
+      "title": "Helicopter Refused to Drop: Red Light Mystery #Shorts",
+      "youtube_description": "Pilot Coyne attempts an auto-rotation to drop the Army helicopter after spotting a fast-moving red light, but the aircraft rapidly gains altitude instead. Have you ever experienced unexplained flight anomalies?\n\nSource: UFO Hunters Face Their Strangest Cases Yet | UFO Witness S1 & S2 | Discovery Channel India — DiscoveryChannelInd\nhttps://www.youtube.com/watch?v=0UxYjIXX63c\n\n#Shorts #discovery #ufo #mystery",
+      "instagram_caption": "The helicopter refused to drop. 🚁\n\nA red light approached at high speed, and the pilot tried to force a descent. Instead, the plane shot up.\n\nWhat would you do if your controls failed like this?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #viralvideos #foryoupage",
+      "facebook_caption": "Helicopter Refused to Drop: Red Light Mystery\n\nPilot Coyne attempts an auto-rotation to drop the Army helicopter after spotting a fast-moving red light, but the aircraft rapidly gains altitude instead. Have you ever experienced unexplained flight anomalies?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #viralvideos #foryoupage",
+      "made": "2026-12-26T19:17:47.516636800Z",
+      "posts": {}
+    },
+    {
+      "id": "0UxYjIXX63c-3",
+      "video_id": "0UxYjIXX63c",
+      "channel": "DiscoveryChannelInd",
+      "number": 3,
+      "seconds": 54.0,
+      "title": "700 Calls. Same Object. Phoenix Lights Mystery #Shorts",
+      "youtube_description": "Councilwoman Barwood launched a government investigation into the Phoenix Lights after 700 witnesses described the same object. But Governor Fife Symington stonewalled her. Do you think the government hides UFO evidence?\n\nSource: UFO Hunters Face Their Strangest Cases Yet | UFO Witness S1 & S2 | Discovery Channel India — DiscoveryChannelInd\nhttps://www.youtube.com/watch?v=0UxYjIXX63c\n\n#Shorts #discovery #ufo #mystery",
+      "instagram_caption": "700 people saw the same thing in Phoenix.\n\nCouncilwoman Barwood tried to investigate, but the Governor blocked her.\n\nWould you trust an official investigation into UFOs?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #instareels #reelsindia",
+      "facebook_caption": "700 Calls. Same Object. Phoenix Lights Mystery\n\nCouncilwoman Barwood launched a government investigation into the Phoenix Lights after 700 witnesses described the same object. But Governor Fife Symington stonewalled her. Do you think the government hides UFO evidence?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #instareels #reelsindia",
+      "made": "2026-12-26T19:17:48.015871779Z",
+      "posts": {}
+    },
+    {
+      "id": "0UxYjIXX63c-4",
+      "video_id": "0UxYjIXX63c",
+      "channel": "DiscoveryChannelInd",
+      "number": 4,
+      "seconds": 52.0,
+      "title": "Geiger Counter Hits Absolute Zero? 📉 #Shorts",
+      "youtube_description": "Ben's Geiger counter reads absolute zero, defying cosmic background radiation. The sudden silence and animal behavior mirror the 2011 Cube sighting. Have you ever experienced unexplained silence?\n\nSource: UFO Hunters Face Their Strangest Cases Yet | UFO Witness S1 & S2 | Discovery Channel India — DiscoveryChannelInd\nhttps://www.youtube.com/watch?v=0UxYjIXX63c\n\n#Shorts #discovery #ufo #mystery",
+      "instagram_caption": "Absolute zero on a Geiger counter? 📉\n\nBen detects no background radiation while animals go silent. It matches the 2011 Cube witness report exactly.\n\nHave you ever felt a sudden, eerie silence?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #reelitfeelit #instagramreels",
+      "facebook_caption": "Geiger Counter Hits Absolute Zero? 📉\n\nBen's Geiger counter reads absolute zero, defying cosmic background radiation. The sudden silence and animal behavior mirror the 2011 Cube sighting. Have you ever experienced unexplained silence?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #reelitfeelit #instagramreels",
+      "made": "2026-12-26T19:17:48.556087070Z",
+      "posts": {}
     }
   ],
   "videos": {
@@ -543,8 +590,8 @@
       "url": "https://www.youtube.com/watch?v=0UxYjIXX63c",
       "published": "2026-12-26T16:30:01Z",
       "seconds": 0.0,
-      "status": "waiting",
-      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
+      "status": "used",
+      "used": "2026-12-26T19:17:48.578845081Z"
     },
     "0V9G0TffnJ4": {
       "title": "GTA 6 Mission #38 - Meet the Heders (Chapter 3) [Full Walkthrough - PS5 4K]",
