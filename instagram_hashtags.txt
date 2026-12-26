@@ -1,40 +1,20 @@
 # The hashtags for Instagram and Facebook, one on each line.
-# Instagram allows five on a reel: two are about the short itself, three come from this list,
-# and every short gets different ones.
+# Instagram allows five on a reel: three are about the short itself, two come from this list,
+# and every short gets different ones. These are the big general ones that viewers look at;
+# hashtags for other creators, like #instagramtips, bring the wrong people.
 #viral
-#viralllllllllllllllllllll
 #trending
-#explorepage
-#fyp
-#creator
-#contentcreator
-#smallcreator
-#smallcreatorindia
-#growingcreator
-#reelsinstagram
-#instagood
-#viralreels
-#socialmedia
-#explore
-#dailycontent
-#creative
-#growth
-#instagramreels
 #reels
-#reelitfeelit
-#reelsvideo
-#trendingreels
+#explorepage
+#viralreels
+#fyp
+#reelsinstagram
 #foryou
-#digitalcreator
-#indiancreator
-#creatorindia
-#contentcreation
-#contentcreators
-#newcreator
-#creatoreconomy
-#socialmediatips
-#instagramtips
-#instagramgrowth
-#reelsgrowth
-#reelstips
-#growoninstagram
+#trendingreels
+#explore
+#viralvideos
+#foryoupage
+#instareels
+#reelsindia
+#reelitfeelit
+#instagramreels

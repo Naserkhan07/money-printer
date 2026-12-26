@@ -124,7 +124,7 @@ fn page(config: &Config) -> Result<String> {
         let posted = state.posted_on(platform, today, posting.timezone);
         let target = posting.per_day(platform);
         let ready = state.clips.iter().filter(|clip| clip.wanted_on(platform)).count();
-        let next = next_time(posted, target, posting)
+        let next = next_time(posted, posting.times(platform))
             .map_or("Done for today".into(), |time| format!("Next at {}", time.format("%H:%M")));
         let pause = state.paused(&platform.to_string(), now).map_or(String::new(), |pause| {
             let until = pause.until.with_timezone(&posting.timezone).format("%d %b %H:%M");

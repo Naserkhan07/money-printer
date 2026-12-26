@@ -51,13 +51,15 @@ The previews have no sound; **click a short to download it whole, with sound.**
    best moments of up to 60 seconds.
 3. **Draws the short** in 1080×1920: the video in the middle, a blurred and darkened copy of it behind,
    and moving subtitles below. Hindi is written in Roman letters.
-4. **Writes the texts:** a title, a description, a caption and hashtags for each short, with the name of
-   the creator.
-5. **Posts evenly** between 8:00 and 21:30 Indian time. What was missed is made up for later the same day.
+4. **Writes the texts:** a title, a description, a caption that opens with a hook and ends with a
+   question, and five hashtags, three of them about the short itself. The creator is always named.
+5. **Posts when people watch:** YouTube in the afternoon and evening, Instagram mostly in the evening,
+   Facebook mostly in the morning. What was missed is made up for later the same day.
 
 | | YouTube | Instagram | Facebook |
 | :--- | :---: | :---: | :---: |
 | **Shorts a day** | 10 | 12 | 12 |
+| **Indian time** | 16:00 to 22:00 | 9:00 to 22:00, 9 of 12 from 17:00 | 7:00 to 21:00, 8 of 12 before 13:00 |
 
 About a day's worth of finished shorts is always kept ready, so a day without downloads does not
 stop the posting. When something is wrong (an expired key, YouTube refusing downloads, fewer than 10

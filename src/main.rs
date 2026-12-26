@@ -141,6 +141,7 @@ fn uploaders<'a>(config: &'a Config, google: &'a GoogleLogin) -> Vec<Box<dyn Upl
                 Platform::Instagram => Box::new(Instagram {
                     meta: meta(&keys.instagram),
                     user: accounts.instagram_user_id.clone(),
+                    tag: accounts.instagram_tag.clone(),
                     host: GitHubHost::from_environment(),
                 }),
                 Platform::Facebook if keys.facebook.is_empty() => {

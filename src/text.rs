@@ -24,9 +24,10 @@ pub struct Words {
 /// Instagram's app allows five hashtags on a reel.
 const HASHTAGS: usize = 5;
 
-/// Plain text without hashtags, and without the two signs YouTube does not allow.
+/// Plain text without hashtags and names of accounts, which only the program adds, and without the
+/// two signs YouTube does not allow.
 fn clean(text: &str) -> String {
-    let hashtag = Regex::new(r"(^|\s)#[\w]+").unwrap();
+    let hashtag = Regex::new(r"(^|\s)[#@][\w.]*\w").unwrap();
     let text = hashtag.replace_all(text, " ").replace(['<', '>'], "");
     let lines: Vec<String> =
         text.lines().map(|line| line.split_whitespace().collect::<Vec<_>>().join(" ")).collect();
@@ -56,11 +57,25 @@ pub fn youtube_description(words: &Words, source: &Source) -> String {
     } else {
         format!("Source: {} — {}\n{}", clean(source.title), source.channel, source.url)
     };
-    join(&[&shorten(&clean(&words.description), 1200), &from, "#Shorts"])
+    // YouTube shows the first three hashtags above the title.
+    let hashtags = [vec!["#Shorts".to_string()], hashtags(&words.hashtags, &[], 0)].concat();
+    join(&[&shorten(&clean(&words.description), 1200), &from, &hashtags.join(" ")])
 }
 
 pub fn instagram_caption(words: &Words, source: &Source, hashtags: &[String]) -> String {
     join(&[&shorten(&clean(&words.caption), 1200), &credit(source), &hashtags.join(" ")])
+}
+
+/// Names an account in a caption, above the hashtags. Done when the reel goes out, so that shorts
+/// that were made earlier have it too.
+pub fn with_tag(caption: &str, tag: &str) -> String {
+    if tag.is_empty() || caption.to_lowercase().contains(&tag.to_lowercase()) {
+        return caption.to_string();
+    }
+    match caption.rsplit_once("\n\n") {
+        Some((text, hashtags)) if hashtags.starts_with('#') => join(&[text, tag, hashtags]),
+        _ => join(&[caption, tag]),
+    }
 }
 
 pub fn facebook_caption(words: &Words, source: &Source, hashtags: &[String]) -> String {
@@ -94,13 +109,13 @@ pub fn read_hashtags(file: &str) -> Vec<String> {
     file.lines().map(str::trim).filter(|line| whole.is_match(line)).map(String::from).collect()
 }
 
-/// Two hashtags about the short, and the rest from the user's own list, different ones each time.
+/// Three hashtags about the short, and the rest from the user's own list, different ones each time.
 pub fn hashtags(about: &[String], own: &[String], turn: usize) -> Vec<String> {
-    let about = about.iter().take(2).map(|tag| {
+    let about = about.iter().take(3).map(|tag| {
         let letters: String = tag.chars().filter(|c| c.is_alphanumeric() || *c == '_').collect();
         format!("#{}", letters.to_lowercase())
     });
-    let start = if own.is_empty() { 0 } else { turn * 3 % own.len() };
+    let start = if own.is_empty() { 0 } else { turn * 2 % own.len() };
     let own = own.iter().cycle().skip(start).take(own.len()).cloned();
     let mut tags: Vec<String> = Vec::new();
     for tag in about.chain(own) {
@@ -134,12 +149,12 @@ mod tests {
         let words = Words {
             title: "T".into(),
             description: "What happens. #viral".into(),
-            caption: "Look <3".into(),
-            hashtags: vec![],
+            caption: "Look <3 @stranger.x".into(),
+            hashtags: vec!["#Chess".into()],
         };
         assert_eq!(
             youtube_description(&words, &SOURCE),
-            "What happens.\n\nSource: Big video — Someone\nhttps://youtu.be/x\n\n#Shorts"
+            "What happens.\n\nSource: Big video — Someone\nhttps://youtu.be/x\n\n#Shorts #chess"
         );
         let tags = ["#a".to_string(), "#b".to_string()];
         assert_eq!(instagram_caption(&words, &SOURCE, &tags), "Look 3\n\nCredit: Someone\n\n#a #b");
@@ -150,14 +165,23 @@ mod tests {
     }
 
     #[test]
+    fn an_account_is_named_once_and_above_the_hashtags() {
+        assert_eq!(with_tag("Look\n\n#a #b", "@me.x"), "Look\n\n@me.x\n\n#a #b");
+        assert_eq!(with_tag("Look\n\nCredit: A", "@me.x"), "Look\n\nCredit: A\n\n@me.x");
+        assert_eq!(with_tag("Hi @Me.x\n\n#a", "@me.x"), "Hi @Me.x\n\n#a");
+        assert_eq!(with_tag("Look\n\n#a", ""), "Look\n\n#a");
+        assert_eq!(with_tag("", "@me.x"), "@me.x");
+    }
+
+    #[test]
     fn there_are_never_more_than_five_hashtags() {
         let own = read_hashtags(include_str!("../instagram_hashtags.txt"));
-        assert!(own.len() > 20);
-        let about = ["Mr Beast".to_string(), "#viral".to_string(), "third".to_string()];
+        assert!(own.len() > 10);
+        let about = ["Mr Beast", "#viral", "third", "fourth"].map(String::from);
         for turn in 0..40 {
             let tags = hashtags(&about, &own, turn);
             assert_eq!(tags.len(), 5);
-            assert_eq!(tags[..2], ["#mrbeast", "#viral"]);
+            assert_eq!(tags[..3], ["#mrbeast", "#viral", "#third"]);
         }
         assert_ne!(hashtags(&[], &own, 0), hashtags(&[], &own, 1));
         assert!(hashtags(&[], &[], 3).is_empty());

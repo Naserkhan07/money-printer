@@ -9,6 +9,7 @@ use std::path::{Path, PathBuf};
 use anyhow::{Context, Result, bail};
 use chrono::NaiveTime;
 use chrono_tz::Tz;
+use regex::Regex;
 use serde::{Deserialize, Serialize};
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]
@@ -55,45 +56,50 @@ pub struct Accounts {
     pub youtube_channel_id: String,
     pub instagram_user_id: String,
     pub facebook_page_id: String,
+    /// An account that is named in the caption of every reel, like `@someone`.
+    #[serde(default)]
+    pub instagram_tag: String,
 }
 
 #[derive(Debug, Clone, Deserialize)]
 #[serde(default, deny_unknown_fields)]
 pub struct Posting {
-    /// How many shorts go out on each platform every day. 0 switches a platform off.
-    pub youtube_per_day: u32,
-    pub instagram_per_day: u32,
-    pub facebook_per_day: u32,
+    /// The times of day at which a short goes out. An empty list switches a platform off.
+    pub youtube: Vec<NaiveTime>,
+    pub instagram: Vec<NaiveTime>,
+    pub facebook: Vec<NaiveTime>,
     /// Fewer than this in a day is reported as a problem.
     pub minimum_per_day: u32,
     pub timezone: Tz,
-    /// The first short of the day goes out at `from`, the last one at `until`.
-    pub from: NaiveTime,
-    pub until: NaiveTime,
     /// Seconds between two uploads to the same platform.
     pub gap_seconds: u64,
 }
 
 impl Posting {
-    pub fn per_day(&self, platform: Platform) -> u32 {
+    pub fn times(&self, platform: Platform) -> &[NaiveTime] {
         match platform {
-            Platform::YouTube => self.youtube_per_day,
-            Platform::Instagram => self.instagram_per_day,
-            Platform::Facebook => self.facebook_per_day,
+            Platform::YouTube => &self.youtube,
+            Platform::Instagram => &self.instagram,
+            Platform::Facebook => &self.facebook,
         }
+    }
+
+    pub fn per_day(&self, platform: Platform) -> u32 {
+        self.times(platform).len() as u32
     }
 }
 
 impl Default for Posting {
     fn default() -> Self {
+        // Every hour from 10 to 21, for settings without any times.
+        let hours: Vec<NaiveTime> =
+            (10..22).filter_map(|hour| NaiveTime::from_hms_opt(hour, 0, 0)).collect();
         Self {
-            youtube_per_day: 10,
-            instagram_per_day: 12,
-            facebook_per_day: 12,
+            youtube: hours.clone(),
+            instagram: hours.clone(),
+            facebook: hours,
             minimum_per_day: 10,
             timezone: chrono_tz::Asia::Kolkata,
-            from: NaiveTime::from_hms_opt(8, 0, 0).unwrap(),
-            until: NaiveTime::from_hms_opt(21, 30, 0).unwrap(),
             gap_seconds: 20,
         }
     }
@@ -340,10 +346,14 @@ impl Config {
     /// Reads `channels.toml` without looking at the environment.
     pub fn parse(root: &Path, text: &str) -> Result<Self> {
         let file: File = toml::from_str(text).context("channels.toml has a mistake in it")?;
+        let mut posting = file.posting;
+        for times in [&mut posting.youtube, &mut posting.instagram, &mut posting.facebook] {
+            times.sort();
+        }
         let config = Self {
             root: root.to_path_buf(),
             accounts: file.accounts,
-            posting: file.posting,
+            posting,
             clips: file.clips,
             look: file.look,
             ai: file.ai,
@@ -364,8 +374,9 @@ impl Config {
 
     fn validate(&self) -> Result<()> {
         let posting = &self.posting;
-        if posting.from >= posting.until {
-            bail!("channels.toml: posting.from has to be earlier than posting.until");
+        let tag = &self.accounts.instagram_tag;
+        if !tag.is_empty() && !Regex::new(r"^@[A-Za-z0-9._]{1,30}$").unwrap().is_match(tag) {
+            bail!("channels.toml: instagram_tag has to look like @someone, but is {tag:?}");
         }
         for platform in self.platforms() {
             let per_day = posting.per_day(platform);

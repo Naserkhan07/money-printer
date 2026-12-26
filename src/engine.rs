@@ -170,7 +170,7 @@ impl Engine<'_> {
                 let due = if self.config.practice {
                     1
                 } else {
-                    to_post_now(now, posted, posting.per_day(platform), posting)
+                    to_post_now(now, posted, posting.times(platform), posting)
                 };
                 (platform, due.min(MOST_PER_RUN))
             })

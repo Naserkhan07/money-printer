@@ -5,20 +5,20 @@
 youtube_channel_id = "UCnKgkuthG1nbaytUi4J_3zg"
 instagram_user_id = "17841432791787477"
 facebook_page_id = "1231108530089378"
+# This account is named in the caption of every reel on Instagram.
+instagram_tag = "@wzz.unfiltered"
 
 [posting]
-# Shorts per day on each platform. 0 switches a platform off.
-# YouTube's own limit for the channel was reached at about this number before.
-youtube_per_day = 10
-instagram_per_day = 12
-facebook_per_day = 12
+# When a short goes out on each platform, one short for each time. An empty list switches a
+# platform off. More than about 10 a day reached YouTube's own limit for the channel before.
+# Shorts and reels do best in the evening, posts on Facebook in the morning (studies of Buffer
+# from 2026: 1.8 million videos on YouTube, 9.6 million posts on Instagram, 14 million on Facebook).
+youtube = ["16:00", "17:00", "18:00", "18:30", "19:00", "19:30", "20:00", "20:45", "21:15", "22:00"]
+instagram = ["09:00", "12:00", "15:00", "17:00", "18:00", "18:30", "19:00", "19:30", "20:00", "20:45", "21:15", "22:00"]
+facebook = ["07:00", "08:00", "08:30", "09:00", "09:30", "10:00", "11:00", "12:30", "17:00", "18:30", "20:00", "21:00"]
 # Fewer than this on a day is reported as a problem on the next day.
 minimum_per_day = 10
 timezone = "Asia/Kolkata"
-# The first short of the day goes out at `from`, the last one at `until`,
-# and the others at equal distances in between.
-from = "08:00:00"
-until = "21:30:00"
 # Seconds between two uploads to the same platform.
 gap_seconds = 20
 

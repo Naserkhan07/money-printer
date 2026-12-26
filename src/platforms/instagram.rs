@@ -8,11 +8,14 @@ use super::meta::{Meta, NOT_PROCESSED};
 use super::{PostError, Uploader};
 use crate::config::Platform;
 use crate::state::Clip;
+use crate::text::with_tag;
 use crate::tools::{say, text_at};
 
 pub struct Instagram {
     pub meta: Meta,
     pub user: String,
+    /// The account named in every caption, or nothing.
+    pub tag: String,
     /// Where Instagram can fetch a video itself when it does not accept the upload.
     pub host: Option<GitHubHost>,
 }
@@ -20,12 +23,13 @@ pub struct Instagram {
 impl Instagram {
     fn prepare(&self, clip: &Clip, how: (&str, &str)) -> Result<(String, String), PostError> {
         let cover = format!("{}", (clip.seconds * 500.0) as u64);
+        let caption = with_tag(&clip.instagram_caption, &self.tag);
         let made = self.meta.send(
             &format!("{}/media", self.user),
             &[
                 ("media_type", "REELS"),
                 how,
-                ("caption", &clip.instagram_caption),
+                ("caption", &caption),
                 ("share_to_feed", "true"),
                 ("thumb_offset", &cover),
             ],
@@ -147,7 +151,7 @@ mod tests {
     fn instagram(address: &str) -> Instagram {
         let mut meta = Meta::new(address, "secret-key");
         meta.wait = Duration::ZERO;
-        Instagram { meta, user: "17".into(), host: None }
+        Instagram { meta, user: "17".into(), tag: "@me.x".into(), host: None }
     }
 
     fn usual(own: &str, path: &str) -> Reply {
@@ -185,7 +189,7 @@ mod tests {
             ["/17/media", "/upload/55", "/upload/55", "/55", "/17/media_publish", "/99"]
         );
         assert!(
-            asked[0].text().contains("caption=F%C3%BCr+Instagram+%26+more"),
+            asked[0].text().contains("caption=F%C3%BCr+Instagram+%26+more%0A%0A%40me.x&"),
             "{}",
             asked[0].text()
         );

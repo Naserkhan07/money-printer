@@ -128,6 +128,16 @@ impl<'a> RealStudio<'a> {
                 posts: Default::default(),
             });
         }
+        if self.config.practice {
+            for clip in &clips {
+                let instagram =
+                    text::with_tag(&clip.instagram_caption, &self.config.accounts.instagram_tag);
+                say(format!(
+                    "--- {}\nTITLE\n{}\nYOUTUBE\n{}\nINSTAGRAM\n{instagram}\nFACEBOOK\n{}",
+                    clip.id, clip.title, clip.youtube_description, clip.facebook_caption
+                ));
+            }
+        }
         Ok(clips)
     }
 }
