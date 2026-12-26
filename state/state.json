@@ -1,6 +1,6 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-26T19:46:44.457953369Z",
+  "last_check": "2026-12-26T20:51:13.840109958Z",
   "login": "c4c2d1dd31ee6249",
   "login_is_old": false,
   "failures": 0,
@@ -1920,6 +1920,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "JFv_rkh_Zvc": {
+      "title": "Chasing Lost Kingdoms in Time! | Expedition Unknown S1, S2, S4, S7 & S8 | Discovery Channel India",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=JFv_rkh_Zvc",
+      "published": "2026-12-26T20:30:18Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "JGFtIcZDz00": {
       "title": "Can Big Ness's Gold Mining Operation Hit $1.2 Million? | Gold Rush S9 | Discovery Channel India",
