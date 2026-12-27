@@ -41,6 +41,8 @@ font_size = 65
 colors = ["#FF2EFF", "#2EFF2E", "#FFFF1E", "#FF2E2E", "#1EFFFF"]
 crf = 22
 preset = "veryfast"
+# The thumbnail: "picture" (the best picture), "text" (with a few large words on it) or "off".
+thumbnail = "picture"
 
 [ai]
 groq_model = "qwen/qwen3.8-27b"

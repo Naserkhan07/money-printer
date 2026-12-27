@@ -54,9 +54,11 @@ The previews have no sound; **click a short to download it whole, with sound.**
    become shorts of 20 to 60 seconds, start and end with a sentence, and the strongest is posted first.
 3. **Draws the short** in 1080×1920: the video in the middle, a blurred and darkened copy of it behind,
    and moving subtitles below. Hindi is written in Roman letters.
-4. **Writes the texts:** a title, a description, a caption that opens with a hook and ends with a
+4. **Makes the thumbnail:** Gemini looks at nine sharp pictures of the short and takes the strongest one.
+   Its most important part is in the middle square, because Instagram shows only that in the feed.
+5. **Writes the texts:** a title, a description, a caption that opens with a hook and ends with a
    question, and five hashtags, three of them about the short itself. The creator is always named.
-5. **Posts when people watch:** YouTube in the afternoon and evening, Instagram mostly in the evening,
+6. **Posts when people watch:** YouTube in the afternoon and evening, Instagram mostly in the evening,
    Facebook mostly in the morning. What was missed is made up for later the same day.
 
 | | YouTube | Instagram | Facebook |
@@ -117,7 +119,7 @@ The workflow [`autopilot.yml`](.github/workflows/autopilot.yml) runs about twice
 | `INSTAGRAM_ACCESS_TOKEN` | Lasting key of the Facebook page that is connected to Instagram |
 | `FACEBOOK_ACCESS_TOKEN` | The same key |
 | `GROQ_API_KEY` | From the [Groq console](https://console.groq.com/): subtitles and texts |
-| `GEMINI_API_KEY` | Optional, from [Google AI Studio](https://aistudio.google.com/app/api-keys): choosing the best moments |
+| `GEMINI_API_KEY` | Optional, from [Google AI Studio](https://aistudio.google.com/app/api-keys): choosing the best moments and the thumbnails |
 | `YTDLP_COOKIES` | Content of a `cookies.txt` of a signed-in YouTube account. YouTube often refuses GitHub's computers without it. The bot keeps it fresh itself, see below |
 
 Under *Settings → Actions → General → Workflow permissions*, choose *Read and write permissions*.
@@ -204,6 +206,7 @@ To make shorts of a certain video, add its address to `links.txt`, or put a vide
 | `studio.rs` | From a video to finished shorts |
 | `media.rs`, `subtitles.rs`, `captions.rs`, `hindi.rs` | The design, the moving subtitles, the words with their times, Hindi in Roman letters |
 | `moments.rs` | Finding the moments that work as shorts |
+| `thumbnail.rs` | The thumbnail of a short |
 | `ai.rs`, `text.rs` | Whisper, the AI, titles, descriptions, captions |
 | `platforms/` | Posting to YouTube, Instagram and Facebook |
 | `dashboard.rs`, `report.rs`, `login.rs` | The dashboard, the overview, getting keys |

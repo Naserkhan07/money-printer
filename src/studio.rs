@@ -7,12 +7,13 @@ use chrono::Utc;
 
 use crate::ai::Brain;
 use crate::captions::Transcript;
-use crate::config::Config;
+use crate::config::{Config, Thumbnail};
 use crate::media::{self, Cut};
 use crate::moments::Signals;
 use crate::state::{Clip, Video};
 use crate::subtitles::subtitles;
 use crate::text::{self, Source};
+use crate::thumbnail;
 use crate::tools::say;
 use crate::youtube::{self, Found, Trouble, YtDlp};
 
@@ -123,6 +124,16 @@ impl<'a> RealStudio<'a> {
             });
         }
         media::render_all(&self.config.tools, &self.config.look, &cuts).map_err(failed)?;
+
+        if self.config.look.thumbnail != Thumbnail::Off {
+            for (cut, moment) in cuts.iter().zip(&moments) {
+                let choose = |shown: &[u8]| self.brain.cover(shown, &transcript, &source, *moment);
+                let look = self.config.look.thumbnail;
+                if let Err(error) = thumbnail::make(&self.config.tools, look, cut, choose) {
+                    say(format!("  No thumbnail for {}: {error:#}", cut.out.display()));
+                }
+            }
+        }
 
         let mut clips = Vec::new();
         for (index, moment) in moments.iter().enumerate() {

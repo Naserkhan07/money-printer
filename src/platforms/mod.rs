@@ -35,6 +35,15 @@ pub trait Uploader {
     fn account(&self) -> Result<String, PostError>;
     /// Posts one short and returns its address.
     fn post(&self, file: &Path, clip: &Clip) -> Result<String, PostError>;
+    /// Gives a short its thumbnail, where that is only possible after it was posted at `link`.
+    fn thumbnail(&self, _link: &str, _image: &Path) -> Result<(), PostError> {
+        Ok(())
+    }
+}
+
+/// The number or name at the end of the address of a short.
+fn id_in(link: &str) -> &str {
+    link.trim_end_matches('/').rsplit('/').next().unwrap_or_default()
 }
 
 /// Stands in for a platform whose key is missing.

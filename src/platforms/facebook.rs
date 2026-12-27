@@ -6,7 +6,7 @@ use std::thread;
 use serde_json::Value;
 
 use super::meta::Meta;
-use super::{PostError, Uploader};
+use super::{PostError, Uploader, id_in};
 use crate::config::Platform;
 use crate::state::Clip;
 use crate::tools::text_at;
@@ -111,6 +111,10 @@ impl Uploader for Facebook {
         // Accepted and still being worked on after ten minutes: it will appear.
         Ok(Self::link(&video, ""))
     }
+
+    fn thumbnail(&self, link: &str, image: &Path) -> Result<(), PostError> {
+        self.meta.send_image(&format!("{}/thumbnails", id_in(link)), image).map(|_| ())
+    }
 }
 
 #[cfg(test)]
@@ -142,7 +146,12 @@ mod tests {
         let facebook = Facebook { meta, page: "12".into() };
         let link = facebook.post(&fake::file("fb"), &fake::clip()).unwrap();
         assert_eq!(link, "https://www.facebook.com/reel/77/");
-        let finish = asked.try_iter().find(|a| a.text().contains("finish")).unwrap().text();
+        facebook.thumbnail(&link, &fake::file("fb-cover")).unwrap();
+        let asked: Vec<_> = asked.try_iter().collect();
+        let image = asked.iter().find(|a| a.path == "/77/thumbnails").unwrap().text();
+        assert!(image.contains("name=\"is_preferred\"\r\n\r\ntrue\r\n"), "{image:.300}");
+        assert!(image.contains("name=\"source\"; filename=\"cover.jpg\""));
+        let finish = asked.iter().find(|a| a.text().contains("finish")).unwrap().text();
         assert!(finish.contains("video_state=PUBLISHED") && finish.contains("For+Facebook"));
     }
 }

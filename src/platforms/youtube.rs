@@ -8,7 +8,7 @@ use std::time::{Duration, Instant};
 
 use serde_json::{Value, json};
 
-use super::{PostError, Uploader};
+use super::{PostError, Uploader, id_in};
 use crate::config::Platform;
 use crate::state::Clip;
 use crate::tools::{Answer, answer, shorten, text_at, web, web_without_redirects};
@@ -207,6 +207,39 @@ impl Uploader for YouTube<'_> {
         }
         Ok(format!("https://www.youtube.com/shorts/{id}"))
     }
+
+    /// YouTube asks to wait until it has worked on the short, or the thumbnail may be lost.
+    fn thumbnail(&self, link: &str, image: &Path) -> Result<(), PostError> {
+        let id = id_in(link);
+        let image = fs::read(image).map_err(|error| PostError::Failed(error.to_string()))?;
+        for _ in 0..36 {
+            let asked = answer(
+                self.agent
+                    .get(format!("{}/youtube/v3/videos", self.base))
+                    .query("part", "processingDetails")
+                    .query("id", id)
+                    .header("Authorization", format!("Bearer {}", self.login.key()?))
+                    .call(),
+            )
+            .map_err(PostError::Failed)?;
+            let status = &asked.json()["items"][0]["processingDetails"]["processingStatus"];
+            if !asked.ok() || status == "succeeded" {
+                break;
+            }
+            thread::sleep(self.wait);
+        }
+        let set = answer(
+            self.agent
+                .post(format!("{}/upload/youtube/v3/thumbnails/set", self.base))
+                .query("videoId", id)
+                .query("uploadType", "media")
+                .header("Authorization", format!("Bearer {}", self.login.key()?))
+                .header("Content-Type", "image/jpeg")
+                .send(&image[..]),
+        )
+        .map_err(PostError::Failed)?;
+        if set.ok() { Ok(()) } else { Err(problem(&set)) }
+    }
 }
 
 /// Works out what an error answer from YouTube means.
@@ -301,5 +334,31 @@ mod tests {
         let login = super::tests::login(&address, "old");
         let error = youtube(&login, &address).account();
         assert_eq!(error, Err(PostError::Login("Token has been expired or revoked.".into())));
+    }
+
+    #[test]
+    fn the_thumbnail_waits_until_the_short_is_ready() {
+        let mut looks = 0;
+        let (address, asked) = fake::serve(move |_, request: &Asked| {
+            if request.path == "/token" {
+                return json(200, r#"{"access_token":"fresh","expires_in":3600}"#);
+            }
+            if request.path.starts_with("/youtube/v3/videos") {
+                looks += 1;
+                let status = if looks < 3 { "processing" } else { "succeeded" };
+                let details = json!({ "processingDetails": { "processingStatus": status } });
+                return json(200, &json!({ "items": [details] }).to_string());
+            }
+            json(200, "{}")
+        });
+        let login = login(&address, "thumbnail");
+        let image = fake::file("youtube-cover");
+        let link = "https://www.youtube.com/shorts/VIDEO";
+        youtube(&login, &address).thumbnail(link, &image).unwrap();
+        let asked: Vec<Asked> = asked.try_iter().collect();
+        assert_eq!(asked.iter().filter(|a| a.path.contains("processingDetails")).count(), 3);
+        let last = asked.last().unwrap();
+        assert!(last.path.starts_with("/upload/youtube/v3/thumbnails/set?videoId=VIDEO&"));
+        assert_eq!((last.body.len(), last.header("Content-Type")), (5000, "image/jpeg"));
     }
 }

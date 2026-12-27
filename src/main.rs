@@ -15,6 +15,7 @@ mod state;
 mod studio;
 mod subtitles;
 mod text;
+mod thumbnail;
 mod tools;
 mod vault;
 mod youtube;

@@ -285,8 +285,16 @@ impl Engine<'_> {
         match result {
             Ok(url) => {
                 say(format!("{platform}: posted {url}"));
+                let link = url.clone();
                 posts.insert(platform, entry(PostStatus::Posted, url, tries, String::new()));
                 self.save()?;
+                let image = self.file_of(&clip).with_extension("jpg");
+                if image.exists()
+                    && let Err(error) = self.uploaders[uploader].thumbnail(&link, &image)
+                {
+                    // The short is out, so this is nothing to try again for.
+                    say(format!("  {platform} did not take the thumbnail: {}", error.why()));
+                }
                 return Ok(true);
             }
             Err(PostError::Failed(why)) => {
@@ -639,12 +647,13 @@ impl Engine<'_> {
         let platforms = self.config.platforms();
         for clip in self.state.clips.iter().filter(|clip| clip.finished(&platforms)) {
             let _ = fs::remove_file(self.file_of(clip));
+            let _ = fs::remove_file(self.file_of(clip).with_extension("jpg"));
         }
         // Files nobody knows about, from a run that was stopped.
         let known: BTreeSet<PathBuf> =
             self.state.clips.iter().map(|clip| self.file_of(clip)).collect();
         for file in fs::read_dir(self.config.clips_folder()).into_iter().flatten().flatten() {
-            if !known.contains(&file.path()) {
+            if !known.contains(&file.path().with_extension("mp4")) {
                 let _ = fs::remove_file(file.path());
             }
         }
@@ -695,6 +704,8 @@ mod tests {
         /// A video that is gone, although YouTube does not say so clearly.
         gone: RefCell<Option<String>>,
         downloads: Cell<u32>,
+        /// The shorts that got a thumbnail after they were posted.
+        thumbnails: RefCell<Vec<(Platform, String)>>,
         folder: RefCell<PathBuf>,
     }
 
@@ -714,6 +725,11 @@ mod tests {
             }
             self.1.posted.borrow_mut().push((self.0, clip.id.clone(), self.1.now.get()));
             Ok(format!("https://example.com/{}", clip.id))
+        }
+        fn thumbnail(&self, link: &str, image: &Path) -> Result<(), PostError> {
+            assert!(image.exists());
+            self.1.thumbnails.borrow_mut().push((self.0, link.into()));
+            Err(PostError::Failed("no thumbnails today".into()))
         }
     }
 
@@ -915,6 +931,36 @@ mod tests {
             test.run();
         }
         assert_eq!(test.count(Platform::Instagram, 30), 12);
+    }
+
+    #[test]
+    fn thumbnails_stay_until_their_short_is_out_and_never_stop_one() {
+        let mut test = Test::new("thumbnails");
+        test.run();
+        let images = |test: &Test| -> Vec<PathBuf> {
+            fs::read_dir(test.config.clips_folder())
+                .unwrap()
+                .map(|file| file.unwrap().path())
+                .filter(|file| file.extension().is_some_and(|ending| ending == "jpg"))
+                .collect()
+        };
+        for clip in &test.state.clips {
+            fs::write(test.config.clips_folder().join(format!("{}.jpg", clip.id)), "x").unwrap();
+        }
+        assert!(!images(&test).is_empty());
+        for _ in 0..2 * 48 {
+            test.run();
+        }
+        let given = test.world.thumbnails.borrow().clone();
+        assert!(!given.is_empty());
+        let posted = test.world.posted.borrow().clone();
+        assert!(given.iter().all(|(platform, link)| {
+            posted.iter().any(|(where_, id, _)| where_ == platform && link.ends_with(id.as_str()))
+        }));
+        for image in images(&test) {
+            assert!(image.with_extension("mp4").exists(), "{} was left behind", image.display());
+        }
+        assert!(test.problems.is_empty(), "{:?}", test.problems);
     }
 
     #[test]

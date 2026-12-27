@@ -143,6 +143,19 @@ pub struct Look {
     pub colors: Vec<Color>,
     pub crf: u32,
     pub preset: String,
+    pub thumbnail: Thumbnail,
+}
+
+/// What the thumbnail of a short shows.
+#[derive(Debug, Clone, Copy, PartialEq, Deserialize)]
+#[serde(rename_all = "lowercase")]
+pub enum Thumbnail {
+    /// The best picture, with a few large words.
+    Text,
+    /// Only the best picture.
+    Picture,
+    /// The platforms take a picture themselves.
+    Off,
 }
 
 impl Default for Look {
@@ -152,6 +165,7 @@ impl Default for Look {
             colors: [0xFF2EFF, 0x2EFF2E, 0xFFFF1E, 0xFF2E2E, 0x1EFFFF].map(Color).to_vec(),
             crf: 22,
             preset: "veryfast".into(),
+            thumbnail: Thumbnail::Picture,
         }
     }
 }

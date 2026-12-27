@@ -3,13 +3,16 @@
 use std::path::Path;
 use std::thread;
 
-use super::hosting::GitHubHost;
+use super::hosting::{GitHubHost, Hosted};
 use super::meta::{Meta, NOT_PROCESSED};
 use super::{PostError, Uploader};
 use crate::config::Platform;
 use crate::state::Clip;
 use crate::text::with_tag;
 use crate::tools::{say, text_at};
+
+/// The reel was sent, but Instagram could not work with it. It was not published.
+const BROKEN: &str = "Instagram could not process it";
 
 pub struct Instagram {
     pub meta: Meta,
@@ -21,19 +24,36 @@ pub struct Instagram {
 }
 
 impl Instagram {
-    fn prepare(&self, clip: &Clip, how: (&str, &str)) -> Result<(String, String), PostError> {
-        let cover = format!("{}", (clip.seconds * 500.0) as u64);
+    fn prepare(
+        &self,
+        clip: &Clip,
+        how: (&str, &str),
+        thumbnail: Option<&Hosted>,
+    ) -> Result<(String, String), PostError> {
+        // Without a thumbnail of its own: the picture in the middle of the video.
+        let middle = format!("{}", (clip.seconds * 500.0) as u64);
+        let cover = match thumbnail {
+            Some(image) => ("cover_url", image.address.as_str()),
+            None => ("thumb_offset", middle.as_str()),
+        };
         let caption = with_tag(&clip.instagram_caption, &self.tag);
-        let made = self.meta.send(
+        let answer = self.meta.send(
             &format!("{}/media", self.user),
             &[
                 ("media_type", "REELS"),
                 how,
                 ("caption", &caption),
                 ("share_to_feed", "true"),
-                ("thumb_offset", &cover),
+                cover,
             ],
-        )?;
+        );
+        let made = match (answer, thumbnail) {
+            (Err(PostError::Failed(why)), Some(_)) => {
+                say(format!("  Instagram did not take the thumbnail: {why}"));
+                return self.prepare(clip, how, None);
+            }
+            (answer, _) => answer?,
+        };
         let id = text_at(&made, "id");
         if id.is_empty() {
             return Err(PostError::Failed("Instagram did not open an upload".into()));
@@ -41,8 +61,13 @@ impl Instagram {
         Ok((id, text_at(&made, "uri")))
     }
 
-    fn upload(&self, file: &Path, clip: &Clip) -> Result<String, PostError> {
-        let (id, address) = self.prepare(clip, ("upload_type", "resumable"))?;
+    fn upload(
+        &self,
+        file: &Path,
+        clip: &Clip,
+        thumbnail: Option<&Hosted>,
+    ) -> Result<String, PostError> {
+        let (id, address) = self.prepare(clip, ("upload_type", "resumable"), thumbnail)?;
         if address.is_empty() {
             return Err(PostError::Failed("Instagram gave no upload address".into()));
         }
@@ -55,13 +80,41 @@ impl Instagram {
         host: &GitHubHost,
         file: &Path,
         clip: &Clip,
+        thumbnail: Option<&Hosted>,
     ) -> Result<String, PostError> {
         let hosted = host.put(file, &clip.id).map_err(PostError::Failed)?;
         let result = self
-            .prepare(clip, ("video_url", &hosted.address))
+            .prepare(clip, ("video_url", &hosted.address), thumbnail)
             .and_then(|(id, _)| self.publish(&id));
         host.remove(&hosted);
         result
+    }
+
+    /// Instagram fetches the thumbnail itself, so it needs a public address for some minutes.
+    fn lend_thumbnail(&self, file: &Path, clip: &Clip) -> Option<Hosted> {
+        let host = self.host.as_ref()?;
+        let image = file.with_extension("jpg");
+        if !image.exists() {
+            return None;
+        }
+        host.put(&image, &clip.id)
+            .inspect_err(|why| say(format!("  Instagram gets no thumbnail: {why}")))
+            .ok()
+    }
+
+    fn send(
+        &self,
+        file: &Path,
+        clip: &Clip,
+        thumbnail: Option<&Hosted>,
+    ) -> Result<String, PostError> {
+        match (self.upload(file, clip, thumbnail), &self.host) {
+            (Err(PostError::Failed(why)), Some(host)) if why.contains(NOT_PROCESSED) => {
+                say("  Instagram did not accept the upload; letting it fetch the video instead.");
+                self.let_instagram_fetch(host, file, clip, thumbnail)
+            }
+            (result, _) => result,
+        }
     }
 
     fn status(&self, id: &str) -> Result<(String, String), PostError> {
@@ -100,9 +153,7 @@ impl Instagram {
                 Ok((code, _)) if code == "FINISHED" => return Ok(()),
                 Ok((code, detail)) if code == "ERROR" || code == "EXPIRED" => {
                     let detail = if detail.is_empty() { code } else { detail };
-                    return Err(PostError::Failed(format!(
-                        "Instagram could not process it: {detail}"
-                    )));
+                    return Err(PostError::Failed(format!("{BROKEN}: {detail}")));
                 }
                 Ok(_) => {}
                 // A new upload is not known everywhere at once.
@@ -129,13 +180,19 @@ impl Uploader for Instagram {
     }
 
     fn post(&self, file: &Path, clip: &Clip) -> Result<String, PostError> {
-        match (self.upload(file, clip), &self.host) {
-            (Err(PostError::Failed(why)), Some(host)) if why.contains(NOT_PROCESSED) => {
-                say("  Instagram did not accept the upload; letting it fetch the video instead.");
-                self.let_instagram_fetch(host, file, clip)
-            }
-            (result, _) => result,
+        let thumbnail = self.lend_thumbnail(file, clip);
+        let mut result = self.send(file, clip, thumbnail.as_ref());
+        // Nothing is public yet at that point, and the thumbnail may be the reason.
+        if let (Err(PostError::Failed(why)), Some(_)) = (&result, &thumbnail)
+            && why.starts_with(BROKEN)
+        {
+            say(format!("  {why}. Once more without the thumbnail."));
+            result = self.send(file, clip, None);
         }
+        if let (Some(host), Some(image)) = (&self.host, &thumbnail) {
+            host.remove(image);
+        }
+        result
     }
 }
 
@@ -243,5 +300,68 @@ mod tests {
         let link = instagram(&address).post(&fake::file("answer"), &fake::clip()).unwrap();
         assert_eq!(link, "https://www.instagram.com/");
         assert_eq!(asked.try_iter().filter(|a| a.path == "/17/media_publish").count(), 1);
+    }
+
+    /// Posts a reel with a thumbnail and gives back what was asked of the platforms. `refuse` can
+    /// answer instead of Instagram and is told how many reels were opened so far.
+    fn with_thumbnail(
+        name: &str,
+        mut refuse: impl FnMut(usize, &str) -> Option<Reply> + Send + 'static,
+    ) -> Vec<fake::Asked> {
+        let mut opened = 0;
+        let (address, asked) = fake::serve(move |own, request| {
+            opened += usize::from(request.path == "/17/media");
+            if let Some(reply) = refuse(opened, &request.path) {
+                return reply;
+            }
+            match request.path.as_str() {
+                "/repos/me/mine/releases/tags/shorts-for-instagram" => {
+                    json(200, &format!(r#"{{"upload_url":"{own}/assets{{?name,label}}"}}"#))
+                }
+                "/assets?name=abc-1.jpg" => {
+                    json(201, &format!(r#"{{"id":9,"browser_download_url":"{own}/cover.jpg"}}"#))
+                }
+                path => usual(own, path),
+            }
+        });
+        let mut instagram = instagram(&address);
+        instagram.host = Some(GitHubHost::new(&address, "me/mine", "key"));
+        let file = fake::file(name).with_extension("mp4");
+        for ending in ["mp4", "jpg"] {
+            std::fs::write(file.with_extension(ending), [1; 5000]).unwrap();
+        }
+        assert!(instagram.post(&file, &fake::clip()).unwrap().contains("/reel/XY/"));
+        let asked: Vec<_> = asked.try_iter().collect();
+        assert_eq!(asked.iter().filter(|a| a.path == "/17/media_publish").count(), 1);
+        let last = asked.last().unwrap();
+        assert_eq!((&*last.method, &*last.path), ("DELETE", "/repos/me/mine/releases/assets/9"));
+        asked.into_iter().filter(|a| a.path == "/17/media").collect()
+    }
+
+    #[test]
+    fn the_thumbnail_is_lent_to_instagram() {
+        let opened = with_thumbnail("cover", |_, _| None);
+        assert_eq!(opened.len(), 1);
+        let text = opened[0].text();
+        assert!(text.contains("cover_url=") && text.contains("cover.jpg"), "{text}");
+        assert!(!text.contains("thumb_offset"));
+    }
+
+    #[test]
+    fn a_thumbnail_instagram_does_not_like_never_stops_the_reel() {
+        let refused = with_thumbnail("cover-refused", |opened, path| {
+            (opened == 1 && path == "/17/media")
+                .then(|| json(400, r#"{"error":{"message":"bad cover","code":100}}"#))
+        });
+        let broken = with_thumbnail("cover-broken", |opened, path| {
+            (opened == 1 && path.starts_with("/55?"))
+                .then(|| json(200, r#"{"status_code":"ERROR"}"#))
+        });
+        for opened in [refused, broken] {
+            assert_eq!(opened.len(), 2);
+            assert!(opened[0].text().contains("cover_url="));
+            let second = opened[1].text();
+            assert!(second.contains("thumb_offset=") && !second.contains("cover_url"), "{second}");
+        }
     }
 }

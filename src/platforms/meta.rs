@@ -1,6 +1,6 @@
 //! What Instagram and Facebook have in common: both are reached through Meta's Graph API.
 
-use std::fs::File;
+use std::fs::{self, File};
 use std::path::Path;
 use std::thread;
 use std::time::Duration;
@@ -8,7 +8,7 @@ use std::time::Duration;
 use serde_json::Value;
 
 use super::PostError;
-use crate::tools::{Answer, answer, shorten, text_at, web};
+use crate::tools::{Answer, answer, form, shorten, text_at, web};
 
 pub struct Meta {
     agent: ureq::Agent,
@@ -48,6 +48,19 @@ impl Meta {
             .post(format!("{}/{path}", self.base))
             .header("Authorization", format!("Bearer {}", self.token))
             .send_form(form.iter().copied());
+        read(answer(result))
+    }
+
+    pub fn send_image(&self, path: &str, image: &Path) -> Result<Value, PostError> {
+        let image = fs::read(image).map_err(|error| PostError::Failed(error.to_string()))?;
+        let (kind, body) =
+            form(&[("is_preferred", "true")], ("source", "cover.jpg", "image/jpeg"), &image);
+        let result = self
+            .agent
+            .post(format!("{}/{path}", self.base))
+            .header("Authorization", format!("Bearer {}", self.token))
+            .header("Content-Type", kind)
+            .send(&body[..]);
         read(answer(result))
     }
 

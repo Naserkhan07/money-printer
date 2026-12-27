@@ -73,7 +73,7 @@ fn read_loudness(output: &str) -> Vec<f64> {
 }
 
 /// The folder with the font of the subtitles, next to the subtitle files.
-const FONTS: &str = "fonts";
+pub const FONTS: &str = "fonts";
 
 /// The look of every short: the video in the middle, and behind it the same video, enlarged,
 /// blurred and darkened, so the space above and below it seems see-through.
@@ -148,7 +148,7 @@ fn render(tools: &Tools, look: &Look, cut: &Cut) -> Result<()> {
     Ok(())
 }
 
-fn good(done: Finished) -> Result<Finished> {
+pub fn good(done: Finished) -> Result<Finished> {
     if done.ok {
         return Ok(done);
     }

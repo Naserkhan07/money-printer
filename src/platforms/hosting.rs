@@ -1,5 +1,5 @@
-//! A public address for a video, for the minutes Instagram needs to fetch it: the video is put on
-//! a release page of this project's own GitHub repository and taken away again afterwards.
+//! A public address for a video or a thumbnail, for the minutes Instagram needs to fetch it: it is
+//! put on a release page of this project's own GitHub repository and taken away again afterwards.
 //! Only possible where GitHub gives the bot a key, which is in the GitHub workflow.
 
 use std::fs::File;
@@ -71,6 +71,11 @@ impl GitHubHost {
     }
 
     pub fn put(&self, file: &Path, name: &str) -> Result<Hosted, String> {
+        let (ending, kind) = if file.extension().is_some_and(|ending| ending == "jpg") {
+            ("jpg", "image/jpeg")
+        } else {
+            ("mp4", "video/mp4")
+        };
         let release = self.release()?;
         let upload = text_at(&release, "upload_url");
         let upload = upload.split('{').next().unwrap_or_default();
@@ -78,9 +83,9 @@ impl GitHubHost {
         let size = video.metadata().map(|data| data.len()).unwrap_or(0).to_string();
         let made = answer(
             self.agent
-                .post(format!("{upload}?name={name}.mp4"))
+                .post(format!("{upload}?name={name}.{ending}"))
                 .header("Authorization", self.key())
-                .header("Content-Type", "video/mp4")
+                .header("Content-Type", kind)
                 .header("Content-Length", &size)
                 .send(video),
         )?;

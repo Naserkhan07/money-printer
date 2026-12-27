@@ -139,6 +139,34 @@ pub fn answer(result: Result<Response<ureq::Body>, ureq::Error>) -> Result<Answe
     Ok(Answer { status: parts.status.as_u16(), headers: parts.headers, text })
 }
 
+/// A form with one file in it, the way web pages send files.
+pub fn form(
+    fields: &[(&str, &str)],
+    (name, file_name, kind): (&str, &str, &str),
+    file: &[u8],
+) -> (String, Vec<u8>) {
+    let line = "----money-printer-7d9f2c41";
+    let mut body = Vec::with_capacity(file.len() + 1024);
+    for (name, value) in fields {
+        body.extend(
+            format!(
+                "--{line}\r\nContent-Disposition: form-data; name=\"{name}\"\r\n\r\n{value}\r\n"
+            )
+            .bytes(),
+        );
+    }
+    body.extend(
+        format!(
+            "--{line}\r\nContent-Disposition: form-data; name=\"{name}\"; filename=\"{file_name}\"\r\n\
+             Content-Type: {kind}\r\n\r\n"
+        )
+        .bytes(),
+    );
+    body.extend(file);
+    body.extend(format!("\r\n--{line}--\r\n").bytes());
+    (format!("multipart/form-data; boundary={line}"), body)
+}
+
 /// The text at `key`, or "" when it is not there. Numbers are turned into text.
 pub fn text_at(value: &Value, key: &str) -> String {
     match value.get(key) {
