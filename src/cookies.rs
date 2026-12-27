@@ -118,7 +118,10 @@ pub fn renew(config: &Config) -> Result<()> {
         return Ok(());
     }
     say("YouTube has ended the login. The computer of the user has to send a new one.");
-    Ok(())
+    // It looks for this note (see `watch`), and so hears of it before a download fails.
+    let mut state = State::load(&config.state_file())?;
+    state.login_is_old = true;
+    state.save(&config.state_file())
 }
 
 /// The names of the cookies that YouTube changed; never what is in them.

@@ -195,30 +195,51 @@ jobs:
     needs: round
     if: ${{ !cancelled() && !inputs.practice && github.ref_name == 'main' }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    timeout-minutes: 15
     environment:
       name: pause
       deployment: false
     env:
       GH_REPO: ${{ github.repository }}
-    steps:
+    steps: &start
       - name: Start the next run
         run: |
-          minutes=$(gh api "repos/$GH_REPO/environments/pause" \
-            --jq '[.protection_rules[] | select(.type == "wait_timer") | .wait_timer] | max // 0') || minutes=0
+          # GitHub does not always answer. Without the next run the bot would stand still for hours.
+          ask() {
+            for pause in 5 15 30 60 0; do
+              if answer=$("$@"); then return 0; fi
+              sleep "$pause"
+            done
+            echo "::error::GitHub did not answer, so the next run was not started."
+            exit 1
+          }
+          ask gh api "repos/$GH_REPO/environments/pause" \
+            --jq '[.protection_rules[] | select(.type == "wait_timer") | .wait_timer] | max // 0'
+          minutes=$answer
           if [ "$minutes" -lt 10 ]; then
             echo "::warning::The environment 'pause' has no wait timer of at least 10 minutes. Without a break the bot does not start itself."
             exit 0
           fi
-          if [ "$(gh api "repos/$GH_REPO/actions/workflows/autopilot.yml" --jq .state)" != active ]; then
+          ask gh api "repos/$GH_REPO/actions/workflows/autopilot.yml" --jq .state
+          if [ "$answer" != active ]; then
             echo "The workflow is switched off, so nothing is started."
             exit 0
           fi
           # Only the newest run goes on, so there are never two chains.
-          newest=$(gh run list --workflow autopilot.yml --limit 30 --json databaseId,displayTitle \
-            --jq 'map(select(.displayTitle != "Practice")) | max_by(.databaseId) | .databaseId')
-          if [ "$newest" != "$GITHUB_RUN_ID" ]; then
-            echo "Run $newest is newer and starts the next one."
+          ask gh run list --workflow autopilot.yml --limit 30 --json databaseId,displayTitle \
+            --jq 'map(select(.displayTitle != "Practice")) | max_by(.databaseId) | .databaseId'
+          if [ "$answer" != "$GITHUB_RUN_ID" ]; then
+            echo "Run $answer is newer and starts the next one."
             exit 0
           fi
-          gh workflow run autopilot.yml --ref "$GITHUB_REF_NAME"
+          ask gh workflow run autopilot.yml --ref "$GITHUB_REF_NAME"
+
+  # Another computer tries it when the first one could not reach GitHub at all.
+  next-again:
+    needs: next
+    if: ${{ !cancelled() && needs.next.result == 'failure' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      GH_REPO: ${{ github.repository }}
+    steps: *start
