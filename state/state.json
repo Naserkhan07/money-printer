@@ -2,17 +2,22 @@
   "started": "2026-12-26T14:54:57.207036018Z",
   "last_check": "2026-12-27T12:26:58.817705096Z",
   "login": "525ceaa2c78db169",
-  "login_is_old": false,
-  "failures": 0,
+  "login_is_old": true,
+  "failures": 1,
   "pauses": {
     "YouTube": {
       "until": "2026-12-27T13:26:58.808395652Z",
       "why": "The user has exceeded the number of videos they may upload. (uploadLimitExceeded)"
+    },
+    "downloads": {
+      "until": "2026-12-27T13:41:21.868156817Z",
+      "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     }
   },
   "reported": {
     "YouTube": "2026-12-27",
     "channels": "2026-12-27",
+    "login": "2026-12-27",
     "stock": "2026-12-26"
   },
   "clips": [
@@ -606,6 +611,11 @@
           "status": "posted",
           "at": "2026-12-27T12:53:21.888318824Z",
           "url": "https://www.instagram.com/reel/Dhc-QUOROfo/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-27T13:20:50.699066526Z",
+          "url": "https://www.facebook.com/reel/1167156292881843/"
         }
       }
     },
@@ -683,7 +693,13 @@
       "instagram_caption": "They weren't there 20 minutes ago. 🚨\n\nCarolyn found herself staring down a gun barrel as armed men appeared in the foothills. They seemed to be following something invisible.\n\nWhat do you think they were tracking?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #viralvideos #foryoupage",
       "facebook_caption": "Armed Men Appeared Out of Nowhere 🚨\n\nCarolyn rounds the bed to find military jeeps and armed soldiers who weren't there 20 minutes ago. They glared at her, seemingly tracking something unseen. Have you ever felt watched by strangers?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #viralvideos #foryoupage",
       "made": "2026-12-27T06:31:58.271818167Z",
-      "posts": {}
+      "posts": {
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-27T13:20:15.356840726Z",
+          "url": "https://www.instagram.com/reel/DhdBVPrur8J/"
+        }
+      }
     },
     {
       "id": "yrPfJunwc5k-3",
@@ -1521,7 +1537,9 @@
       "url": "https://www.youtube.com/watch?v=AqLPujPSFbs",
       "published": "2026-12-27T07:41:02Z",
       "seconds": 0.0,
-      "status": "waiting"
+      "status": "waiting",
+      "not_before": "2026-12-28T01:21:21.868156817Z",
+      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "AyTcaxn_COI": {
       "title": "GTA 6 Easter Egg Hunt! - The Final Flush, Missing Tourist, Mushroom, GTA Theme, Luchador",
