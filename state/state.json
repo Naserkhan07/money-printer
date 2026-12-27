@@ -1,14 +1,10 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-27T15:43:24.048845953Z",
+  "last_check": "2026-12-27T16:42:44.769783337Z",
   "login": "525ceaa2c78db169",
   "login_is_old": true,
   "failures": 3,
   "pauses": {
-    "YouTube": {
-      "until": "2026-12-27T16:13:59.717132872Z",
-      "why": "The user has exceeded the number of videos they may upload. (uploadLimitExceeded)"
-    },
     "downloads": {
       "until": "2026-12-27T18:14:02.543865440Z",
       "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
@@ -495,6 +491,11 @@
       "facebook_caption": "Being shoved by sound at 10 hertz 🔊\n\nWatch what happens when they test infrasound waves and feel the physical impact of a 10 hertz frequency. Have you ever felt sound push you like this?\n\nCredit: DiscoveryChannelInd\n\n#discoverychannelind #infrasound #paranormal #viralreels #fyp",
       "made": "2026-12-26T18:49:20.506504922Z",
       "posts": {
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-27T16:41:40.941479832Z",
+          "url": "https://www.instagram.com/reel/DhdYYRQyQ8F/"
+        },
         "facebook": {
           "status": "posted",
           "at": "2026-12-27T05:33:38.530505609Z",
@@ -608,6 +609,11 @@
       "facebook_caption": "Magnus Sacrifices Rook: Queen Trapped? 🤯\n\nIn the World Chess Championship, Magnus Carlsen sacrifices his rook on d7 to trap the queen. With every piece hanging, he ends with a quiet king move. Do you see why the queen is lost?\n\nCredit: GothamChess\n\n#gothamchess #chess #magnus #viral #trending",
       "made": "2026-12-27T06:28:11.069150508Z",
       "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-27T16:40:13.239994379Z",
+          "url": "https://www.youtube.com/shorts/oqoBQi_uRtY"
+        },
         "instagram": {
           "status": "posted",
           "at": "2026-12-27T12:53:21.888318824Z",
@@ -694,6 +700,11 @@
       "facebook_caption": "UFO Vanished Into Water? 1966 Footage\n\nA Coast Guard photographer captured a wingless disc speeding across Catalina Island in 1966 before it disappeared into the ocean. The clip also features a witness living in constant dread of abduction. Have you ever seen something you couldn't explain?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #trendingreels #explore",
       "made": "2026-12-27T06:31:57.817450983Z",
       "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-27T16:39:23.795815437Z",
+          "url": "https://www.youtube.com/shorts/lZZknFKN8FU"
+        },
         "instagram": {
           "status": "posted",
           "at": "2026-12-27T11:55:54.858026353Z",
@@ -718,6 +729,11 @@
       "facebook_caption": "Armed Men Appeared Out of Nowhere 🚨\n\nCarolyn rounds the bed to find military jeeps and armed soldiers who weren't there 20 minutes ago. They glared at her, seemingly tracking something unseen. Have you ever felt watched by strangers?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #viralvideos #foryoupage",
       "made": "2026-12-27T06:31:58.271818167Z",
       "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-27T16:41:09.940528960Z",
+          "url": "https://www.youtube.com/shorts/udKoF3zkx_U"
+        },
         "instagram": {
           "status": "posted",
           "at": "2026-12-27T13:20:15.356840726Z",
@@ -746,6 +762,11 @@
           "status": "posted",
           "at": "2026-12-27T14:15:52.606941496Z",
           "url": "https://www.instagram.com/reel/DhdHsrCBszk/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-27T16:42:14.472800626Z",
+          "url": "https://www.facebook.com/reel/1761795382271899/"
         }
       }
     },
@@ -3104,6 +3125,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "W4lQvgfHkV4": {
+      "title": "Former Analysts Break Down Real UFO Footage! | UFO Witness S2 | Discovery Channel India",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=W4lQvgfHkV4",
+      "published": "2026-12-27T16:30:33Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "W7_4hVKh9WM": {
       "title": "GTA 6 PS5 Pro Gameplay Walkthrough, Part 12!",
