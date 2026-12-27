@@ -111,7 +111,18 @@ fn main() -> ExitCode {
 /// False means it worked, but there is something the user has to look at.
 fn work() -> Result<bool> {
     let arguments = Arguments::parse();
-    let mut config = Config::load(&std::path::absolute(arguments.folder)?)?;
+    let root = std::path::absolute(arguments.folder)?;
+    if let Command::Cookies { what } = &arguments.command {
+        match what {
+            Cookies::Setup => cookies::setup(&root),
+            Cookies::Now => cookies::now(&root),
+            Cookies::Watch => cookies::watch(&root),
+            Cookies::Stop => cookies::stop(),
+            Cookies::Renew => cookies::renew(&Config::load(&root)?),
+        }?;
+        return Ok(true);
+    }
+    let mut config = Config::load(&root)?;
     match arguments.command {
         Command::Run { practice, minutes } => {
             config.practice = practice;
@@ -127,14 +138,7 @@ fn work() -> Result<bool> {
         }
         Command::Login { place: Place::Youtube } => login::youtube(&config).map(|()| true),
         Command::Login { place: Place::Meta } => login::meta(&config).map(|()| true),
-        Command::Cookies { what } => match what {
-            Cookies::Setup => cookies::setup(&config),
-            Cookies::Now => cookies::now(&config),
-            Cookies::Watch => cookies::watch(&config),
-            Cookies::Stop => cookies::stop(),
-            Cookies::Renew => cookies::renew(&config),
-        }
-        .map(|()| true),
+        Command::Cookies { .. } => unreachable!("they are done above"),
     }
 }
 

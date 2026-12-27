@@ -31,13 +31,13 @@ const SIGN_IN: &str =
 const RENEW_AFTER: chrono::Duration = chrono::Duration::hours(3);
 
 /// Opens the window to sign in, sends the login to GitHub, and looks after it from then on.
-pub fn setup(config: &Config) -> Result<()> {
+pub fn setup(root: &Path) -> Result<()> {
     say("A browser window opens. Sign in to YouTube there with a SPARE Google account, not with\n\
          the one of your channel. Then close the window.");
     // How the browser ended does not matter: whether there is a login is looked at next.
     browser(&profile()?)?.arg(SIGN_IN).status().context("The browser could not be started")?;
-    now(config)?;
-    watch_every_hour(config)?;
+    now(root)?;
+    watch_every_hour(root)?;
     say(
         "Done. Once an hour this computer checks whether the bot needs a new login, and sends one\n\
          when it does. To end that: money-printer cookies stop",
@@ -46,7 +46,7 @@ pub fn setup(config: &Config) -> Result<()> {
 }
 
 /// Sends the login to GitHub now.
-pub fn now(config: &Config) -> Result<()> {
+pub fn now(root: &Path) -> Result<()> {
     if !profile()?.exists() {
         bail!("Nobody has signed in yet. Start with: money-printer cookies setup");
     }
@@ -57,15 +57,17 @@ pub fn now(config: &Config) -> Result<()> {
              is. Sign in again with: money-printer cookies setup"
         );
     }
-    save_secret(config, SECRET, &cookie_file(&cookies))?;
+    save_secret(root, SECRET, &cookie_file(&cookies))?;
     say(format!("The new YouTube login is on GitHub ({} cookies).", cookies.len()));
     Ok(())
 }
 
 /// Sends the login only when the bot on GitHub has found out that its own is too old.
-pub fn watch(config: &Config) -> Result<()> {
+/// This computer keeps the program it was set up with, while the bot goes on changing. So nothing
+/// here reads `channels.toml`: a setting the old program does not know would stop it.
+pub fn watch(root: &Path) -> Result<()> {
     let mut command = Command::new("gh");
-    command.current_dir(&config.root).args([
+    command.current_dir(root).args([
         "api",
         "repos/{owner}/{repo}/contents/state/state.json",
         "-H",
@@ -75,9 +77,9 @@ pub fn watch(config: &Config) -> Result<()> {
     if !done.ok {
         bail!("GitHub could not be asked: {}", done.err.trim());
     }
-    let state: State = serde_json::from_str(&done.out).context("The state has a mistake in it")?;
-    if state.login_is_old {
-        return now(config);
+    let state: Value = serde_json::from_str(&done.out).context("The state has a mistake in it")?;
+    if state["login_is_old"] == true {
+        return now(root);
     }
     say("The login on GitHub still works.");
     Ok(())
@@ -326,9 +328,9 @@ fn for_browser(cookie: &Value) -> Value {
     cookie
 }
 
-fn save_secret(config: &Config, name: &str, text: &str) -> Result<()> {
+fn save_secret(root: &Path, name: &str, text: &str) -> Result<()> {
     let mut gh = Command::new("gh")
-        .current_dir(&config.root)
+        .current_dir(root)
         .args(["secret", "set", name, "--app", "actions"])
         .stdin(Stdio::piped())
         .stdout(Stdio::null())
@@ -345,7 +347,7 @@ fn save_secret(config: &Config, name: &str, text: &str) -> Result<()> {
 
 // ---------------------------------------------------------------- once an hour
 
-fn watch_every_hour(config: &Config) -> Result<()> {
+fn watch_every_hour(root: &Path) -> Result<()> {
     if !cfg!(windows) {
         say("Let your computer start this once an hour: money-printer cookies watch");
         return Ok(());
@@ -354,7 +356,7 @@ fn watch_every_hour(config: &Config) -> Result<()> {
     let program = profile()?.with_file_name("money-printer.exe");
     fs::copy(env::current_exe()?, &program).context("The program could not be copied")?;
     let mut command = Command::new("powershell");
-    command.args(["-NoProfile", "-Command", &task(&program, &config.root)]);
+    command.args(["-NoProfile", "-Command", &task(&program, root)]);
     let done = run(&mut command, Duration::from_secs(60))?;
     if !done.ok {
         bail!("Windows did not take the hourly task: {}", done.err.trim());
