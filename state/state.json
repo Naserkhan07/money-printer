@@ -1,20 +1,13 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
   "last_check": "2026-12-27T16:42:44.769783337Z",
-  "login": "525ceaa2c78db169",
-  "login_is_old": true,
-  "failures": 3,
-  "pauses": {
-    "downloads": {
-      "until": "2026-12-27T18:14:02.543865440Z",
-      "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
-    }
-  },
+  "login": "e721eb426ca265a7",
+  "login_is_old": false,
+  "failures": 0,
+  "pauses": {},
   "reported": {
     "YouTube": "2026-12-27",
     "channels": "2026-12-27",
-    "downloads": "2026-12-27",
-    "login": "2026-12-27",
     "stock": "2026-12-26"
   },
   "clips": [
@@ -291,6 +284,11 @@
       "facebook_caption": "AJEEB MOHALLA: The Chaotic Street Argument | Warangal Diaries\n\nA comedic street scene from Warangal Diaries featuring a heated and humorous argument between neighbors in the 'Ajeeb Mohalla' series. Watch as local dialect and exaggerated reactions drive the funny interaction.\n\nCredit: Warangal Diaries\n\n#warangal #comedy #contentcreation #contentcreators #newcreator",
       "made": "2026-12-26T16:22:34.049406750Z",
       "posts": {
+        "youtube": {
+          "status": "gaveup",
+          "at": "2026-12-27T17:44:47.593373280Z",
+          "error": "newer shorts were ready"
+        },
         "instagram": {
           "status": "posted",
           "at": "2026-12-26T17:17:22.622777898Z",
@@ -314,7 +312,13 @@
       "instagram_caption": "When you get so lost in the chat that you forget where you are! 😂 Watch this funny moment from Warangal Diaries.\n\nCredit: Warangal Diaries\n\n#warangal #comedy #creatoreconomy #socialmediatips #instagramtips",
       "facebook_caption": "Warangal Diaries: The Bank Loan Mix-Up Comedy\n\nA hilarious scene from AJEEB MOHALLA where a character gets so engrossed in conversation that they forget they are at the bank, leading to a funny mix-up about loans and customers.\n\nCredit: Warangal Diaries\n\n#warangal #comedy #creatoreconomy #socialmediatips #instagramtips",
       "made": "2026-12-26T16:22:34.395932967Z",
-      "posts": {}
+      "posts": {
+        "youtube": {
+          "status": "gaveup",
+          "at": "2026-12-27T17:44:47.593373280Z",
+          "error": "newer shorts were ready"
+        }
+      }
     },
     {
       "id": "5Enqxu5CYn0-4",
@@ -558,6 +562,11 @@
       "facebook_caption": "Helicopter Refused to Drop: Red Light Mystery\n\nPilot Coyne attempts an auto-rotation to drop the Army helicopter after spotting a fast-moving red light, but the aircraft rapidly gains altitude instead. Have you ever experienced unexplained flight anomalies?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #viralvideos #foryoupage",
       "made": "2026-12-26T19:17:47.516636800Z",
       "posts": {
+        "youtube": {
+          "status": "gaveup",
+          "at": "2026-12-27T17:44:47.593373280Z",
+          "error": "newer shorts were ready"
+        },
         "facebook": {
           "status": "posted",
           "at": "2026-12-27T05:24:12.013395892Z",
@@ -577,6 +586,11 @@
       "facebook_caption": "700 Calls. Same Object. Phoenix Lights Mystery\n\nCouncilwoman Barwood launched a government investigation into the Phoenix Lights after 700 witnesses described the same object. But Governor Fife Symington stonewalled her. Do you think the government hides UFO evidence?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #instareels #reelsindia",
       "made": "2026-12-26T19:17:48.015871779Z",
       "posts": {
+        "youtube": {
+          "status": "gaveup",
+          "at": "2026-12-27T17:44:47.593373280Z",
+          "error": "newer shorts were ready"
+        },
         "facebook": {
           "status": "posted",
           "at": "2026-12-27T05:34:22.199523Z",
@@ -595,7 +609,13 @@
       "instagram_caption": "Absolute zero on a Geiger counter? 📉\n\nBen detects no background radiation while animals go silent. It matches the 2011 Cube witness report exactly.\n\nHave you ever felt a sudden, eerie silence?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #reelitfeelit #instagramreels",
       "facebook_caption": "Geiger Counter Hits Absolute Zero? 📉\n\nBen's Geiger counter reads absolute zero, defying cosmic background radiation. The sudden silence and animal behavior mirror the 2011 Cube sighting. Have you ever experienced unexplained silence?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #reelitfeelit #instagramreels",
       "made": "2026-12-26T19:17:48.556087070Z",
-      "posts": {}
+      "posts": {
+        "youtube": {
+          "status": "gaveup",
+          "at": "2026-12-27T17:44:47.593373280Z",
+          "error": "newer shorts were ready"
+        }
+      }
     },
     {
       "id": "hwQcpNVA9fY-1",
@@ -788,6 +808,110 @@
           "url": "https://www.instagram.com/reel/DhdRkWzhDND/"
         }
       }
+    },
+    {
+      "id": "AqLPujPSFbs-1",
+      "video_id": "AqLPujPSFbs",
+      "channel": "BeastBoyShub",
+      "number": 1,
+      "seconds": 20.0,
+      "title": "Lift mein monster ko bula liya? 😱 #Shorts",
+      "youtube_description": "BeastBoyShub ne galti se monster ko lift mein call kar diya. Ab woh upar jaane ki koshish kar raha hai. Kya woh safe bach payega?\n\nSource: GALTI SE MONSTER KO LIFT MEIN BULA LIYA! 😭 | The Last Elevator Horror Game — BeastBoyShub\nhttps://www.youtube.com/watch?v=AqLPujPSFbs\n\n#Shorts #beastboyshub #horror #gaming",
+      "instagram_caption": "Lift mein monster ko bula liya? 😱\n\nBeastBoyShub ka dar ka scene. Kya woh upar pahunch payega?\n\nAap kya karte? Comment karo.\n\nCredit: BeastBoyShub\n\n#beastboyshub #horror #gaming #viral #trending",
+      "facebook_caption": "Lift mein monster ko bula liya? 😱\n\nBeastBoyShub ne galti se monster ko lift mein call kar diya. Ab woh upar jaane ki koshish kar raha hai. Kya woh safe bach payega?\n\nCredit: BeastBoyShub\n\n#beastboyshub #horror #gaming #viral #trending",
+      "made": "2026-12-27T17:40:36.344542962Z",
+      "posts": {}
+    },
+    {
+      "id": "AqLPujPSFbs-2",
+      "video_id": "AqLPujPSFbs",
+      "channel": "BeastBoyShub",
+      "number": 2,
+      "seconds": 20.0,
+      "title": "Lift mein monster ko trade kar diya? 😱 #Shorts",
+      "youtube_description": "BeastBoyShub ne lift mein monster ko lekar trade karne ki koshish ki. Kya yeh move smart thi ya fatal? Aap kya karthe?\n\nSource: GALTI SE MONSTER KO LIFT MEIN BULA LIYA! 😭 | The Last Elevator Horror Game — BeastBoyShub\nhttps://www.youtube.com/watch?v=AqLPujPSFbs\n\n#Shorts #beastboyshub #horror #gaming",
+      "instagram_caption": "Lift mein monster ko trade kar diya? 😱\nBeastBoyShub ka big brain moment. Police uncle bhi aa gaye.\nAap kya karthe? Trade ya run?\n\nCredit: BeastBoyShub\n\n#beastboyshub #horror #gaming #reels #explorepage",
+      "facebook_caption": "Lift mein monster ko trade kar diya? 😱\n\nBeastBoyShub ne lift mein monster ko lekar trade karne ki koshish ki. Kya yeh move smart thi ya fatal? Aap kya karthe?\n\nCredit: BeastBoyShub\n\n#beastboyshub #horror #gaming #reels #explorepage",
+      "made": "2026-12-27T17:40:36.905783328Z",
+      "posts": {}
+    },
+    {
+      "id": "AqLPujPSFbs-3",
+      "video_id": "AqLPujPSFbs",
+      "channel": "BeastBoyShub",
+      "number": 3,
+      "seconds": 20.0,
+      "title": "Lift mein monster ko bula liya! 😱 #Shorts",
+      "youtube_description": "BeastBoyShub ne galti se monster ko lift mein call kar diya. Kya ye game sach mein itni scary thi? Comment mein batao.\n\nSource: GALTI SE MONSTER KO LIFT MEIN BULA LIYA! 😭 | The Last Elevator Horror Game — BeastBoyShub\nhttps://www.youtube.com/watch?v=AqLPujPSFbs\n\n#Shorts #beastboyshub #horror #gaming",
+      "instagram_caption": "Lift mein monster ko bula liya! 😱\n\nBeastBoyShub ka reaction dekh ke hairan reh jaoge. Kya aap bhi itni galti karte?\n\nAapko ye game kaisi lagi? 👇\n\nCredit: BeastBoyShub\n\n#beastboyshub #horror #gaming #viralreels #fyp",
+      "facebook_caption": "Lift mein monster ko bula liya! 😱\n\nBeastBoyShub ne galti se monster ko lift mein call kar diya. Kya ye game sach mein itni scary thi? Comment mein batao.\n\nCredit: BeastBoyShub\n\n#beastboyshub #horror #gaming #viralreels #fyp",
+      "made": "2026-12-27T17:40:37.310949449Z",
+      "posts": {}
+    },
+    {
+      "id": "AqLPujPSFbs-4",
+      "video_id": "AqLPujPSFbs",
+      "channel": "BeastBoyShub",
+      "number": 4,
+      "seconds": 20.0,
+      "title": "Lift mein Monster aa gaya! 😱 #Shorts",
+      "youtube_description": "BeastBoyShub ke Last Elevator Horror Game mein lift mein achanak se monster aur hot woman aa gayi. Kya aap bhi itni ghabra jaate ho? Comment karo!\n\nSource: GALTI SE MONSTER KO LIFT MEIN BULA LIYA! 😭 | The Last Elevator Horror Game — BeastBoyShub\nhttps://www.youtube.com/watch?v=AqLPujPSFbs\n\n#Shorts #beastboyshub #horror #gaming",
+      "instagram_caption": "Lift mein Monster aa gaya! 😱\n\nBeastBoyShub ka reaction dekho jab Stretchy aur Gym wale aaye. Kya aap safe the?\n\nAapko kaunsa character sabse zyada darata hai?\n\nCredit: BeastBoyShub\n\n#beastboyshub #horror #gaming #reelsinstagram #foryou",
+      "facebook_caption": "Lift mein Monster aa gaya! 😱\n\nBeastBoyShub ke Last Elevator Horror Game mein lift mein achanak se monster aur hot woman aa gayi. Kya aap bhi itni ghabra jaate ho? Comment karo!\n\nCredit: BeastBoyShub\n\n#beastboyshub #horror #gaming #reelsinstagram #foryou",
+      "made": "2026-12-27T17:40:37.722034874Z",
+      "posts": {}
+    },
+    {
+      "id": "W4lQvgfHkV4-1",
+      "video_id": "W4lQvgfHkV4",
+      "channel": "DiscoveryChannelInd",
+      "number": 1,
+      "seconds": 23.019999999999982,
+      "title": "Aliens Collaborating? First Time Ever Seen #Shorts",
+      "youtube_description": "Witnesses describe seeing Pleiadians and Little Greys working together in a terrifying encounter. Why would different alien species collaborate to create human-alien hybrids? Have you ever seen mixed alien groups?\n\nSource: Former Analysts Break Down Real UFO Footage! | UFO Witness S2 | Discovery Channel India — DiscoveryChannelInd\nhttps://www.youtube.com/watch?v=W4lQvgfHkV4\n\n#Shorts #discovery #ufo #aliens",
+      "instagram_caption": "Two alien species working together? 🛸\n\nWitnesses claim to have seen Pleiadians and Little Greys pinned to a slab. This is the first time investigators have found evidence of alien collaboration.\n\nWould you trust a hybrid created by two different species?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #aliens #trendingreels #explore",
+      "facebook_caption": "Aliens Collaborating? First Time Ever Seen\n\nWitnesses describe seeing Pleiadians and Little Greys working together in a terrifying encounter. Why would different alien species collaborate to create human-alien hybrids? Have you ever seen mixed alien groups?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #aliens #trendingreels #explore",
+      "made": "2026-12-27T17:44:46.206224922Z",
+      "posts": {}
+    },
+    {
+      "id": "W4lQvgfHkV4-2",
+      "video_id": "W4lQvgfHkV4",
+      "channel": "DiscoveryChannelInd",
+      "number": 2,
+      "seconds": 23.239900000000034,
+      "title": "Alien-Human Hybrids: She Was an Incubator #Shorts",
+      "youtube_description": "Former analysts break down footage of Ella, who realized she was surrounded by alien-human hybrid infants born from her own womb. Would you survive the horror of being used as an incubator?\n\nSource: Former Analysts Break Down Real UFO Footage! | UFO Witness S2 | Discovery Channel India — DiscoveryChannelInd\nhttps://www.youtube.com/watch?v=W4lQvgfHkV4\n\n#Shorts #discovery #ufo #paranormal",
+      "instagram_caption": "She thought it was a nursery, but the truth was terrifying.\n\nElla realized she was surrounded by alien-human hybrids and had been used as an incubator.\n\nCould you handle the shock of finding out your babies were hybrids? 👽\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #paranormal #viralvideos #foryoupage",
+      "facebook_caption": "Alien-Human Hybrids: She Was an Incubator\n\nFormer analysts break down footage of Ella, who realized she was surrounded by alien-human hybrid infants born from her own womb. Would you survive the horror of being used as an incubator?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #paranormal #viralvideos #foryoupage",
+      "made": "2026-12-27T17:44:46.566529999Z",
+      "posts": {}
+    },
+    {
+      "id": "W4lQvgfHkV4-3",
+      "video_id": "W4lQvgfHkV4",
+      "channel": "DiscoveryChannelInd",
+      "number": 3,
+      "seconds": 23.40000000000009,
+      "title": "Army Jeeps Appeared Out of Nowhere! 🚗 #Shorts",
+      "youtube_description": "Carolyn witnesses armed military jeeps suddenly appear in the foothills near Ponder, claiming they were tracking a UFO. Did the military know about the sighting? What do you think they were chasing?\n\nSource: Former Analysts Break Down Real UFO Footage! | UFO Witness S2 | Discovery Channel India — DiscoveryChannelInd\nhttps://www.youtube.com/watch?v=W4lQvgfHkV4\n\n#Shorts #discovery #ufo #mystery",
+      "instagram_caption": "Armed soldiers appeared out of thin air. 🚨\n\nCarolyn describes a tense standoff with military jeeps that weren't there 20 minutes prior. They seemed to be following something specific.\n\nDo you think the military was tracking a UFO or just patrolling? 👇\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #instareels #reelsindia",
+      "facebook_caption": "Army Jeeps Appeared Out of Nowhere! 🚗\n\nCarolyn witnesses armed military jeeps suddenly appear in the foothills near Ponder, claiming they were tracking a UFO. Did the military know about the sighting? What do you think they were chasing?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #instareels #reelsindia",
+      "made": "2026-12-27T17:44:47.024034435Z",
+      "posts": {}
+    },
+    {
+      "id": "W4lQvgfHkV4-4",
+      "video_id": "W4lQvgfHkV4",
+      "channel": "DiscoveryChannelInd",
+      "number": 4,
+      "seconds": 20.0,
+      "title": "Pregnant 8 weeks, but no fetus? 🤯 #Shorts",
+      "youtube_description": "Geraldine experienced multiple miscarriages where the fetus was completely missing, despite medical confirmation of pregnancy. Would you believe this unexplained phenomenon? What do you think happened?\n\nSource: Former Analysts Break Down Real UFO Footage! | UFO Witness S2 | Discovery Channel India — DiscoveryChannelInd\nhttps://www.youtube.com/watch?v=W4lQvgfHkV4\n\n#Shorts #discovery #ufo #mystery",
+      "instagram_caption": "She was 8 weeks pregnant, but the fetus was gone. 🤯\n\nGeraldine describes a terrifying pattern: every time she became pregnant, the fetus was missing after a miscarriage.\n\nHave you ever heard of a 'vanishing twin' or something similar? 👇\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #reelitfeelit #instagramreels",
+      "facebook_caption": "Pregnant 8 weeks, but no fetus? 🤯\n\nGeraldine experienced multiple miscarriages where the fetus was completely missing, despite medical confirmation of pregnancy. Would you believe this unexplained phenomenon? What do you think happened?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #reelitfeelit #instagramreels",
+      "made": "2026-12-27T17:44:47.580196145Z",
+      "posts": {}
     }
   ],
   "videos": {
@@ -1607,9 +1731,8 @@
       "url": "https://www.youtube.com/watch?v=AqLPujPSFbs",
       "published": "2026-12-27T07:41:02Z",
       "seconds": 0.0,
-      "status": "waiting",
-      "not_before": "2026-12-28T01:21:21.868156817Z",
-      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
+      "status": "used",
+      "used": "2026-12-27T17:40:37.724466912Z"
     },
     "AyTcaxn_COI": {
       "title": "GTA 6 Easter Egg Hunt! - The Final Flush, Missing Tourist, Mushroom, GTA Theme, Luchador",
@@ -2231,7 +2354,6 @@
       "published": "2026-12-26T20:30:18Z",
       "seconds": 0.0,
       "status": "waiting",
-      "not_before": "2026-12-28T03:14:02.543865440Z",
       "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "JGFtIcZDz00": {
@@ -3132,7 +3254,8 @@
       "url": "https://www.youtube.com/watch?v=W4lQvgfHkV4",
       "published": "2026-12-27T16:30:33Z",
       "seconds": 0.0,
-      "status": "waiting"
+      "status": "used",
+      "used": "2026-12-27T17:44:47.592263703Z"
     },
     "W7_4hVKh9WM": {
       "title": "GTA 6 PS5 Pro Gameplay Walkthrough, Part 12!",
@@ -4573,7 +4696,6 @@
       "published": "2026-12-27T09:07:16Z",
       "seconds": 0.0,
       "status": "waiting",
-      "not_before": "2026-12-28T01:48:14.535797534Z",
       "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "qFApxxdf8ss": {
