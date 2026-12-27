@@ -3,20 +3,21 @@
   "last_check": "2026-12-27T14:46:12.078420653Z",
   "login": "525ceaa2c78db169",
   "login_is_old": true,
-  "failures": 2,
+  "failures": 3,
   "pauses": {
     "YouTube": {
-      "until": "2026-12-27T14:47:27.861850769Z",
+      "until": "2026-12-27T16:13:59.717132872Z",
       "why": "The user has exceeded the number of videos they may upload. (uploadLimitExceeded)"
     },
     "downloads": {
-      "until": "2026-12-27T14:48:14.535797534Z",
+      "until": "2026-12-27T18:14:02.543865440Z",
       "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     }
   },
   "reported": {
     "YouTube": "2026-12-27",
     "channels": "2026-12-27",
+    "downloads": "2026-12-27",
     "login": "2026-12-27",
     "stock": "2026-12-26"
   },
@@ -2183,7 +2184,9 @@
       "url": "https://www.youtube.com/watch?v=JFv_rkh_Zvc",
       "published": "2026-12-26T20:30:18Z",
       "seconds": 0.0,
-      "status": "waiting"
+      "status": "waiting",
+      "not_before": "2026-12-28T03:14:02.543865440Z",
+      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "JGFtIcZDz00": {
       "title": "Can Big Ness's Gold Mining Operation Hit $1.2 Million? | Gold Rush S9 | Discovery Channel India",
