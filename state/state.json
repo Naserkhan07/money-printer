@@ -1,6 +1,6 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-27T16:42:44.769783337Z",
+  "last_check": "2026-12-27T17:59:26.010059076Z",
   "login": "e721eb426ca265a7",
   "login_is_old": false,
   "failures": 0,
@@ -866,7 +866,7 @@
       "video_id": "W4lQvgfHkV4",
       "channel": "DiscoveryChannelInd",
       "number": 1,
-      "seconds": 23.019999999999982,
+      "seconds": 23.019999999999985,
       "title": "Aliens Collaborating? First Time Ever Seen #Shorts",
       "youtube_description": "Witnesses describe seeing Pleiadians and Little Greys working together in a terrifying encounter. Why would different alien species collaborate to create human-alien hybrids? Have you ever seen mixed alien groups?\n\nSource: Former Analysts Break Down Real UFO Footage! | UFO Witness S2 | Discovery Channel India — DiscoveryChannelInd\nhttps://www.youtube.com/watch?v=W4lQvgfHkV4\n\n#Shorts #discovery #ufo #aliens",
       "instagram_caption": "Two alien species working together? 🛸\n\nWitnesses claim to have seen Pleiadians and Little Greys pinned to a slab. This is the first time investigators have found evidence of alien collaboration.\n\nWould you trust a hybrid created by two different species?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #aliens #trendingreels #explore",
@@ -879,7 +879,7 @@
       "video_id": "W4lQvgfHkV4",
       "channel": "DiscoveryChannelInd",
       "number": 2,
-      "seconds": 23.239900000000034,
+      "seconds": 23.23990000000003,
       "title": "Alien-Human Hybrids: She Was an Incubator #Shorts",
       "youtube_description": "Former analysts break down footage of Ella, who realized she was surrounded by alien-human hybrid infants born from her own womb. Would you survive the horror of being used as an incubator?\n\nSource: Former Analysts Break Down Real UFO Footage! | UFO Witness S2 | Discovery Channel India — DiscoveryChannelInd\nhttps://www.youtube.com/watch?v=W4lQvgfHkV4\n\n#Shorts #discovery #ufo #paranormal",
       "instagram_caption": "She thought it was a nursery, but the truth was terrifying.\n\nElla realized she was surrounded by alien-human hybrids and had been used as an incubator.\n\nCould you handle the shock of finding out your babies were hybrids? 👽\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #paranormal #viralvideos #foryoupage",
@@ -1970,6 +1970,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "EUZG94JzxxU": {
+      "title": "CHESS LARPER WORLD CHAMPIONSHIP",
+      "channel": "GothamChess",
+      "url": "https://www.youtube.com/watch?v=EUZG94JzxxU",
+      "published": "2026-12-27T17:46:34Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "Eh4uZ-DfI7U": {
       "title": "Who Really Killed the President in GTA VI?",
       "channel": "",
@@ -2865,6 +2873,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "Q8xn4ctxdxE": {
+      "title": "Can a D10 Turn a Gold Wash Plant 90 Degrees? | Gold Rush S9 E13 | Discovery Channel India",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=Q8xn4ctxdxE",
+      "published": "2026-12-27T17:30:32Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "QBM5dcVH2o8": {
       "title": "GTA 6 - All 24 Vice City Narcos Card Locations (Collectibles Guide)",
