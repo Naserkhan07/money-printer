@@ -1,6 +1,6 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-27T14:46:12.078420653Z",
+  "last_check": "2026-12-27T15:43:24.048845953Z",
   "login": "525ceaa2c78db169",
   "login_is_old": true,
   "failures": 3,
@@ -636,6 +636,11 @@
           "status": "posted",
           "at": "2026-12-27T13:47:28.196877573Z",
           "url": "https://www.instagram.com/reel/DhdEco5pEKz/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-27T15:42:46.317127738Z",
+          "url": "https://www.facebook.com/reel/2233152987586009/"
         }
       }
     },
@@ -749,7 +754,13 @@
       "instagram_caption": "He saw rock walls like an undersea UFO base. 🛸\n\nThe witness described a huge creature with triangular head and scary mantis-like claws.\n\nDo you believe in underwater alien bases? 👇\n\nCredit: DiscoveryChannelInd\n\n#discoverychannelind #ufo #aliens #reelitfeelit #instagramreels",
       "facebook_caption": "Undersea UFO Base? Witness Describes Scary Mantis Eyes\n\nA witness describes a massive structure with rock walls resembling an undersea UFO base. He also saw a creature with bulbous eyes and claw-like hands. Would you investigate this site in 2021?\n\nCredit: DiscoveryChannelInd\n\n#discoverychannelind #ufo #aliens #reelitfeelit #instagramreels",
       "made": "2026-12-27T06:31:59.201182707Z",
-      "posts": {}
+      "posts": {
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-27T15:42:08.017688151Z",
+          "url": "https://www.instagram.com/reel/DhdRkWzhDND/"
+        }
+      }
     }
   ],
   "videos": {
@@ -813,6 +824,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "-eUre-6kGto": {
+      "title": "World's Best-Kept Hidden Secrets | Expedition Unknown S1, S2, S4, S7 & S8 | Discovery Channel India",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=-eUre-6kGto",
+      "published": "2026-12-27T15:30:29Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "03dmDgyLQ5Y": {
       "title": "GTA 6 - 100% Walkthrough Part 10 | 4K Livestream [No Commentary]",
