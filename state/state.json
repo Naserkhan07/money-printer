@@ -1,6 +1,6 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-27T21:31:50.156225295Z",
+  "last_check": "2026-12-27T22:33:24.410123010Z",
   "login": "1bda17052de3821c",
   "login_is_old": false,
   "failures": 0,
@@ -5291,6 +5291,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "xP0YPRYFp1Q": {
+      "title": "Chilling Alien Encounters That Defy Logic! | UFO Witness S1 & S2 | Discovery Channel India",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=xP0YPRYFp1Q",
+      "published": "2026-12-27T22:00:35Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "xPC-827tTa0": {
       "title": "Finding the GIANT CRAB Easter Egg in GTA 6 (Free Roam)",
