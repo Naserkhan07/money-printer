@@ -1,6 +1,6 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-27T17:59:26.010059076Z",
+  "last_check": "2026-12-27T19:18:11.107097235Z",
   "login": "e721eb426ca265a7",
   "login_is_old": false,
   "failures": 0,
@@ -1760,14 +1760,6 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
-    },
-    "BMNzuQQL-qg": {
-      "title": "How?",
-      "channel": "GothamChess",
-      "url": "https://www.youtube.com/watch?v=BMNzuQQL-qg",
-      "published": "2026-12-20T18:55:32Z",
-      "seconds": 0.0,
-      "status": "waiting"
     },
     "BgIISP2mi3o": {
       "title": "I Stole The RAREST FERRARI in GTA 6",
@@ -3578,6 +3570,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "_DYHqpmYZPw": {
+      "title": "Josh Gates' Crew Risks Everything on Insane Cases! | Expedition X S2 | Discovery Channel India",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=_DYHqpmYZPw",
+      "published": "2026-12-27T18:30:29Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "_IYT-hvYfZ0": {
       "title": "BETRAYAL OF THE CENTURY | GTA VI",
