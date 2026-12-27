@@ -1,16 +1,16 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-27T12:26:58.817705096Z",
+  "last_check": "2026-12-27T13:48:07.543395856Z",
   "login": "525ceaa2c78db169",
   "login_is_old": true,
-  "failures": 1,
+  "failures": 2,
   "pauses": {
     "YouTube": {
-      "until": "2026-12-27T13:26:58.808395652Z",
+      "until": "2026-12-27T14:47:27.861850769Z",
       "why": "The user has exceeded the number of videos they may upload. (uploadLimitExceeded)"
     },
     "downloads": {
-      "until": "2026-12-27T13:41:21.868156817Z",
+      "until": "2026-12-27T14:48:14.535797534Z",
       "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     }
   },
@@ -630,7 +630,13 @@
       "instagram_caption": "She sacrificed her queen for this pawn.\n\nThe WGM from Kazakhstan breaks the position with a dagger move that restricts the king completely.\n\nWhat piece would you have sacrificed first?\n\nCredit: GothamChess\n\n#gothamchess #chess #puzzle #reels #explorepage",
       "facebook_caption": "Queen Sacrifice? The Pawn That Wins It All 🤯\n\nA WGM from Kazakhstan executes a brutal queen sacrifice in the World Chess Championship drama. She ignores the material loss to trap the king with a single pawn. Can you spot the mate in one?\n\nCredit: GothamChess\n\n#gothamchess #chess #puzzle #reels #explorepage",
       "made": "2026-12-27T06:28:11.435431748Z",
-      "posts": {}
+      "posts": {
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-27T13:47:28.196877573Z",
+          "url": "https://www.instagram.com/reel/DhdEco5pEKz/"
+        }
+      }
     },
     {
       "id": "hwQcpNVA9fY-3",
@@ -4500,7 +4506,9 @@
       "url": "https://www.youtube.com/watch?v=qCDxNER8XbE",
       "published": "2026-12-27T09:07:16Z",
       "seconds": 0.0,
-      "status": "waiting"
+      "status": "waiting",
+      "not_before": "2026-12-28T01:48:14.535797534Z",
+      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "qFApxxdf8ss": {
       "title": "Find Aliens in GTA 6",
