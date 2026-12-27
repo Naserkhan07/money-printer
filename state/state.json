@@ -1,6 +1,6 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-27T20:36:24.794548179Z",
+  "last_check": "2026-12-27T21:31:50.156225295Z",
   "login": "e721eb426ca265a7",
   "login_is_old": true,
   "failures": 0,
@@ -3350,6 +3350,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "XDRTnIl-WIA": {
+      "title": "Beyond the Map Mysterious Places Worth Exploring | Expedition Unknown S1, S2, S4, S7 & S8",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=XDRTnIl-WIA",
+      "published": "2026-12-27T20:30:00Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "XEwWmbgITco": {
       "title": "I STOLE MY DREAM CAR | GTA 6 GAMEPLAY #8",
