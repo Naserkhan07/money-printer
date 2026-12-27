@@ -1,11 +1,17 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-26T23:05:17.822725097Z",
+  "last_check": "2026-12-27T05:24:40.675673919Z",
   "login": "c4c2d1dd31ee6249",
-  "login_is_old": false,
-  "failures": 0,
-  "pauses": {},
+  "login_is_old": true,
+  "failures": 1,
+  "pauses": {
+    "downloads": {
+      "until": "2026-12-27T05:44:45.363417320Z",
+      "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
+    }
+  },
   "reported": {
+    "login": "2026-12-27",
     "stock": "2026-12-26"
   },
   "clips": [
@@ -410,7 +416,18 @@
       "instagram_caption": "He says this sound came from another dimension. 🎧\n\nRecorded during a prison tour in 2023, the audio has no logical explanation. The guide admits he has no idea what it was.\n\nWhat do you think made that noise?\n\nCredit: DiscoveryChannelInd\n\n#discovery #haunted #mystery #viral #trending",
       "facebook_caption": "Sound from Another Dimension? 🎧\n\nDuring a night tour of a prison in April 2023, a guide recorded a sound he describes as coming from another dimension. He admits he has no explanation for it. Have you ever heard something you couldn't explain?\n\nCredit: DiscoveryChannelInd\n\n#discovery #haunted #mystery #viral #trending",
       "made": "2026-12-26T18:48:47.604941434Z",
-      "posts": {}
+      "posts": {
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-27T05:21:09.909374431Z",
+          "url": "https://www.instagram.com/reel/DhcKgAuwqCf/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-27T05:21:41.498214200Z",
+          "url": "https://www.facebook.com/reel/1181236574864923/"
+        }
+      }
     },
     {
       "id": "_bh8qt-QWAM-2",
@@ -423,7 +440,13 @@
       "instagram_caption": "The GPS says we are right on top of it. 📍\n\nSearching for the ruins of the pontoon bridge in the dark woods. It’s easy to get lost here.\n\nWould you explore a site like this at night? 👇\n\nCredit: DiscoveryChannelInd\n\n#discovery #history #mystery #reels #explorepage",
       "facebook_caption": "Searching for the Ruins of Ebenezer Crossing at Night 🌑\n\nPhil and Heather navigate the heavily wooded creek to find the site where hundreds of enslaved people reportedly died. As night falls, they search for the ruins of the pontoon bridge cut by Union soldiers. Have you ever explored a place with such a dark history?\n\nCredit: DiscoveryChannelInd\n\n#discovery #history #mystery #reels #explorepage",
       "made": "2026-12-26T18:48:49.591132797Z",
-      "posts": {}
+      "posts": {
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-27T05:23:24.792156495Z",
+          "url": "https://www.facebook.com/reel/1707230874264399/"
+        }
+      }
     },
     {
       "id": "_bh8qt-QWAM-3",
@@ -462,7 +485,13 @@
       "instagram_caption": "NASA says they lost the Kecksburg evidence.\n\nTwo boxes of metal fragments have been missing since 1987. The files even name an eyewitness from 1965.\n\nDo you trust the government's story?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #trendingreels #explore",
       "facebook_caption": "NASA Lost Kecksburg Evidence? 🛸\n\nUFO Hunters reveal that NASA claims to have lost or destroyed all evidence from the Kecksburg crash, including metal fragments. Two boxes of debris have been missing since 1987. Do you believe the official narrative?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #trendingreels #explore",
       "made": "2026-12-26T19:17:46.697193245Z",
-      "posts": {}
+      "posts": {
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-27T05:22:35.779408153Z",
+          "url": "https://www.facebook.com/reel/1865851115347037/"
+        }
+      }
     },
     {
       "id": "0UxYjIXX63c-2",
@@ -475,7 +504,13 @@
       "instagram_caption": "The helicopter refused to drop. 🚁\n\nA red light approached at high speed, and the pilot tried to force a descent. Instead, the plane shot up.\n\nWhat would you do if your controls failed like this?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #viralvideos #foryoupage",
       "facebook_caption": "Helicopter Refused to Drop: Red Light Mystery\n\nPilot Coyne attempts an auto-rotation to drop the Army helicopter after spotting a fast-moving red light, but the aircraft rapidly gains altitude instead. Have you ever experienced unexplained flight anomalies?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #viralvideos #foryoupage",
       "made": "2026-12-26T19:17:47.516636800Z",
-      "posts": {}
+      "posts": {
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-27T05:24:12.013395892Z",
+          "url": "https://www.facebook.com/reel/1210257538649581/"
+        }
+      }
     },
     {
       "id": "0UxYjIXX63c-3",
@@ -3678,7 +3713,9 @@
       "url": "https://www.youtube.com/watch?v=hwQcpNVA9fY",
       "published": "2026-12-26T19:07:35Z",
       "seconds": 0.0,
-      "status": "waiting"
+      "status": "waiting",
+      "not_before": "2026-12-27T17:24:45.363417320Z",
+      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "hwSg39yIBGU": {
       "title": "🔴PLAYING GTA 6 RIGHT NOW GET IN HERE!",
