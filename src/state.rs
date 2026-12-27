@@ -6,7 +6,7 @@ use std::fs;
 use std::path::{Path, PathBuf};
 
 use anyhow::{Context, Result};
-use chrono::{DateTime, Duration, NaiveDate, Utc};
+use chrono::{DateTime, Duration, NaiveDate, NaiveTime, Utc};
 use chrono_tz::Tz;
 use serde::{Deserialize, Serialize};
 
@@ -175,10 +175,22 @@ impl State {
     }
 
     pub fn posted_on(&self, platform: Platform, day: NaiveDate, zone: Tz) -> u32 {
-        let on_day = |post: &&Post| {
-            post.status == PostStatus::Posted && post.at.with_timezone(&zone).date_naive() == day
-        };
-        self.clips.iter().filter_map(|clip| clip.posts.get(&platform)).filter(on_day).count() as u32
+        self.posted_at(platform, day, zone).len() as u32
+    }
+
+    /// The times of day at which shorts went out, the earliest first.
+    pub fn posted_at(&self, platform: Platform, day: NaiveDate, zone: Tz) -> Vec<NaiveTime> {
+        let mut times: Vec<NaiveTime> = self
+            .clips
+            .iter()
+            .filter_map(|clip| clip.posts.get(&platform))
+            .filter(|post| post.status == PostStatus::Posted)
+            .map(|post| post.at.with_timezone(&zone))
+            .filter(|at| at.date_naive() == day)
+            .map(|at| at.time())
+            .collect();
+        times.sort();
+        times
     }
 
     pub fn paused(&self, key: &str, now: DateTime<Utc>) -> Option<&Pause> {

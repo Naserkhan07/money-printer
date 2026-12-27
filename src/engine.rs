@@ -170,11 +170,11 @@ impl Engine<'_> {
             .iter()
             .map(|uploader| uploader.platform())
             .map(|platform| {
-                let posted = self.state.posted_on(platform, today, posting.timezone);
+                let posted = self.state.posted_at(platform, today, posting.timezone);
                 let due = if self.config.practice {
                     1
                 } else {
-                    to_post_now(now, posted, posting.times(platform), posting)
+                    to_post_now(now, &posted, platform, posting)
                 };
                 (platform, due.min(MOST_PER_RUN))
             })

@@ -254,7 +254,8 @@ pub fn problem(answer: &Answer) -> PostError {
     let why = if reason.is_empty() { why } else { format!("{why} ({reason})") };
     match reason.as_str() {
         // The channel itself has reached YouTube's limit for one day.
-        "uploadLimitExceeded" => PostError::Limit { hours: 6, why },
+        // It counts the last 24 hours, so there may be room for the next one soon.
+        "uploadLimitExceeded" => PostError::Limit { hours: 1, why },
         "quotaExceeded" | "dailyLimitExceeded" => PostError::Limit { hours: 6, why },
         "rateLimitExceeded" | "userRateLimitExceeded" | "uploadRateLimitExceeded" => {
             PostError::Limit { hours: 1, why }
@@ -323,7 +324,7 @@ mod tests {
         });
         let login = login(&address, "full");
         let error = youtube(&login, &address).post(&fake::file("full"), &fake::clip());
-        assert!(matches!(error, Err(PostError::Limit { hours: 6, .. })), "{error:?}");
+        assert!(matches!(error, Err(PostError::Limit { hours: 1, .. })), "{error:?}");
 
         let (address, _asked) = fake::serve(|_, _| {
             json(

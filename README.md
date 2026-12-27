@@ -60,7 +60,7 @@ The previews have no sound; **click a short to download it whole, with sound.**
    question, and five hashtags, three of them about the short itself. The creator is always named.
 6. **Posts when people watch:** in the morning, the evening and the night, never in the afternoon.
    YouTube and Instagram get most in the evening, Facebook in the morning. What was missed is made up
-   for later the same day.
+   for later the same day, on YouTube only within two hours: it limits the uploads of 24 hours.
 
 | | YouTube | Instagram | Facebook |
 | :--- | :---: | :---: | :---: |
