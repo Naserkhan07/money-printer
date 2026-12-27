@@ -1,6 +1,6 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-27T13:48:07.543395856Z",
+  "last_check": "2026-12-27T14:46:12.078420653Z",
   "login": "525ceaa2c78db169",
   "login_is_old": true,
   "failures": 2,
@@ -649,7 +649,13 @@
       "instagram_caption": "He just sent in the rook for nothing? 🤯\n\nEric Icy wins the queen with an absolutely sick tactical shot against Arjun. The pressure was everywhere, but this move sealed the game.\n\nCould you have found this sacrifice in a blitz game? 👇\n\nCredit: GothamChess\n\n#gothamchess #chess #grandmaster #viralreels #fyp",
       "facebook_caption": "Sick Rook Sacrifice Wins Queen! 🤯\n\nEric Icy executes a stunning rook sacrifice to win the queen against Arjun in the World Chess Championship. Can you spot the tactical genius in this move? What do you think of this play?\n\nCredit: GothamChess\n\n#gothamchess #chess #grandmaster #viralreels #fyp",
       "made": "2026-12-27T06:28:12.702678890Z",
-      "posts": {}
+      "posts": {
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-27T14:44:55.703730597Z",
+          "url": "https://www.instagram.com/reel/DhdLBenqlJF/"
+        }
+      }
     },
     {
       "id": "hwQcpNVA9fY-4",
@@ -704,6 +710,11 @@
           "status": "posted",
           "at": "2026-12-27T13:20:15.356840726Z",
           "url": "https://www.instagram.com/reel/DhdBVPrur8J/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-27T14:45:36.462720063Z",
+          "url": "https://www.facebook.com/reel/3345654282303315/"
         }
       }
     },
@@ -2285,14 +2296,6 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
-    },
-    "KYOtIolR4oA": {
-      "title": "THE CHOICE OF DEATH | Would You Rather",
-      "channel": "BeastBoyShub",
-      "url": "https://www.youtube.com/watch?v=KYOtIolR4oA",
-      "published": "2026-12-20T14:00:12Z",
-      "seconds": 0.0,
-      "status": "waiting"
     },
     "LMbea5SozeM": {
       "title": "Welcome to Vice City! GTA 6 LIVE with Mythpat",
