@@ -3,10 +3,10 @@
   "last_check": "2026-12-27T05:24:40.675673919Z",
   "login": "c4c2d1dd31ee6249",
   "login_is_old": true,
-  "failures": 1,
+  "failures": 2,
   "pauses": {
     "downloads": {
-      "until": "2026-12-27T05:44:45.363417320Z",
+      "until": "2026-12-27T07:04:11.910363420Z",
       "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     }
   },
@@ -5010,7 +5010,9 @@
       "url": "https://www.youtube.com/watch?v=yrPfJunwc5k",
       "published": "2026-12-26T22:00:29Z",
       "seconds": 0.0,
-      "status": "waiting"
+      "status": "waiting",
+      "not_before": "2026-12-27T18:04:11.910363420Z",
+      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "z4b1dhnsHus": {
       "title": "GTA 6 Mission #40 - Mami Knows Best (Chapter 3) [Full Walkthrough - PS5 4K]",
