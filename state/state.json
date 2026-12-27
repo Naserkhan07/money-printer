@@ -1,12 +1,12 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-27T11:29:09.817140441Z",
+  "last_check": "2026-12-27T12:26:58.817705096Z",
   "login": "525ceaa2c78db169",
   "login_is_old": false,
   "failures": 0,
   "pauses": {
     "YouTube": {
-      "until": "2026-12-27T12:23:18.344109450Z",
+      "until": "2026-12-27T13:26:58.808395652Z",
       "why": "The user has exceeded the number of videos they may upload. (uploadLimitExceeded)"
     }
   },
