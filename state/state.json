@@ -1,6 +1,6 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-27T19:18:11.107097235Z",
+  "last_check": "2026-12-27T20:36:24.794548179Z",
   "login": "e721eb426ca265a7",
   "login_is_old": false,
   "failures": 0,
@@ -2209,14 +2209,6 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
-    },
-    "HvfY1vjP0EQ": {
-      "title": "iShowSpeed vs World's Most Athletic Robots..",
-      "channel": "IShowSpeed",
-      "url": "https://www.youtube.com/watch?v=HvfY1vjP0EQ",
-      "published": "2026-12-20T19:59:50Z",
-      "seconds": 0.0,
-      "status": "waiting"
     },
     "HzzzoomJ-Os": {
       "title": "🔴 LIVE! - GTA 6 EARLY ACCESS with TYPICAL GAMER! (PS5 PRO)",
@@ -5455,6 +5447,14 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "zwyAmVVwOkY": {
+      "title": "Radar Locks On Objects Built Beyond Human Tech! | Aliens in Alaska S1 | Discovery Channel India",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=zwyAmVVwOkY",
+      "published": "2026-12-27T19:30:07Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "zyta2iLZF-0": {
       "title": "Fighting the DEVIL in GTA 6! (Easter Egg)",
