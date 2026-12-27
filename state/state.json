@@ -1,8 +1,8 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-27T08:18:12.499890781Z",
+  "last_check": "2026-12-27T09:38:43.601716372Z",
   "login": "a92d7a0d8808aca5",
-  "login_is_old": false,
+  "login_is_old": true,
   "failures": 0,
   "pauses": {
     "YouTube": {
@@ -4458,6 +4458,14 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "qCDxNER8XbE": {
+      "title": "Sita's Fierce Form Against Ravana | Itihasa: Ramayana Beyond Borders | Official Trailer",
+      "channel": "DiscoveryChannelInd",
+      "url": "https://www.youtube.com/watch?v=qCDxNER8XbE",
+      "published": "2026-12-27T09:07:16Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "qFApxxdf8ss": {
       "title": "Find Aliens in GTA 6",
