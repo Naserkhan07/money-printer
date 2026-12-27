@@ -58,13 +58,15 @@ The previews have no sound; **click a short to download it whole, with sound.**
    Its most important part is in the middle square, because Instagram shows only that in the feed.
 5. **Writes the texts:** a title, a description, a caption that opens with a hook and ends with a
    question, and five hashtags, three of them about the short itself. The creator is always named.
-6. **Posts when people watch:** YouTube in the afternoon and evening, Instagram mostly in the evening,
-   Facebook mostly in the morning. What was missed is made up for later the same day.
+6. **Posts when people watch:** in the morning, the evening and the night, never in the afternoon.
+   YouTube and Instagram get most in the evening, Facebook in the morning. What was missed is made up
+   for later the same day.
 
 | | YouTube | Instagram | Facebook |
 | :--- | :---: | :---: | :---: |
 | **Shorts a day** | 10 | 12 | 12 |
-| **Indian time** | 16:00 to 22:00 | 9:00 to 22:00, 9 of 12 from 17:00 | 7:00 to 21:00, 8 of 12 before 13:00 |
+| **Morning** (Indian time) | 8:00, 9:30 | 8:00, 9:00, 10:30 | 7:00 to 11:00: 7 |
+| **Evening and night** | 17:00 to 22:00: 8 | 17:00 to 22:00: 9 | 17:00 to 22:00: 5 |
 
 The shorts of the latest video always go out first. About a day's worth is kept ready behind them, so
 a day without downloads does not stop the posting. When something is wrong (an expired key, YouTube refusing downloads, fewer than 10

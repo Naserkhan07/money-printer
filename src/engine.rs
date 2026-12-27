@@ -465,10 +465,19 @@ impl Engine<'_> {
         }
     }
 
-    /// How many shorts the platform with the fewest has in hand: made in the last day, and all.
+    /// How many shorts the platform with the fewest has in hand: fresh ones, and all.
     fn shortest_stock(&self) -> (usize, usize) {
         let now = (self.clock)();
-        let fresh = |clip: &&Clip| now - clip.made < Span::days(1);
+        let of_today = |video: &Video| {
+            video.published.is_some_and(|published| now - published < Span::days(1))
+        };
+        // While a video of today waits, shorts of older ones do not count as fresh.
+        let today_waits =
+            self.next_video(now, false).is_some_and(|id| of_today(&self.state.videos[&id]));
+        let fresh = |clip: &&Clip| {
+            now - clip.made < Span::days(1)
+                && (!today_waits || self.state.videos.get(&clip.video_id).is_some_and(of_today))
+        };
         let platforms = self.config.platforms();
         let least = |count: &dyn Fn(Platform) -> usize| {
             platforms.iter().map(|platform| count(*platform)).min().unwrap_or(0)
@@ -888,11 +897,11 @@ mod tests {
         {
             let video = &test.state.videos[id.rsplit_once('-').unwrap().0];
             let hours = (*at - video.published.unwrap()).num_hours();
-            assert!(hours < 48, "{platform} got a video that was {hours} h old");
+            assert!(hours < 36, "{platform} got a video that was {hours} h old");
         }
-        // Three videos a day are needed. Very few more are downloaded in vain.
+        // Three videos a day are needed. A few more are the price for always having the latest.
         let downloads = test.world.downloads.get();
-        assert!(downloads <= 4 * 5, "{downloads} downloads in 4 days");
+        assert!(downloads <= 4 * 6, "{downloads} downloads in 4 days");
         let limit = Span::days(test.config.clips.newest_days + 1);
         let old = |v: &&Video| test.world.now.get() - v.published.unwrap() > limit;
         assert!(!test.state.videos.values().any(|v| old(&v)));
@@ -944,15 +953,18 @@ mod tests {
                 .filter(|file| file.extension().is_some_and(|ending| ending == "jpg"))
                 .collect()
         };
-        for clip in &test.state.clips {
-            fs::write(test.config.clips_folder().join(format!("{}.jpg", clip.id)), "x").unwrap();
-        }
-        assert!(!images(&test).is_empty());
         for _ in 0..2 * 48 {
+            for clip in &test.state.clips {
+                let video = test.config.clips_folder().join(format!("{}.mp4", clip.id));
+                if video.exists() {
+                    fs::write(video.with_extension("jpg"), "x").unwrap();
+                }
+            }
             test.run();
         }
+        assert!(!images(&test).is_empty());
         let given = test.world.thumbnails.borrow().clone();
-        assert!(!given.is_empty());
+        assert!(given.len() > 2 * 20, "{}", given.len());
         let posted = test.world.posted.borrow().clone();
         assert!(given.iter().all(|(platform, link)| {
             posted.iter().any(|(where_, id, _)| where_ == platform && link.ends_with(id.as_str()))

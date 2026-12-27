@@ -1,7 +1,8 @@
 //! When the next short is due.
 //!
 //! Every platform has its own times of day. A run only asks "how many should be out by now?" and
-//! posts what is missing, so late or missed runs are made up for by the next.
+//! posts what is missing, so late or missed runs are made up for by the next. Only during the quiet
+//! time of the day nothing goes out.
 
 use chrono::{DateTime, NaiveDate, NaiveTime, Utc};
 
@@ -22,6 +23,9 @@ pub fn next_time(posted: u32, times: &[NaiveTime]) -> Option<NaiveTime> {
 /// How many shorts this run should post, when `posted` are already out today.
 pub fn to_post_now(now: DateTime<Utc>, posted: u32, times: &[NaiveTime], posting: &Posting) -> u32 {
     let time = now.with_timezone(&posting.timezone).time();
+    if posting.is_quiet(time) {
+        return 0;
+    }
     let due = times.iter().filter(|at| **at <= time).count() as u32;
     due.saturating_sub(posted).min(MOST_PER_RUN)
 }
@@ -30,7 +34,7 @@ pub fn to_post_now(now: DateTime<Utc>, posted: u32, times: &[NaiveTime], posting
 mod tests {
     use super::*;
     use crate::config::{Config, Platform};
-    use chrono::{Duration, TimeZone};
+    use chrono::{Duration, TimeZone, Timelike};
 
     fn shipped() -> Posting {
         let text = include_str!("../channels.toml");
@@ -48,13 +52,30 @@ mod tests {
     fn a_short_goes_out_at_each_of_the_times() {
         let posting = shipped();
         let times = posting.times(Platform::YouTube);
-        assert_eq!(to_post_now(at(15, 59), 0, times, &posting), 0);
-        assert_eq!(to_post_now(at(16, 0), 0, times, &posting), 1);
-        assert_eq!(to_post_now(at(16, 30), 1, times, &posting), 0);
-        assert_eq!(to_post_now(at(18, 31), 1, times, &posting), 3);
+        assert_eq!(to_post_now(at(7, 59), 0, times, &posting), 0);
+        assert_eq!(to_post_now(at(8, 0), 0, times, &posting), 1);
+        assert_eq!(to_post_now(at(9, 0), 1, times, &posting), 0);
+        assert_eq!(to_post_now(at(19, 1), 2, times, &posting), 3);
         assert_eq!(to_post_now(at(23, 0), 10, times, &posting), 0);
-        assert_eq!(next_time(0, times), NaiveTime::from_hms_opt(16, 0, 0));
+        assert_eq!(next_time(0, times), NaiveTime::from_hms_opt(8, 0, 0));
         assert_eq!(next_time(10, times), None);
+    }
+
+    #[test]
+    fn nothing_goes_out_in_the_afternoon_not_even_what_was_missed() {
+        let posting = shipped();
+        for platform in Platform::ALL {
+            let times = posting.times(platform);
+            let morning = times.iter().filter(|time| time.hour() < 12).count() as u32;
+            assert!(morning >= 2, "{platform} posts in the morning");
+            assert!(times.iter().any(|time| time.hour() >= 21), "{platform} posts at night");
+            assert_eq!(to_post_now(at(11, 59), morning - 1, times, &posting), 1);
+            for minute in 0..5 * 60 {
+                let now = at(12, 0) + Duration::minutes(minute);
+                assert_eq!(to_post_now(now, 0, times, &posting), 0, "{platform} at {now}");
+            }
+            assert_eq!(to_post_now(at(17, 0), morning - 1, times, &posting), 2);
+        }
     }
 
     #[test]

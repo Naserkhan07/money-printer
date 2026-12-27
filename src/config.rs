@@ -68,6 +68,8 @@ pub struct Posting {
     pub youtube: Vec<NaiveTime>,
     pub instagram: Vec<NaiveTime>,
     pub facebook: Vec<NaiveTime>,
+    /// Nothing is posted between these two times. Empty when there is no such break.
+    pub quiet: Vec<NaiveTime>,
     /// Fewer than this in a day is reported as a problem.
     pub minimum_per_day: u32,
     pub timezone: Tz,
@@ -76,6 +78,10 @@ pub struct Posting {
 }
 
 impl Posting {
+    pub fn is_quiet(&self, time: NaiveTime) -> bool {
+        matches!(self.quiet[..], [from, to] if (from..=to).contains(&time))
+    }
+
     pub fn times(&self, platform: Platform) -> &[NaiveTime] {
         match platform {
             Platform::YouTube => &self.youtube,
@@ -98,6 +104,7 @@ impl Default for Posting {
             youtube: hours.clone(),
             instagram: hours.clone(),
             facebook: hours,
+            quiet: Vec::new(),
             minimum_per_day: 10,
             timezone: chrono_tz::Asia::Kolkata,
             gap_seconds: 20,
@@ -395,7 +402,15 @@ impl Config {
         if !tag.is_empty() && !Regex::new(r"^@[A-Za-z0-9._]{1,30}$").unwrap().is_match(tag) {
             bail!("channels.toml: instagram_tag has to look like @someone, but is {tag:?}");
         }
+        if !matches!(posting.quiet[..], []) && !matches!(posting.quiet[..], [from, to] if from < to)
+        {
+            bail!("channels.toml: posting.quiet has to be two times, the earlier one first");
+        }
         for platform in self.platforms() {
+            if let Some(time) = posting.times(platform).iter().find(|time| posting.is_quiet(**time))
+            {
+                bail!("channels.toml: {platform} has the time {time} inside posting.quiet");
+            }
             let per_day = posting.per_day(platform);
             if per_day > 25 {
                 bail!(

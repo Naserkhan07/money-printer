@@ -195,18 +195,19 @@ jobs:
     needs: round
     if: ${{ !cancelled() && !inputs.practice && github.ref_name == 'main' }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 25
     environment:
       name: pause
       deployment: false
     env:
       GH_REPO: ${{ github.repository }}
+      PAUSES: 5 15 30 60
     steps: &start
       - name: Start the next run
         run: |
           # GitHub does not always answer. Without the next run the bot would stand still for hours.
           ask() {
-            for pause in 5 15 30 60 0; do
+            for pause in $PAUSES 0; do
               if answer=$("$@"); then return 0; fi
               sleep "$pause"
             done
@@ -234,12 +235,14 @@ jobs:
           fi
           ask gh workflow run autopilot.yml --ref "$GITHUB_REF_NAME"
 
-  # Another computer tries it when the first one could not reach GitHub at all.
+  # Another computer takes over when the first one could not reach GitHub at all, and keeps trying
+  # for two hours. So the bot goes on by itself after an outage of GitHub, too.
   next-again:
     needs: next
-    if: ${{ !cancelled() && needs.next.result == 'failure' }}
+    if: ${{ !cancelled() && needs.next.result != 'success' && needs.next.result != 'skipped' }}
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 180
     env:
       GH_REPO: ${{ github.repository }}
+      PAUSES: 60 300 600 1200 1800 3600
     steps: *start

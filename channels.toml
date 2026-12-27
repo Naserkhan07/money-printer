@@ -11,11 +11,14 @@ instagram_tag = "@wzz.unfiltered"
 [posting]
 # When a short goes out on each platform, one short for each time. An empty list switches a
 # platform off. More than about 10 a day reached YouTube's own limit for the channel before.
-# Shorts and reels do best in the evening, posts on Facebook in the morning (studies of Buffer
-# from 2026: 1.8 million videos on YouTube, 9.6 million posts on Instagram, 14 million on Facebook).
-youtube = ["16:00", "17:00", "18:00", "18:30", "19:00", "19:30", "20:00", "20:45", "21:15", "22:00"]
-instagram = ["09:00", "12:00", "15:00", "17:00", "18:00", "18:30", "19:00", "19:30", "20:00", "20:45", "21:15", "22:00"]
-facebook = ["07:00", "08:00", "08:30", "09:00", "09:30", "10:00", "11:00", "12:30", "17:00", "18:30", "20:00", "21:00"]
+# Everything goes out in the morning, the evening and the night. Shorts and reels do best in the
+# evening, posts on Facebook in the morning (studies of Buffer from 2026: 1.8 million videos on
+# YouTube, 9.6 million posts on Instagram, 14 million on Facebook).
+youtube = ["08:00", "09:30", "17:00", "18:00", "19:00", "19:30", "20:00", "20:45", "21:15", "22:00"]
+instagram = ["08:00", "09:00", "10:30", "17:00", "18:00", "18:30", "19:00", "19:30", "20:00", "20:45", "21:15", "22:00"]
+facebook = ["07:00", "08:00", "08:30", "09:00", "09:30", "10:00", "11:00", "17:00", "18:30", "20:00", "21:00", "22:00"]
+# Between these two times nothing is posted at all. What was missed waits until after it.
+quiet = ["12:00", "16:59"]
 # Fewer than this on a day is reported as a problem on the next day.
 minimum_per_day = 10
 timezone = "Asia/Kolkata"
