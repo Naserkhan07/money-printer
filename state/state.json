@@ -1,6 +1,6 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-27T05:24:40.675673919Z",
+  "last_check": "2026-12-27T08:18:12.499890781Z",
   "login": "a92d7a0d8808aca5",
   "login_is_old": false,
   "failures": 0,
@@ -1497,6 +1497,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "AqLPujPSFbs": {
+      "title": "GALTI SE MONSTER KO LIFT MEIN BULA LIYA! 😭 | The Last Elevator Horror Game",
+      "channel": "BeastBoyShub",
+      "url": "https://www.youtube.com/watch?v=AqLPujPSFbs",
+      "published": "2026-12-27T07:41:02Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "AyTcaxn_COI": {
       "title": "GTA 6 Easter Egg Hunt! - The Final Flush, Missing Tourist, Mushroom, GTA Theme, Luchador",
