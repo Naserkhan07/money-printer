@@ -3,11 +3,11 @@
   "last_check": "2026-12-28T03:58:11.239464687Z",
   "login": "b46f565e6a0506eb",
   "login_is_old": true,
-  "failures": 1,
+  "failures": 2,
   "pauses": {
     "downloads": {
-      "until": "2026-12-28T04:45:10.853060434Z",
-      "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
+      "until": "2026-12-28T05:52:41.073274156Z",
+      "why": "Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
     }
   },
   "reported": {
@@ -875,7 +875,13 @@
       "instagram_caption": "Lift mein monster ko bula liya! 😱\n\nBeastBoyShub ka reaction dekh ke hairan reh jaoge. Kya aap bhi itni galti karte?\n\nAapko ye game kaisi lagi? 👇\n\nCredit: BeastBoyShub\n\n#beastboyshub #horror #gaming #viralreels #fyp",
       "facebook_caption": "Lift mein monster ko bula liya! 😱\n\nBeastBoyShub ne galti se monster ko lift mein call kar diya. Kya ye game sach mein itni scary thi? Comment mein batao.\n\nCredit: BeastBoyShub\n\n#beastboyshub #horror #gaming #viralreels #fyp",
       "made": "2026-12-27T17:40:37.310949449Z",
-      "posts": {}
+      "posts": {
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-28T04:51:27.877372313Z",
+          "url": "https://www.facebook.com/reel/2129863214373532/"
+        }
+      }
     },
     {
       "id": "AqLPujPSFbs-4",
@@ -5356,7 +5362,9 @@
       "url": "https://www.youtube.com/watch?v=xP0YPRYFp1Q",
       "published": "2026-12-27T22:00:35Z",
       "seconds": 0.0,
-      "status": "waiting"
+      "status": "waiting",
+      "not_before": "2026-12-28T16:52:41.073274156Z",
+      "note": "Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
     },
     "xPC-827tTa0": {
       "title": "Finding the GIANT CRAB Easter Egg in GTA 6 (Free Roam)",
