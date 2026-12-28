@@ -1,6 +1,6 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-28T10:34:56.407323314Z",
+  "last_check": "2026-12-28T11:54:44.740944850Z",
   "login": "ab55a1e66c2f1597",
   "login_is_old": false,
   "failures": 0,
@@ -1031,7 +1031,13 @@
       "instagram_caption": "He was one move away from losing. 😳\n\nMagnus Carlsen finds a miracle save against Prog in a complex rook endgame.\n\nDid you see the f3 move coming?\n\nCredit: GothamChess\n\n#gothamchess #carlsen #chess #viral #trending",
       "facebook_caption": "Magnus Carlsen Saves a Lost Endgame? 😱\n\nMagnus Carlsen was down a full pawn against Prog in a critical endgame. He made a surprising move that saved the position when he was this close to losing. Can you spot the key defensive resource?\n\nCredit: GothamChess\n\n#gothamchess #carlsen #chess #viral #trending",
       "made": "2026-12-28T05:26:04.895733543Z",
-      "posts": {}
+      "posts": {
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-28T11:54:20.914477932Z",
+          "url": "https://www.facebook.com/reel/2304770743724308/"
+        }
+      }
     },
     {
       "id": "EUZG94JzxxU-2",
@@ -1084,6 +1090,16 @@
       "facebook_caption": "Sucked into another world by blue light beings\n\nKateria describes being paralyzed as a bright light pulled her spirit out of her body. She witnessed 20-foot tall electric beings in a strange dimension. Have you ever felt your consciousness leave your body?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #paranormal #trendingreels #explore",
       "made": "2026-12-28T05:29:05.337803102Z",
       "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-28T11:53:11.120354218Z",
+          "url": "https://www.youtube.com/shorts/pXqAUjSzAkU"
+        },
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-28T11:53:43.440003955Z",
+          "url": "https://www.instagram.com/reel/DhfcOSTzoXs/"
+        },
         "facebook": {
           "status": "posted",
           "at": "2026-12-28T05:55:21.344447867Z",
@@ -1253,6 +1269,14 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "0lwuxhjlat4": {
+      "title": "ANDY NE MUJHE BHI BIGAAD DIYA 🤣💨 | GTA 6 Part 20",
+      "channel": "BeastBoyShub",
+      "url": "https://www.youtube.com/watch?v=0lwuxhjlat4",
+      "published": "2026-12-28T11:32:08Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "0r7M6YgQNQ4": {
       "title": "CARRYMINATI PLAYS GTA 6 #3😎",
