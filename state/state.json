@@ -1,15 +1,10 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-28T16:12:31.145570893Z",
+  "last_check": "2026-12-28T17:16:04.184578929Z",
   "login": "dfdbedbba30b730d",
   "login_is_old": true,
   "failures": 0,
-  "pauses": {
-    "YouTube": {
-      "until": "2026-12-28T16:44:25.625508442Z",
-      "why": "The user has exceeded the number of videos they may upload. (uploadLimitExceeded)"
-    }
-  },
+  "pauses": {},
   "reported": {
     "YouTube": "2026-12-28",
     "channels": "2026-12-28",
@@ -1187,6 +1182,11 @@
       "facebook_caption": "Loses in 10 Moves After Scintillating Run\n\nMagnus Carlsen explains how Leon lost to Fabiano Caruana in just 10 moves after a hype-filled win. Have you ever played with house money and crashed?\n\nCredit: GothamChess\n\n#gothamchess #carlsen #chess #viralreels #fyp",
       "made": "2026-12-28T05:26:06.425891293Z",
       "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-28T17:13:48.135797488Z",
+          "url": "https://www.youtube.com/shorts/8XzKCsjQKV4"
+        },
         "instagram": {
           "status": "posted",
           "at": "2026-12-28T15:44:26.029833080Z",
@@ -1206,6 +1206,11 @@
       "facebook_caption": "Carlsen's King Runs Alone? 😳\n\nMagnus Carlsen walks his king across the board to promote a pawn after defeating Grandelius and Machun. Have you ever seen a king do this mid-game?\n\nCredit: GothamChess\n\n#gothamchess #carlsen #chess #reelsinstagram #foryou",
       "made": "2026-12-28T05:26:10.323795205Z",
       "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-28T17:15:32.254876533Z",
+          "url": "https://www.youtube.com/shorts/-Gc9VNbf-PQ"
+        },
         "instagram": {
           "status": "posted",
           "at": "2026-12-28T16:40:48.961751167Z",
@@ -1399,6 +1404,11 @@
       "facebook_caption": "Andy ka acting fail ho gaya? 🤣\n\nBeastBoyShub aur Andy GTA 6 Part 20 mein promo shoot kar rahe hain. Andy ka selfie banane ka drama aur uska weird acting moment dekh kar hasi nahi rukegi. Aapko Andy ka performance kaisa laga?\n\nCredit: BeastBoyShub\n\n#beastboyshub #gta6 #gaming #viralreels #fyp",
       "made": "2026-12-28T13:33:39.908097130Z",
       "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-28T17:14:37.590052590Z",
+          "url": "https://www.youtube.com/shorts/ZhFFpfRX9X0"
+        },
         "instagram": {
           "status": "posted",
           "at": "2026-12-28T16:12:00.227574791Z",
