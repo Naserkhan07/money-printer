@@ -37,13 +37,14 @@ pub struct Engine<'a> {
     pub problems: Vec<String>,
 }
 
-impl Engine<'_> {
+impl<'a> Engine<'a> {
     pub fn round(&mut self) -> Result<()> {
         let started = Instant::now();
         let now = (self.clock)();
         self.state.started.get_or_insert(now);
         self.look_after_old_posts();
         self.look_after_lost_files();
+        self.drop_removed_channels();
         self.check_yesterday();
 
         // Posting comes first; making new shorts can take a while.
@@ -82,6 +83,12 @@ impl Engine<'_> {
         if self.state.reported.insert(kind.to_string(), today) != Some(today) {
             self.problems.push(text.to_string());
         }
+    }
+
+    /// The names of the channels that are switched on. They live as long as the settings do.
+    fn active_names(&self) -> BTreeSet<&'a str> {
+        let config = self.config;
+        config.active_channels().map(|channel| channel.name.as_str()).collect()
     }
 
     fn file_of(&self, clip: &Clip) -> PathBuf {
@@ -130,6 +137,24 @@ impl Engine<'_> {
             if let Some(video) = self.state.videos.get_mut(&id) {
                 video.status = VideoStatus::Waiting;
                 video.used = None;
+            }
+        }
+    }
+
+    /// Shorts that were finished before their channel was taken out of the settings are not posted
+    /// any more. What the user asked for by hand is.
+    fn drop_removed_channels(&mut self) {
+        let now = (self.clock)();
+        let active = self.active_names();
+        for clip in &mut self.state.clips {
+            let video = self.state.videos.get(&clip.video_id);
+            if !video.is_some_and(|v| !v.first && !active.contains(v.channel.as_str())) {
+                continue;
+            }
+            for platform in self.config.platforms() {
+                if clip.wanted_on(platform) {
+                    clip.posts.insert(platform, gave_up(now, "its channel was removed"));
+                }
             }
         }
     }
@@ -372,12 +397,16 @@ impl Engine<'_> {
         published.is_some_and(|time| now - time < Span::days(self.config.clips.newest_days))
     }
 
-    /// Only the latest videos are wanted. One that nobody used in time is dropped.
+    /// Only the latest videos of the channels in the settings are wanted. One that nobody used in
+    /// time is dropped.
     fn forget_old_videos(&mut self) {
         let now = (self.clock)();
+        let active = self.active_names();
         let mut videos = std::mem::take(&mut self.state.videos);
         videos.retain(|_, video| {
-            video.status != VideoStatus::Waiting || video.first || self.is_new(video.published, now)
+            video.status != VideoStatus::Waiting
+                || video.first
+                || active.contains(video.channel.as_str()) && self.is_new(video.published, now)
         });
         self.state.videos = videos;
     }
@@ -608,8 +637,7 @@ impl Engine<'_> {
                 *last = used.max(*last);
             }
         }
-        let active: BTreeSet<&str> =
-            self.config.active_channels().map(|channel| channel.name.as_str()).collect();
+        let active = self.active_names();
         self.state
             .videos
             .iter()
@@ -1068,6 +1096,34 @@ mod tests {
             test.run();
         }
         assert_eq!(test.count(Platform::Facebook, 27), 12);
+    }
+
+    #[test]
+    fn nothing_more_is_posted_from_a_channel_that_was_removed() {
+        let mut test = Test::new("removed");
+        for _ in 0..20 {
+            test.run();
+        }
+        // Every channel with shorts that are finished, but not out yet. The next one would be theirs.
+        let platforms = test.config.platforms();
+        let waiting = test.state.clips.iter().filter(|clip| !clip.finished(&platforms));
+        let removed: BTreeSet<String> = waiting.map(|clip| clip.channel.clone()).collect();
+        assert!(!removed.is_empty());
+        test.config.channels.retain(|channel| !removed.contains(&channel.name));
+        let before = test.world.posted.borrow().len();
+        for _ in 0..2 * 48 {
+            test.run();
+        }
+        let posted = test.world.posted.borrow();
+        assert!(posted.len() > before + 20);
+        for (platform, id, _) in &posted[before..] {
+            let video = &test.state.videos[id.rsplit_once('-').unwrap().0];
+            assert!(!removed.contains(&video.channel), "{platform} still got {id}");
+        }
+        let left = |v: &Video| removed.contains(&v.channel) && v.status == VideoStatus::Waiting;
+        assert!(!test.state.videos.values().any(left));
+        let mut clips = test.state.clips.iter();
+        assert!(clips.all(|c| !removed.contains(&c.channel) || c.finished(&platforms)));
     }
 
     #[test]

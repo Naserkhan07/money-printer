@@ -53,7 +53,7 @@ whisper_model = "whisper-large-v3-turbo"
 gemini_model = "gemini-2.5-flash"
 
 # ---------------------------------------------------------------- channels
-# The 18 creators in the README.
+# The 17 creators in the README.
 
 [[channels]]
 name = "MrBeast"
@@ -102,10 +102,6 @@ id = "UCj22tfcQrWG7EMEKS0qLeEg"
 [[channels]]
 name = "Warangal Diaries"
 id = "UCWSyWK6oS5VL3RrJZuWsdSA"
-
-[[channels]]
-name = "DiscoveryChannelInd"
-id = "UCBLF5teKEUzTN5gZ2zgR0kQ"
 
 [[channels]]
 name = "Shakeel Bhai"

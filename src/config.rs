@@ -499,7 +499,7 @@ mod tests {
             config.active_channels().map(|c| (c.id.clone(), c.name.clone())).collect();
         named.sort();
         active.sort();
-        assert_eq!(named.len(), 18);
+        assert_eq!(named.len(), 17);
         assert_eq!(named, active);
     }
 

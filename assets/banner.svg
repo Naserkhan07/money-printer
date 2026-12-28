@@ -71,7 +71,7 @@
     <rect width="250" height="110" rx="12" fill="url(#cardBg)" stroke="#334155" stroke-width="1.2" />
     <rect x="18" y="18" width="36" height="36" rx="8" fill="#EF4444" opacity="0.15" />
     <text x="36" y="42" font-family="Arial" font-size="20" text-anchor="middle" fill="#EF4444">📺</text>
-    <text x="66" y="36" class="card-title">18 Creator Feeds</text>
+    <text x="66" y="36" class="card-title">17 Creator Feeds</text>
     <text x="66" y="52" class="card-desc">MrBeast, Speed, etc.</text>
     <text x="20" y="90" class="card-desc" font-size="12">Real-time uploads &amp; RSS polling</text>
   </g>

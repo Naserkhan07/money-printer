@@ -21,7 +21,7 @@
   <a href="#samples">Samples</a> ·
   <a href="#how-it-works">How it works</a> ·
   <a href="#the-subtitles">Subtitles</a> ·
-  <a href="#the-18-channels">Channels</a> ·
+  <a href="#the-17-channels">Channels</a> ·
   <a href="#set-it-up-on-github">Set it up</a> ·
   <a href="#run-it-on-your-own-computer">On your computer</a> ·
   <a href="#the-code">Code</a>
@@ -45,7 +45,7 @@ The previews have no sound; **click a short to download it whole, with sound.**
 
 <img src="assets/how-it-works.svg" alt="One long video becomes four shorts: 10 a day go to YouTube, 12 to Instagram and 12 to Facebook" width="100%" />
 
-1. **Finds new videos.** It looks at the 18 channels below once an hour and leaves out shorts and live
+1. **Finds new videos.** It looks at the 17 channels below once an hour and leaves out shorts and live
    streams. The latest video always goes first, nothing older than 7 days is used, and no video is used
    twice.
 2. **Picks the best moments.** Whisper writes down every word with its time. An AI gives points to
@@ -80,7 +80,7 @@ Every phrase pops in, settles and keeps growing slowly, and each word appears wh
 looks change from phrase to phrase: one colored word, a whole colored line, a slanted line, or only an
 outline. Size and colors are in [`channels.toml`](channels.toml) under `[look]`.
 
-## The 18 channels
+## The 17 channels
 
 | # | Creator | Channel ID | YouTube Handle | Category |
 | :---: | :--- | :--- | :--- | :--- |
@@ -96,12 +96,11 @@ outline. Size and colors are in [`channels.toml`](channels.toml) under `[look]`.
 | 10 | **Samay Raina** | `UCAov2BBv1ZJav0c_yHEciAw` | [`@SamayRainaOfficial`](https://www.youtube.com/channel/UCAov2BBv1ZJav0c_yHEciAw) | Standup Comedy / Reality |
 | 11 | **CarryMinati** | `UCj22tfcQrWG7EMEKS0qLeEg` | [`@CarryMinati`](https://www.youtube.com/channel/UCj22tfcQrWG7EMEKS0qLeEg) | Satire / Parody / Podcasts |
 | 12 | **Warangal Diaries** | `UCWSyWK6oS5VL3RrJZuWsdSA` | [`@WarangalDiaries`](https://www.youtube.com/channel/UCWSyWK6oS5VL3RrJZuWsdSA) | Regional Comedy / Skits |
-| 13 | **DiscoveryChannelInd** | `UCBLF5teKEUzTN5gZ2zgR0kQ` | [`@discoverychannelind`](https://www.youtube.com/channel/UCBLF5teKEUzTN5gZ2zgR0kQ) | Wild Encounters / Expeditions |
-| 14 | **Shakeel Bhai** | `UCAkMKodEd1z5lDo-e0MY5WA` | [`@shakeelbhaiofficial`](https://www.youtube.com/channel/UCAkMKodEd1z5lDo-e0MY5WA) | Street Food / Cooking Comedy |
-| 15 | **Grox** | `UCK5vUVoJsEVc7JeXQ8XiX7w` | [`@groxmc`](https://www.youtube.com/channel/UCK5vUVoJsEVc7JeXQ8XiX7w) | Minecraft Challenges |
-| 16 | **Wemmbu** | `UCkzzNLnuM-VsATWC53ehwOQ` | [`@wemmbumc`](https://www.youtube.com/channel/UCkzzNLnuM-VsATWC53ehwOQ) | Minecraft Battles |
-| 17 | **FlameFrags** | `UCvYPobTo42NM36X7VC4dLhA` | [`@flamefragsmc`](https://www.youtube.com/channel/UCvYPobTo42NM36X7VC4dLhA) | Minecraft Tournaments |
-| 18 | **Donut** | `UCL6JmiMXKoXS6bpP1D3bk8g` | [`@donut`](https://www.youtube.com/channel/UCL6JmiMXKoXS6bpP1D3bk8g) | Automotive / Restoration / Racing |
+| 13 | **Shakeel Bhai** | `UCAkMKodEd1z5lDo-e0MY5WA` | [`@shakeelbhaiofficial`](https://www.youtube.com/channel/UCAkMKodEd1z5lDo-e0MY5WA) | Street Food / Cooking Comedy |
+| 14 | **Grox** | `UCK5vUVoJsEVc7JeXQ8XiX7w` | [`@groxmc`](https://www.youtube.com/channel/UCK5vUVoJsEVc7JeXQ8XiX7w) | Minecraft Challenges |
+| 15 | **Wemmbu** | `UCkzzNLnuM-VsATWC53ehwOQ` | [`@wemmbumc`](https://www.youtube.com/channel/UCkzzNLnuM-VsATWC53ehwOQ) | Minecraft Battles |
+| 16 | **FlameFrags** | `UCvYPobTo42NM36X7VC4dLhA` | [`@flamefragsmc`](https://www.youtube.com/channel/UCvYPobTo42NM36X7VC4dLhA) | Minecraft Tournaments |
+| 17 | **Donut** | `UCL6JmiMXKoXS6bpP1D3bk8g` | [`@donut`](https://www.youtube.com/channel/UCL6JmiMXKoXS6bpP1D3bk8g) | Automotive / Restoration / Racing |
 
 Add or switch off channels in [`channels.toml`](channels.toml). All other settings are there too:
 shorts per day, times, length, colors.
