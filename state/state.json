@@ -1,19 +1,13 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
   "last_check": "2026-12-28T12:57:22.672857891Z",
-  "login": "ab55a1e66c2f1597",
-  "login_is_old": true,
-  "failures": 2,
-  "pauses": {
-    "downloads": {
-      "until": "2026-12-28T13:57:28.823985935Z",
-      "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
-    }
-  },
+  "login": "dfdbedbba30b730d",
+  "login_is_old": false,
+  "failures": 0,
+  "pauses": {},
   "reported": {
     "YouTube": "2026-12-27",
     "channels": "2026-12-28",
-    "login": "2026-12-28",
     "stock": "2026-12-26",
     "yesterday": "2026-12-28"
   },
@@ -942,6 +936,11 @@
       "facebook_caption": "Lift mein monster ko trade kar diya? 😱\n\nBeastBoyShub ne lift mein monster ko lekar trade karne ki koshish ki. Kya yeh move smart thi ya fatal? Aap kya karthe?\n\nCredit: BeastBoyShub\n\n#beastboyshub #horror #gaming #reels #explorepage",
       "made": "2026-12-27T17:40:36.905783328Z",
       "posts": {
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-28T13:24:21.528276859Z",
+          "url": "https://www.instagram.com/reel/DhfmmKOg4jd/"
+        },
         "facebook": {
           "status": "posted",
           "at": "2026-12-28T03:31:40.468905030Z",
@@ -979,7 +978,13 @@
       "instagram_caption": "Lift mein Monster aa gaya! 😱\n\nBeastBoyShub ka reaction dekho jab Stretchy aur Gym wale aaye. Kya aap safe the?\n\nAapko kaunsa character sabse zyada darata hai?\n\nCredit: BeastBoyShub\n\n#beastboyshub #horror #gaming #reelsinstagram #foryou",
       "facebook_caption": "Lift mein Monster aa gaya! 😱\n\nBeastBoyShub ke Last Elevator Horror Game mein lift mein achanak se monster aur hot woman aa gayi. Kya aap bhi itni ghabra jaate ho? Comment karo!\n\nCredit: BeastBoyShub\n\n#beastboyshub #horror #gaming #reelsinstagram #foryou",
       "made": "2026-12-27T17:40:37.722034874Z",
-      "posts": {}
+      "posts": {
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-28T13:24:59.170727885Z",
+          "url": "https://www.facebook.com/reel/1174067795363282/"
+        }
+      }
     },
     {
       "id": "W4lQvgfHkV4-1",
@@ -1280,6 +1285,110 @@
           "error": "its channel was removed"
         }
       }
+    },
+    {
+      "id": "0lwuxhjlat4-1",
+      "video_id": "0lwuxhjlat4",
+      "channel": "BeastBoyShub",
+      "number": 1,
+      "seconds": 33.66,
+      "title": "Police ko kaise bypass kiya? GTA 6 🤣 #Shorts",
+      "youtube_description": "BeastBoyShub GTA 6 Part 20 mein police ke beech se nikalne ki koshish karta hai. Kya uska plan fail hoga ya wo escape ho jayega? Comment mein batao!\n\nSource: ANDY NE MUJHE BHI BIGAAD DIYA 🤣💨 | GTA 6 Part 20 — BeastBoyShub\nhttps://www.youtube.com/watch?v=0lwuxhjlat4\n\n#Shorts #beastboyshub #gta6 #gaming",
+      "instagram_caption": "Police ke beech se nikalna mushkil hai? 🚔\nBeastBoyShub GTA 6 mein try karta hai aur sab kuch bigad deta hai.\nAapke hisaab se kya galti hui? 👇\n\nCredit: BeastBoyShub\n\n#beastboyshub #gta6 #gaming #viral #trending",
+      "facebook_caption": "Police ko kaise bypass kiya? GTA 6 🤣\n\nBeastBoyShub GTA 6 Part 20 mein police ke beech se nikalne ki koshish karta hai. Kya uska plan fail hoga ya wo escape ho jayega? Comment mein batao!\n\nCredit: BeastBoyShub\n\n#beastboyshub #gta6 #gaming #viral #trending",
+      "made": "2026-12-28T13:33:38.332919171Z",
+      "posts": {}
+    },
+    {
+      "id": "0lwuxhjlat4-2",
+      "video_id": "0lwuxhjlat4",
+      "channel": "BeastBoyShub",
+      "number": 2,
+      "seconds": 30.08000000000004,
+      "title": "Andy ne mujhe bhi bigaad diya? 🤣 #Shorts",
+      "youtube_description": "GTA 6 Part 20 mein Andy ne kya kiya? BeastBoyShub ka reaction dekho. Kya aapko bhi ye moment funny laga?\n\nSource: ANDY NE MUJHE BHI BIGAAD DIYA 🤣💨 | GTA 6 Part 20 — BeastBoyShub\nhttps://www.youtube.com/watch?v=0lwuxhjlat4\n\n#Shorts #beastboyshub #gta6 #gaming",
+      "instagram_caption": "Andy ne mujhe bhi bigaad diya? 🤣\nGTA 6 Part 20 ka ye scene dekh ke hasi nahi ruki. BeastBoyShub ka full reaction must watch.\nAapko kaunsa part sabse zyada pasand aaya?\n\nCredit: BeastBoyShub\n\n#beastboyshub #gta6 #gaming #reels #explorepage",
+      "facebook_caption": "Andy ne mujhe bhi bigaad diya? 🤣\n\nGTA 6 Part 20 mein Andy ne kya kiya? BeastBoyShub ka reaction dekho. Kya aapko bhi ye moment funny laga?\n\nCredit: BeastBoyShub\n\n#beastboyshub #gta6 #gaming #reels #explorepage",
+      "made": "2026-12-28T13:33:39.021510364Z",
+      "posts": {}
+    },
+    {
+      "id": "0lwuxhjlat4-3",
+      "video_id": "0lwuxhjlat4",
+      "channel": "BeastBoyShub",
+      "number": 3,
+      "seconds": 28.17980000000034,
+      "title": "Andy ka acting fail ho gaya? 🤣 #Shorts",
+      "youtube_description": "BeastBoyShub aur Andy GTA 6 Part 20 mein promo shoot kar rahe hain. Andy ka selfie banane ka drama aur uska weird acting moment dekh kar hasi nahi rukegi. Aapko Andy ka performance kaisa laga?\n\nSource: ANDY NE MUJHE BHI BIGAAD DIYA 🤣💨 | GTA 6 Part 20 — BeastBoyShub\nhttps://www.youtube.com/watch?v=0lwuxhjlat4\n\n#Shorts #beastboyshub #gta6 #gaming",
+      "instagram_caption": "Andy ne promo shoot mein kya kar diya? 🤣\n\nBeastBoyShub ne Andy ko selfie lene ke liye bola, par phir uska acting moment aaya jo pure clip ko funny bana deta hai.\n\nAapko Andy ka acting skill kitna star rating degi?\n\nCredit: BeastBoyShub\n\n#beastboyshub #gta6 #gaming #viralreels #fyp",
+      "facebook_caption": "Andy ka acting fail ho gaya? 🤣\n\nBeastBoyShub aur Andy GTA 6 Part 20 mein promo shoot kar rahe hain. Andy ka selfie banane ka drama aur uska weird acting moment dekh kar hasi nahi rukegi. Aapko Andy ka performance kaisa laga?\n\nCredit: BeastBoyShub\n\n#beastboyshub #gta6 #gaming #viralreels #fyp",
+      "made": "2026-12-28T13:33:39.908097130Z",
+      "posts": {}
+    },
+    {
+      "id": "0lwuxhjlat4-4",
+      "video_id": "0lwuxhjlat4",
+      "channel": "BeastBoyShub",
+      "number": 4,
+      "seconds": 23.220000000000027,
+      "title": "Sky Painted With Audacity? 🤣 #Shorts",
+      "youtube_description": "BeastBoyShub flies low in GTA 6, dumping smoke and calling it decentralized advertising. Is this toxic pollution or just pure chaos? What would you spray in the sky?\n\nSource: ANDY NE MUJHE BHI BIGAAD DIYA 🤣💨 | GTA 6 Part 20 — BeastBoyShub\nhttps://www.youtube.com/watch?v=0lwuxhjlat4\n\n#Shorts #beastboyshub #gta6 #gaming",
+      "instagram_caption": "Paint the sky the color of Audacity. 🎨\n\nBeastBoyShub turns pollution into a marketing strategy in GTA 6. It's chaotic, toxic, and hilarious.\n\nWould you call this art or just bad air quality?\n\nCredit: BeastBoyShub\n\n#beastboyshub #gta6 #gaming #reelsinstagram #foryou",
+      "facebook_caption": "Sky Painted With Audacity? 🤣\n\nBeastBoyShub flies low in GTA 6, dumping smoke and calling it decentralized advertising. Is this toxic pollution or just pure chaos? What would you spray in the sky?\n\nCredit: BeastBoyShub\n\n#beastboyshub #gta6 #gaming #reelsinstagram #foryou",
+      "made": "2026-12-28T13:33:40.508361567Z",
+      "posts": {}
+    },
+    {
+      "id": "MjadgkqoWzs-1",
+      "video_id": "MjadgkqoWzs",
+      "channel": "GothamChess",
+      "number": 1,
+      "seconds": 37.17999999999995,
+      "title": "2300 vs 2400 Bullet: IM Shocked #Shorts",
+      "youtube_description": "GothamChess reacts to a bullet game between a 2300 and a 2400 rated player. The International Master is stunned by the quality of play. Would you believe this wasn't staged?\n\nSource: FUNNIEST GUESS THE ELO OF ALL TIME — GothamChess\nhttps://www.youtube.com/watch?v=MjadgkqoWzs\n\n#Shorts #gothamchess #chess #bullet",
+      "instagram_caption": "A 2300 just embarrassed a 2400 in bullet chess. 🤯\n\nGothamChess is shocked by the skill level shown in this rapid game. It’s straight up embarrassing for the higher-rated player.\n\nWhat rating do you think the winner actually has?\n\nCredit: GothamChess\n\n#gothamchess #chess #bullet #trendingreels #explore",
+      "facebook_caption": "2300 vs 2400 Bullet: IM Shocked\n\nGothamChess reacts to a bullet game between a 2300 and a 2400 rated player. The International Master is stunned by the quality of play. Would you believe this wasn't staged?\n\nCredit: GothamChess\n\n#gothamchess #chess #bullet #trendingreels #explore",
+      "made": "2026-12-28T13:41:24.715369443Z",
+      "posts": {}
+    },
+    {
+      "id": "MjadgkqoWzs-2",
+      "video_id": "MjadgkqoWzs",
+      "channel": "GothamChess",
+      "number": 2,
+      "seconds": 43.40003999999999,
+      "title": "Triple Rook Sacrifice? The Greatest Guess Ever #Shorts",
+      "youtube_description": "GothamChess reacts to a viewer's insane guess of a triple combo rook sacrifice. Is this the greatest guess in the history of the game? Would you have seen that mate coming?\n\nSource: FUNNIEST GUESS THE ELO OF ALL TIME — GothamChess\nhttps://www.youtube.com/watch?v=MjadgkqoWzs\n\n#Shorts #gothamchess #chess #puzzle",
+      "instagram_caption": "He guessed a triple rook sacrifice. 🤯\n\nGothamChess is speechless after this viewer predicted a Queen H7 and Rook H5 double mate. It might be the best guess of all time.\n\nCould you have found that move?\n\nCredit: GothamChess\n\n#gothamchess #chess #puzzle #viralvideos #foryoupage",
+      "facebook_caption": "Triple Rook Sacrifice? The Greatest Guess Ever\n\nGothamChess reacts to a viewer's insane guess of a triple combo rook sacrifice. Is this the greatest guess in the history of the game? Would you have seen that mate coming?\n\nCredit: GothamChess\n\n#gothamchess #chess #puzzle #viralvideos #foryoupage",
+      "made": "2026-12-28T13:41:25.248442237Z",
+      "posts": {}
+    },
+    {
+      "id": "MjadgkqoWzs-3",
+      "video_id": "MjadgkqoWzs",
+      "channel": "GothamChess",
+      "number": 3,
+      "seconds": 52.7800000000002,
+      "title": "How did a 900 spot Bishop C3? 🤯 #Shorts",
+      "youtube_description": "GothamChess is completely baffled by a 1800-rated game where players perform like 2300s. He asks how a 900-rated player could spot such a precise move. Have you ever seen a low-rated player play this well?\n\nSource: FUNNIEST GUESS THE ELO OF ALL TIME — GothamChess\nhttps://www.youtube.com/watch?v=MjadgkqoWzs\n\n#Shorts #gothamchess #chess #puzzle",
+      "instagram_caption": "A 900-rated player just played like a 2300. 🤯\n\nGothamChess is struggling to explain how someone with that rating spotted Bishop C3. It’s truly unfathomable.\n\nWhat’s the best move you’ve ever seen from a beginner?\n\nCredit: GothamChess\n\n#gothamchess #chess #puzzle #instareels #reelsindia",
+      "facebook_caption": "How did a 900 spot Bishop C3? 🤯\n\nGothamChess is completely baffled by a 1800-rated game where players perform like 2300s. He asks how a 900-rated player could spot such a precise move. Have you ever seen a low-rated player play this well?\n\nCredit: GothamChess\n\n#gothamchess #chess #puzzle #instareels #reelsindia",
+      "made": "2026-12-28T13:41:26.337708047Z",
+      "posts": {}
+    },
+    {
+      "id": "MjadgkqoWzs-4",
+      "video_id": "MjadgkqoWzs",
+      "channel": "GothamChess",
+      "number": 4,
+      "seconds": 39.56000000000017,
+      "title": "Mate in 1? The Queen D4 Blunder 😱 #Shorts",
+      "youtube_description": "GothamChess reacts to a wild guess-the-elo moment where a player misses a forced mate after Queen d4. Did you see the winning move before the reveal? Let us know in the comments.\n\nSource: FUNNIEST GUESS THE ELO OF ALL TIME — GothamChess\nhttps://www.youtube.com/watch?v=MjadgkqoWzs\n\n#Shorts #gothamchess #chess #puzzle",
+      "instagram_caption": "He had mate on the board and missed it? 😳\n\nWatch this chaotic guess-the-elo clip from GothamChess. The reaction to that Queen d2 check is priceless.\n\nWhat was your Elo when you first saw a mate in 1?\n\nCredit: GothamChess\n\n#gothamchess #chess #puzzle #reelitfeelit #instagramreels",
+      "facebook_caption": "Mate in 1? The Queen D4 Blunder 😱\n\nGothamChess reacts to a wild guess-the-elo moment where a player misses a forced mate after Queen d4. Did you see the winning move before the reveal? Let us know in the comments.\n\nCredit: GothamChess\n\n#gothamchess #chess #puzzle #reelitfeelit #instagramreels",
+      "made": "2026-12-28T13:41:27.401746121Z",
+      "posts": {}
     }
   ],
   "videos": {
@@ -1403,9 +1512,8 @@
       "url": "https://www.youtube.com/watch?v=0lwuxhjlat4",
       "published": "2026-12-28T11:32:08Z",
       "seconds": 0.0,
-      "status": "waiting",
-      "not_before": "2026-12-29T00:26:34.330019966Z",
-      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
+      "status": "used",
+      "used": "2026-12-28T13:33:40.581357415Z"
     },
     "0r7M6YgQNQ4": {
       "title": "CARRYMINATI PLAYS GTA 6 #3😎",
@@ -2862,7 +2970,8 @@
       "url": "https://www.youtube.com/watch?v=MjadgkqoWzs",
       "published": "2026-12-24T18:40:30Z",
       "seconds": 0.0,
-      "status": "waiting"
+      "status": "used",
+      "used": "2026-12-28T13:41:27.426681713Z"
     },
     "Ml_-mTV__rA": {
       "title": "Breaking GTA 6 and finding Speedrun Strats - Chapter 3 (Second Playthrough)",
@@ -3293,7 +3402,6 @@
       "published": "2026-12-25T05:11:03Z",
       "seconds": 0.0,
       "status": "waiting",
-      "not_before": "2026-12-29T00:57:28.823985935Z",
       "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "Sv1_DptbiYE": {
