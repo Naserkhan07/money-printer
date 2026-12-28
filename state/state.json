@@ -2,7 +2,7 @@
   "started": "2026-12-26T14:54:57.207036018Z",
   "last_check": "2026-12-28T16:12:31.145570893Z",
   "login": "dfdbedbba30b730d",
-  "login_is_old": false,
+  "login_is_old": true,
   "failures": 0,
   "pauses": {
     "YouTube": {
@@ -1205,7 +1205,13 @@
       "instagram_caption": "The king just decided to do it himself. 🤯\n\nCarlsen walks his king all the way to d8 to promote a pawn after a strong win.\n\nHave you ever seen a king run like this?\n\nCredit: GothamChess\n\n#gothamchess #carlsen #chess #reelsinstagram #foryou",
       "facebook_caption": "Carlsen's King Runs Alone? 😳\n\nMagnus Carlsen walks his king across the board to promote a pawn after defeating Grandelius and Machun. Have you ever seen a king do this mid-game?\n\nCredit: GothamChess\n\n#gothamchess #carlsen #chess #reelsinstagram #foryou",
       "made": "2026-12-28T05:26:10.323795205Z",
-      "posts": {}
+      "posts": {
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-28T16:40:48.961751167Z",
+          "url": "https://www.instagram.com/reel/Dhf9FFeu_1u/"
+        }
+      }
     },
     {
       "id": "xP0YPRYFp1Q-1",
@@ -1373,6 +1379,11 @@
           "status": "posted",
           "at": "2026-12-28T14:38:08.494388923Z",
           "url": "https://www.instagram.com/reel/DhfvIo6OFdO/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-28T16:41:27.626356327Z",
+          "url": "https://www.facebook.com/reel/3859575680866028/"
         }
       }
     },
