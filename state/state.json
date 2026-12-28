@@ -1,6 +1,6 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-28T19:06:30.709847764Z",
+  "last_check": "2026-12-28T20:01:36.815984509Z",
   "login": "dfdbedbba30b730d",
   "login_is_old": true,
   "failures": 1,
@@ -1990,14 +1990,6 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
-    },
-    "5_4WS58JiGI": {
-      "title": "MITTENS vs GOTHAM CHESS INSANE BATTLE",
-      "channel": "GothamChess",
-      "url": "https://www.youtube.com/watch?v=5_4WS58JiGI",
-      "published": "2026-12-21T19:53:14Z",
-      "seconds": 0.0,
-      "status": "waiting"
     },
     "5deRemcYu5M": {
       "title": "GTA Online 2 Will Be Delayed - Rockstar News #gta6 #gtavi #gtaonline",
