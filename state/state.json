@@ -1,13 +1,19 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-28T17:16:04.184578929Z",
+  "last_check": "2026-12-28T18:11:23.479566311Z",
   "login": "dfdbedbba30b730d",
   "login_is_old": true,
-  "failures": 0,
-  "pauses": {},
+  "failures": 1,
+  "pauses": {
+    "downloads": {
+      "until": "2026-12-28T18:31:29.585271199Z",
+      "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
+    }
+  },
   "reported": {
     "YouTube": "2026-12-28",
     "channels": "2026-12-28",
+    "login": "2026-12-28",
     "stock": "2026-12-26",
     "yesterday": "2026-12-28"
   },
@@ -4811,14 +4817,6 @@
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
     },
-    "lD4hM0P7hBI": {
-      "title": "Minecraft Speedrunner VS 6 Hunters FINALE REMATCH",
-      "channel": "Dream",
-      "url": "https://www.youtube.com/watch?v=lD4hM0P7hBI",
-      "published": "2026-12-21T17:30:08Z",
-      "seconds": 0.0,
-      "status": "waiting"
-    },
     "lDaAuJRMdcs": {
       "title": "GTA 6 PS5 Pro Gameplay Walkthrough, Part 14!",
       "channel": "",
@@ -5609,6 +5607,16 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "vi3Kq_F83WQ": {
+      "title": "MAGNUS CARLSEN LOSES THE WORLD CHESS CHAMPIONSHIP",
+      "channel": "GothamChess",
+      "url": "https://www.youtube.com/watch?v=vi3Kq_F83WQ",
+      "published": "2026-12-28T17:28:14Z",
+      "seconds": 0.0,
+      "status": "waiting",
+      "not_before": "2026-12-29T06:11:29.585271199Z",
+      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "vmUzrN1S4aY": {
       "title": "SUPERCAR RACING IN VICE CITY! | GTA 6 GAMEPLAY #6",
