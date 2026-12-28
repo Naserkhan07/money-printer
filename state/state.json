@@ -3,11 +3,17 @@
   "last_check": "2026-12-28T11:54:44.740944850Z",
   "login": "ab55a1e66c2f1597",
   "login_is_old": true,
-  "failures": 0,
-  "pauses": {},
+  "failures": 1,
+  "pauses": {
+    "downloads": {
+      "until": "2026-12-28T12:46:34.330019966Z",
+      "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
+    }
+  },
   "reported": {
     "YouTube": "2026-12-27",
     "channels": "2026-12-28",
+    "login": "2026-12-28",
     "stock": "2026-12-26",
     "yesterday": "2026-12-28"
   },
@@ -555,6 +561,11 @@
           "at": "2026-12-28T05:29:06.458455561Z",
           "error": "newer shorts were ready"
         },
+        "instagram": {
+          "status": "gaveup",
+          "at": "2026-12-28T12:26:31.812087240Z",
+          "error": "its channel was removed"
+        },
         "facebook": {
           "status": "posted",
           "at": "2026-12-27T05:35:16.324963981Z",
@@ -608,6 +619,11 @@
           "at": "2026-12-27T17:44:47.593373280Z",
           "error": "newer shorts were ready"
         },
+        "instagram": {
+          "status": "gaveup",
+          "at": "2026-12-28T12:26:31.812087240Z",
+          "error": "its channel was removed"
+        },
         "facebook": {
           "status": "posted",
           "at": "2026-12-27T05:24:12.013395892Z",
@@ -632,6 +648,11 @@
           "at": "2026-12-27T17:44:47.593373280Z",
           "error": "newer shorts were ready"
         },
+        "instagram": {
+          "status": "gaveup",
+          "at": "2026-12-28T12:26:31.812087240Z",
+          "error": "its channel was removed"
+        },
         "facebook": {
           "status": "posted",
           "at": "2026-12-27T05:34:22.199523Z",
@@ -655,6 +676,16 @@
           "status": "gaveup",
           "at": "2026-12-27T17:44:47.593373280Z",
           "error": "newer shorts were ready"
+        },
+        "instagram": {
+          "status": "gaveup",
+          "at": "2026-12-28T12:26:31.812087240Z",
+          "error": "its channel was removed"
+        },
+        "facebook": {
+          "status": "gaveup",
+          "at": "2026-12-28T12:26:31.812087240Z",
+          "error": "its channel was removed"
         }
       }
     },
@@ -824,6 +855,11 @@
       "facebook_caption": "I just knew that child was mine. 🤯\n\nA witness describes two blonde figures in white robes who silently handed a child to her. She felt an instant, unspoken connection. Have you ever felt a bond with a stranger instantly?\n\nCredit: DiscoveryChannelInd\n\n#discoverychannelind #ufo #mystery #instareels #reelsindia",
       "made": "2026-12-27T06:31:58.741150780Z",
       "posts": {
+        "youtube": {
+          "status": "gaveup",
+          "at": "2026-12-28T12:26:31.812087240Z",
+          "error": "its channel was removed"
+        },
         "instagram": {
           "status": "posted",
           "at": "2026-12-27T14:15:52.606941496Z",
@@ -848,10 +884,20 @@
       "facebook_caption": "Undersea UFO Base? Witness Describes Scary Mantis Eyes\n\nA witness describes a massive structure with rock walls resembling an undersea UFO base. He also saw a creature with bulbous eyes and claw-like hands. Would you investigate this site in 2021?\n\nCredit: DiscoveryChannelInd\n\n#discoverychannelind #ufo #aliens #reelitfeelit #instagramreels",
       "made": "2026-12-27T06:31:59.201182707Z",
       "posts": {
+        "youtube": {
+          "status": "gaveup",
+          "at": "2026-12-28T12:26:31.812087240Z",
+          "error": "its channel was removed"
+        },
         "instagram": {
           "status": "posted",
           "at": "2026-12-27T15:42:08.017688151Z",
           "url": "https://www.instagram.com/reel/DhdRkWzhDND/"
+        },
+        "facebook": {
+          "status": "gaveup",
+          "at": "2026-12-28T12:26:31.812087240Z",
+          "error": "its channel was removed"
         }
       }
     },
@@ -976,6 +1022,11 @@
       "facebook_caption": "Alien-Human Hybrids: She Was an Incubator\n\nFormer analysts break down footage of Ella, who realized she was surrounded by alien-human hybrid infants born from her own womb. Would you survive the horror of being used as an incubator?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #paranormal #viralvideos #foryoupage",
       "made": "2026-12-27T17:44:46.566529999Z",
       "posts": {
+        "youtube": {
+          "status": "gaveup",
+          "at": "2026-12-28T12:26:31.812087240Z",
+          "error": "its channel was removed"
+        },
         "instagram": {
           "status": "posted",
           "at": "2026-12-28T05:19:55.704175181Z",
@@ -1000,6 +1051,16 @@
       "facebook_caption": "Army Jeeps Appeared Out of Nowhere! 🚗\n\nCarolyn witnesses armed military jeeps suddenly appear in the foothills near Ponder, claiming they were tracking a UFO. Did the military know about the sighting? What do you think they were chasing?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #instareels #reelsindia",
       "made": "2026-12-27T17:44:47.024034435Z",
       "posts": {
+        "youtube": {
+          "status": "gaveup",
+          "at": "2026-12-28T12:26:31.812087240Z",
+          "error": "its channel was removed"
+        },
+        "instagram": {
+          "status": "gaveup",
+          "at": "2026-12-28T12:26:31.812087240Z",
+          "error": "its channel was removed"
+        },
         "facebook": {
           "status": "posted",
           "at": "2026-12-28T04:24:44.174321270Z",
@@ -1018,7 +1079,23 @@
       "instagram_caption": "She was 8 weeks pregnant, but the fetus was gone. 🤯\n\nGeraldine describes a terrifying pattern: every time she became pregnant, the fetus was missing after a miscarriage.\n\nHave you ever heard of a 'vanishing twin' or something similar? 👇\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #reelitfeelit #instagramreels",
       "facebook_caption": "Pregnant 8 weeks, but no fetus? 🤯\n\nGeraldine experienced multiple miscarriages where the fetus was completely missing, despite medical confirmation of pregnancy. Would you believe this unexplained phenomenon? What do you think happened?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #reelitfeelit #instagramreels",
       "made": "2026-12-27T17:44:47.580196145Z",
-      "posts": {}
+      "posts": {
+        "youtube": {
+          "status": "gaveup",
+          "at": "2026-12-28T12:26:31.812087240Z",
+          "error": "its channel was removed"
+        },
+        "instagram": {
+          "status": "gaveup",
+          "at": "2026-12-28T12:26:31.812087240Z",
+          "error": "its channel was removed"
+        },
+        "facebook": {
+          "status": "gaveup",
+          "at": "2026-12-28T12:26:31.812087240Z",
+          "error": "its channel was removed"
+        }
+      }
     },
     {
       "id": "EUZG94JzxxU-1",
@@ -1118,7 +1195,23 @@
       "instagram_caption": "Two small figures tried to drag him off his bed. 😱\n\nHe couldn't scream or move. Now, Ben Hansen digs into the secrets of Dulce, New Mexico.\n\nWould you stay in that room tonight?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #aliens #viralvideos #foryoupage",
       "facebook_caption": "They tried to pull me off the bed! 😱\n\nA witness describes two small 'star people' trying to drag him from his bed while he was paralyzed. Ben Hansen investigates if Dulce, New Mexico hides a human-alien genetic lab. Have you ever felt watched in your sleep?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #aliens #viralvideos #foryoupage",
       "made": "2026-12-28T05:29:05.755230767Z",
-      "posts": {}
+      "posts": {
+        "youtube": {
+          "status": "gaveup",
+          "at": "2026-12-28T12:26:31.812087240Z",
+          "error": "its channel was removed"
+        },
+        "instagram": {
+          "status": "gaveup",
+          "at": "2026-12-28T12:26:31.812087240Z",
+          "error": "its channel was removed"
+        },
+        "facebook": {
+          "status": "gaveup",
+          "at": "2026-12-28T12:26:31.812087240Z",
+          "error": "its channel was removed"
+        }
+      }
     },
     {
       "id": "xP0YPRYFp1Q-3",
@@ -1131,7 +1224,23 @@
       "instagram_caption": "She realized her babies were alien hybrids 👽\n\nElla says she was used as an incubator and tagged since childhood.\n\nCould you handle knowing this about your past?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #aliens #instareels #reelsindia",
       "facebook_caption": "She was used as an alien incubator 🤯\n\nElla reveals she was surrounded by alien-human hybrid infants born from her own womb. She claims they tagged her from a young age. Would you believe this story?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #aliens #instareels #reelsindia",
       "made": "2026-12-28T05:29:06.075412656Z",
-      "posts": {}
+      "posts": {
+        "youtube": {
+          "status": "gaveup",
+          "at": "2026-12-28T12:26:31.812087240Z",
+          "error": "its channel was removed"
+        },
+        "instagram": {
+          "status": "gaveup",
+          "at": "2026-12-28T12:26:31.812087240Z",
+          "error": "its channel was removed"
+        },
+        "facebook": {
+          "status": "gaveup",
+          "at": "2026-12-28T12:26:31.812087240Z",
+          "error": "its channel was removed"
+        }
+      }
     },
     {
       "id": "xP0YPRYFp1Q-4",
@@ -1144,7 +1253,23 @@
       "instagram_caption": "He didn't find a wreck, he found this. 🥚\n\nZamora saw a white egg object and thought it was a car. His first instinct was to rush over to help.\n\nWhat would you do if you saw that?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #reelitfeelit #instagramreels",
       "facebook_caption": "White Egg Object: What Did Zamora See? 🥚\n\nZamora arrived expecting an exploded shack but found a mysterious white egg-shaped object instead. He thought it was a vehicle that turned over. Would you have rushed to help?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #reelitfeelit #instagramreels",
       "made": "2026-12-28T05:29:06.441448640Z",
-      "posts": {}
+      "posts": {
+        "youtube": {
+          "status": "gaveup",
+          "at": "2026-12-28T12:26:31.812087240Z",
+          "error": "its channel was removed"
+        },
+        "instagram": {
+          "status": "gaveup",
+          "at": "2026-12-28T12:26:31.812087240Z",
+          "error": "its channel was removed"
+        },
+        "facebook": {
+          "status": "gaveup",
+          "at": "2026-12-28T12:26:31.812087240Z",
+          "error": "its channel was removed"
+        }
+      }
     }
   ],
   "videos": {
@@ -1276,7 +1401,9 @@
       "url": "https://www.youtube.com/watch?v=0lwuxhjlat4",
       "published": "2026-12-28T11:32:08Z",
       "seconds": 0.0,
-      "status": "waiting"
+      "status": "waiting",
+      "not_before": "2026-12-29T00:26:34.330019966Z",
+      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "0r7M6YgQNQ4": {
       "title": "CARRYMINATI PLAYS GTA 6 #3😎",
