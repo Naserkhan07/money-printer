@@ -1,19 +1,13 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-28T03:58:11.239464687Z",
-  "login": "b46f565e6a0506eb",
-  "login_is_old": true,
-  "failures": 2,
-  "pauses": {
-    "downloads": {
-      "until": "2026-12-28T05:52:41.073274156Z",
-      "why": "Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
-    }
-  },
+  "last_check": "2026-12-28T05:20:32.404837225Z",
+  "login": "ad21c74d76957d99",
+  "login_is_old": false,
+  "failures": 0,
+  "pauses": {},
   "reported": {
     "YouTube": "2026-12-27",
     "channels": "2026-12-28",
-    "login": "2026-12-28",
     "stock": "2026-12-26",
     "yesterday": "2026-12-28"
   },
@@ -343,6 +337,11 @@
           "status": "gaveup",
           "at": "2026-12-27T06:31:59.222820422Z",
           "error": "newer shorts were ready"
+        },
+        "instagram": {
+          "status": "gaveup",
+          "at": "2026-12-28T05:29:06.458455561Z",
+          "error": "newer shorts were ready"
         }
       }
     },
@@ -420,6 +419,11 @@
           "status": "gaveup",
           "at": "2026-12-27T06:31:59.222820422Z",
           "error": "newer shorts were ready"
+        },
+        "instagram": {
+          "status": "gaveup",
+          "at": "2026-12-28T05:29:06.458455561Z",
+          "error": "newer shorts were ready"
         }
       }
     },
@@ -439,6 +443,11 @@
           "status": "gaveup",
           "at": "2026-12-27T06:31:59.222820422Z",
           "error": "newer shorts were ready"
+        },
+        "instagram": {
+          "status": "gaveup",
+          "at": "2026-12-28T05:29:06.458455561Z",
+          "error": "newer shorts were ready"
         }
       }
     },
@@ -454,6 +463,11 @@
       "facebook_caption": "Sound from Another Dimension? 🎧\n\nDuring a night tour of a prison in April 2023, a guide recorded a sound he describes as coming from another dimension. He admits he has no explanation for it. Have you ever heard something you couldn't explain?\n\nCredit: DiscoveryChannelInd\n\n#discovery #haunted #mystery #viral #trending",
       "made": "2026-12-26T18:48:47.604941434Z",
       "posts": {
+        "youtube": {
+          "status": "gaveup",
+          "at": "2026-12-28T05:29:06.458455561Z",
+          "error": "newer shorts were ready"
+        },
         "instagram": {
           "status": "posted",
           "at": "2026-12-27T05:21:09.909374431Z",
@@ -478,6 +492,11 @@
       "facebook_caption": "Searching for the Ruins of Ebenezer Crossing at Night 🌑\n\nPhil and Heather navigate the heavily wooded creek to find the site where hundreds of enslaved people reportedly died. As night falls, they search for the ruins of the pontoon bridge cut by Union soldiers. Have you ever explored a place with such a dark history?\n\nCredit: DiscoveryChannelInd\n\n#discovery #history #mystery #reels #explorepage",
       "made": "2026-12-26T18:48:49.591132797Z",
       "posts": {
+        "youtube": {
+          "status": "gaveup",
+          "at": "2026-12-28T05:29:06.458455561Z",
+          "error": "newer shorts were ready"
+        },
         "instagram": {
           "status": "posted",
           "at": "2026-12-27T06:24:19.103327954Z",
@@ -502,6 +521,11 @@
       "facebook_caption": "Being shoved by sound at 10 hertz 🔊\n\nWatch what happens when they test infrasound waves and feel the physical impact of a 10 hertz frequency. Have you ever felt sound push you like this?\n\nCredit: DiscoveryChannelInd\n\n#discoverychannelind #infrasound #paranormal #viralreels #fyp",
       "made": "2026-12-26T18:49:20.506504922Z",
       "posts": {
+        "youtube": {
+          "status": "gaveup",
+          "at": "2026-12-28T05:29:06.458455561Z",
+          "error": "newer shorts were ready"
+        },
         "instagram": {
           "status": "posted",
           "at": "2026-12-27T16:41:40.941479832Z",
@@ -526,6 +550,11 @@
       "facebook_caption": "Something is responding to the 17 hertz infrasound 😳\n\nDuring an investigation on Expedition X, strange infrasound readings start multiplying and something begins responding. How many pulses did you just hear?\n\nCredit: DiscoveryChannelInd\n\n#discoverychannel #expeditionx #haunted #reelsinstagram #foryou",
       "made": "2026-12-26T18:49:21.387927162Z",
       "posts": {
+        "youtube": {
+          "status": "gaveup",
+          "at": "2026-12-28T05:29:06.458455561Z",
+          "error": "newer shorts were ready"
+        },
         "facebook": {
           "status": "posted",
           "at": "2026-12-27T05:35:16.324963981Z",
@@ -545,6 +574,11 @@
       "facebook_caption": "NASA Lost Kecksburg Evidence? 🛸\n\nUFO Hunters reveal that NASA claims to have lost or destroyed all evidence from the Kecksburg crash, including metal fragments. Two boxes of debris have been missing since 1987. Do you believe the official narrative?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #trendingreels #explore",
       "made": "2026-12-26T19:17:46.697193245Z",
       "posts": {
+        "youtube": {
+          "status": "gaveup",
+          "at": "2026-12-28T05:29:06.458455561Z",
+          "error": "newer shorts were ready"
+        },
         "instagram": {
           "status": "posted",
           "at": "2026-12-27T06:23:18.682607250Z",
@@ -708,6 +742,11 @@
       "facebook_caption": "Queen Sacrifice on d6? GothamChess breaks down the sick win\n\nAkobian sacrifices his queen on d6 to deliver a stunning double checkmate against Nepo. Can you spot the pawn that anchors the escape squares? Let us know in the comments.\n\nCredit: GothamChess\n\n#gothamchess #chess #grandmaster #reelsinstagram #foryou",
       "made": "2026-12-27T06:28:13.148345738Z",
       "posts": {
+        "youtube": {
+          "status": "gaveup",
+          "at": "2026-12-28T05:29:06.458455561Z",
+          "error": "newer shorts were ready"
+        },
         "instagram": {
           "status": "posted",
           "at": "2026-12-27T16:11:14.327197151Z",
@@ -937,6 +976,11 @@
       "facebook_caption": "Alien-Human Hybrids: She Was an Incubator\n\nFormer analysts break down footage of Ella, who realized she was surrounded by alien-human hybrid infants born from her own womb. Would you survive the horror of being used as an incubator?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #paranormal #viralvideos #foryoupage",
       "made": "2026-12-27T17:44:46.566529999Z",
       "posts": {
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-28T05:19:55.704175181Z",
+          "url": "https://www.instagram.com/reel/DhevKEUtw4V/"
+        },
         "facebook": {
           "status": "posted",
           "at": "2026-12-28T03:04:22.456363774Z",
@@ -974,6 +1018,110 @@
       "instagram_caption": "She was 8 weeks pregnant, but the fetus was gone. 🤯\n\nGeraldine describes a terrifying pattern: every time she became pregnant, the fetus was missing after a miscarriage.\n\nHave you ever heard of a 'vanishing twin' or something similar? 👇\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #reelitfeelit #instagramreels",
       "facebook_caption": "Pregnant 8 weeks, but no fetus? 🤯\n\nGeraldine experienced multiple miscarriages where the fetus was completely missing, despite medical confirmation of pregnancy. Would you believe this unexplained phenomenon? What do you think happened?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #reelitfeelit #instagramreels",
       "made": "2026-12-27T17:44:47.580196145Z",
+      "posts": {}
+    },
+    {
+      "id": "EUZG94JzxxU-1",
+      "video_id": "EUZG94JzxxU",
+      "channel": "GothamChess",
+      "number": 1,
+      "seconds": 27.299999999999955,
+      "title": "Magnus Carlsen Saves a Lost Endgame? 😱 #Shorts",
+      "youtube_description": "Magnus Carlsen was down a full pawn against Prog in a critical endgame. He made a surprising move that saved the position when he was this close to losing. Can you spot the key defensive resource?\n\nSource: Magnus Carlsen Won't Stop — GothamChess\nhttps://www.youtube.com/watch?v=EUZG94JzxxU\n\n#Shorts #gothamchess #carlsen #chess",
+      "instagram_caption": "He was one move away from losing. 😳\n\nMagnus Carlsen finds a miracle save against Prog in a complex rook endgame.\n\nDid you see the f3 move coming?\n\nCredit: GothamChess\n\n#gothamchess #carlsen #chess #viral #trending",
+      "facebook_caption": "Magnus Carlsen Saves a Lost Endgame? 😱\n\nMagnus Carlsen was down a full pawn against Prog in a critical endgame. He made a surprising move that saved the position when he was this close to losing. Can you spot the key defensive resource?\n\nCredit: GothamChess\n\n#gothamchess #carlsen #chess #viral #trending",
+      "made": "2026-12-28T05:26:04.895733543Z",
+      "posts": {}
+    },
+    {
+      "id": "EUZG94JzxxU-2",
+      "video_id": "EUZG94JzxxU",
+      "channel": "GothamChess",
+      "number": 2,
+      "seconds": 23.439999999999998,
+      "title": "Carlsen's Final Move: Queen Sacrifice? 🤯 #Shorts",
+      "youtube_description": "Magnus Carlsen plays Bishop f5 on move 26, pinning the queen to the king. White resigns immediately because taking the queen leads to total material loss. Can you see the mate threat before it happens?\n\nSource: Magnus Carlsen Won't Stop — GothamChess\nhttps://www.youtube.com/watch?v=EUZG94JzxxU\n\n#Shorts #gothamchess #carlsen #chess",
+      "instagram_caption": "He left his queen hanging on purpose. 👀\n\nMagnus Carlsen pins the queen to the king with Bishop f5. White resigns instantly because capturing the queen loses all pieces.\n\nWhat move would you play here?\n\nCredit: GothamChess\n\n#gothamchess #carlsen #chess #reels #explorepage",
+      "facebook_caption": "Carlsen's Final Move: Queen Sacrifice? 🤯\n\nMagnus Carlsen plays Bishop f5 on move 26, pinning the queen to the king. White resigns immediately because taking the queen leads to total material loss. Can you see the mate threat before it happens?\n\nCredit: GothamChess\n\n#gothamchess #carlsen #chess #reels #explorepage",
+      "made": "2026-12-28T05:26:06.027712528Z",
+      "posts": {}
+    },
+    {
+      "id": "EUZG94JzxxU-3",
+      "video_id": "EUZG94JzxxU",
+      "channel": "GothamChess",
+      "number": 3,
+      "seconds": 53.56529999999998,
+      "title": "Loses in 10 Moves After Scintillating Run #Shorts",
+      "youtube_description": "Magnus Carlsen explains how Leon lost to Fabiano Caruana in just 10 moves after a hype-filled win. Have you ever played with house money and crashed?\n\nSource: Magnus Carlsen Won't Stop — GothamChess\nhttps://www.youtube.com/watch?v=EUZG94JzxxU\n\n#Shorts #gothamchess #carlsen #chess",
+      "instagram_caption": "Hype can make you play careless.\n\nCarlsen breaks down a 10-move loss after a big win.\n\nDo you ever play too loose after a victory? 🏆♟️\n\nCredit: GothamChess\n\n#gothamchess #carlsen #chess #viralreels #fyp",
+      "facebook_caption": "Loses in 10 Moves After Scintillating Run\n\nMagnus Carlsen explains how Leon lost to Fabiano Caruana in just 10 moves after a hype-filled win. Have you ever played with house money and crashed?\n\nCredit: GothamChess\n\n#gothamchess #carlsen #chess #viralreels #fyp",
+      "made": "2026-12-28T05:26:06.425891293Z",
+      "posts": {}
+    },
+    {
+      "id": "EUZG94JzxxU-4",
+      "video_id": "EUZG94JzxxU",
+      "channel": "GothamChess",
+      "number": 4,
+      "seconds": 26.17990000000009,
+      "title": "Carlsen's King Runs Alone? 😳 #Shorts",
+      "youtube_description": "Magnus Carlsen walks his king across the board to promote a pawn after defeating Grandelius and Machun. Have you ever seen a king do this mid-game?\n\nSource: Magnus Carlsen Won't Stop — GothamChess\nhttps://www.youtube.com/watch?v=EUZG94JzxxU\n\n#Shorts #gothamchess #carlsen #chess",
+      "instagram_caption": "The king just decided to do it himself. 🤯\n\nCarlsen walks his king all the way to d8 to promote a pawn after a strong win.\n\nHave you ever seen a king run like this?\n\nCredit: GothamChess\n\n#gothamchess #carlsen #chess #reelsinstagram #foryou",
+      "facebook_caption": "Carlsen's King Runs Alone? 😳\n\nMagnus Carlsen walks his king across the board to promote a pawn after defeating Grandelius and Machun. Have you ever seen a king do this mid-game?\n\nCredit: GothamChess\n\n#gothamchess #carlsen #chess #reelsinstagram #foryou",
+      "made": "2026-12-28T05:26:10.323795205Z",
+      "posts": {}
+    },
+    {
+      "id": "xP0YPRYFp1Q-1",
+      "video_id": "xP0YPRYFp1Q",
+      "channel": "DiscoveryChannelInd",
+      "number": 1,
+      "seconds": 33.260099999999966,
+      "title": "Sucked into another world by blue light beings #Shorts",
+      "youtube_description": "Kateria describes being paralyzed as a bright light pulled her spirit out of her body. She witnessed 20-foot tall electric beings in a strange dimension. Have you ever felt your consciousness leave your body?\n\nSource: Chilling Alien Encounters That Defy Logic! | UFO Witness S1 & S2 | Discovery Channel India — DiscoveryChannelInd\nhttps://www.youtube.com/watch?v=xP0YPRYFp1Q\n\n#Shorts #discovery #ufo #paranormal",
+      "instagram_caption": "Her spirit shot straight out of her body.\n\nKateria was paralyzed, watching millions of 20-foot blue light beings in another world.\n\nCould you survive seeing that?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #paranormal #trendingreels #explore",
+      "facebook_caption": "Sucked into another world by blue light beings\n\nKateria describes being paralyzed as a bright light pulled her spirit out of her body. She witnessed 20-foot tall electric beings in a strange dimension. Have you ever felt your consciousness leave your body?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #paranormal #trendingreels #explore",
+      "made": "2026-12-28T05:29:05.337803102Z",
+      "posts": {}
+    },
+    {
+      "id": "xP0YPRYFp1Q-2",
+      "video_id": "xP0YPRYFp1Q",
+      "channel": "DiscoveryChannelInd",
+      "number": 2,
+      "seconds": 23.69999999999999,
+      "title": "They tried to pull me off the bed! 😱 #Shorts",
+      "youtube_description": "A witness describes two small 'star people' trying to drag him from his bed while he was paralyzed. Ben Hansen investigates if Dulce, New Mexico hides a human-alien genetic lab. Have you ever felt watched in your sleep?\n\nSource: Chilling Alien Encounters That Defy Logic! | UFO Witness S1 & S2 | Discovery Channel India — DiscoveryChannelInd\nhttps://www.youtube.com/watch?v=xP0YPRYFp1Q\n\n#Shorts #discovery #ufo #aliens",
+      "instagram_caption": "Two small figures tried to drag him off his bed. 😱\n\nHe couldn't scream or move. Now, Ben Hansen digs into the secrets of Dulce, New Mexico.\n\nWould you stay in that room tonight?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #aliens #viralvideos #foryoupage",
+      "facebook_caption": "They tried to pull me off the bed! 😱\n\nA witness describes two small 'star people' trying to drag him from his bed while he was paralyzed. Ben Hansen investigates if Dulce, New Mexico hides a human-alien genetic lab. Have you ever felt watched in your sleep?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #aliens #viralvideos #foryoupage",
+      "made": "2026-12-28T05:29:05.755230767Z",
+      "posts": {}
+    },
+    {
+      "id": "xP0YPRYFp1Q-3",
+      "video_id": "xP0YPRYFp1Q",
+      "channel": "DiscoveryChannelInd",
+      "number": 3,
+      "seconds": 26.78020000000015,
+      "title": "She was used as an alien incubator 🤯 #Shorts",
+      "youtube_description": "Ella reveals she was surrounded by alien-human hybrid infants born from her own womb. She claims they tagged her from a young age. Would you believe this story?\n\nSource: Chilling Alien Encounters That Defy Logic! | UFO Witness S1 & S2 | Discovery Channel India — DiscoveryChannelInd\nhttps://www.youtube.com/watch?v=xP0YPRYFp1Q\n\n#Shorts #discovery #ufo #aliens",
+      "instagram_caption": "She realized her babies were alien hybrids 👽\n\nElla says she was used as an incubator and tagged since childhood.\n\nCould you handle knowing this about your past?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #aliens #instareels #reelsindia",
+      "facebook_caption": "She was used as an alien incubator 🤯\n\nElla reveals she was surrounded by alien-human hybrid infants born from her own womb. She claims they tagged her from a young age. Would you believe this story?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #aliens #instareels #reelsindia",
+      "made": "2026-12-28T05:29:06.075412656Z",
+      "posts": {}
+    },
+    {
+      "id": "xP0YPRYFp1Q-4",
+      "video_id": "xP0YPRYFp1Q",
+      "channel": "DiscoveryChannelInd",
+      "number": 4,
+      "seconds": 22.24000000000001,
+      "title": "White Egg Object: What Did Zamora See? 🥚 #Shorts",
+      "youtube_description": "Zamora arrived expecting an exploded shack but found a mysterious white egg-shaped object instead. He thought it was a vehicle that turned over. Would you have rushed to help?\n\nSource: Chilling Alien Encounters That Defy Logic! | UFO Witness S1 & S2 | Discovery Channel India — DiscoveryChannelInd\nhttps://www.youtube.com/watch?v=xP0YPRYFp1Q\n\n#Shorts #discovery #ufo #mystery",
+      "instagram_caption": "He didn't find a wreck, he found this. 🥚\n\nZamora saw a white egg object and thought it was a car. His first instinct was to rush over to help.\n\nWhat would you do if you saw that?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #reelitfeelit #instagramreels",
+      "facebook_caption": "White Egg Object: What Did Zamora See? 🥚\n\nZamora arrived expecting an exploded shack but found a mysterious white egg-shaped object instead. He thought it was a vehicle that turned over. Would you have rushed to help?\n\nCredit: DiscoveryChannelInd\n\n#discovery #ufo #mystery #reelitfeelit #instagramreels",
+      "made": "2026-12-28T05:29:06.441448640Z",
       "posts": {}
     }
   ],
@@ -2031,9 +2179,8 @@
       "url": "https://www.youtube.com/watch?v=EUZG94JzxxU",
       "published": "2026-12-27T17:46:34Z",
       "seconds": 0.0,
-      "status": "waiting",
-      "not_before": "2026-12-28T16:25:10.853060434Z",
-      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
+      "status": "used",
+      "used": "2026-12-28T05:26:10.331302933Z"
     },
     "Eh4uZ-DfI7U": {
       "title": "Who Really Killed the President in GTA VI?",
@@ -5362,9 +5509,8 @@
       "url": "https://www.youtube.com/watch?v=xP0YPRYFp1Q",
       "published": "2026-12-27T22:00:35Z",
       "seconds": 0.0,
-      "status": "waiting",
-      "not_before": "2026-12-28T16:52:41.073274156Z",
-      "note": "Failed to extract any player response; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U"
+      "status": "used",
+      "used": "2026-12-28T05:29:06.457295318Z"
     },
     "xPC-827tTa0": {
       "title": "Finding the GIANT CRAB Easter Egg in GTA 6 (Free Roam)",
