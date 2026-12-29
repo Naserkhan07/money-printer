@@ -1,12 +1,12 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-29T14:43:51.270989918Z",
+  "last_check": "2026-12-29T16:30:32.314182155Z",
   "login": "a1b13740d6e70211",
   "login_is_old": true,
-  "failures": 3,
+  "failures": 4,
   "pauses": {
     "downloads": {
-      "until": "2026-12-29T15:38:07.413399910Z",
+      "until": "2026-12-29T22:30:55.496385172Z",
       "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     }
   },
@@ -1760,7 +1760,18 @@
       "instagram_caption": "Magnus Carlsen just lost the title from a winning position.\n\nAbdusattorov clutches a draw, and Pranav becomes India's latest world champion.\n\nWho is the strongest player right now?\n\nCredit: GothamChess\n\n#gothamchess #chess #trendingreels #explore #viralvideos",
       "facebook_caption": "Magnus Carlsen Loses Title From Dominant Position\n\nMagnus Carlsen loses the World Chess Championship despite a plus-seven advantage. Nodirbek Abdusattorov draws, making Pranav the new World Rapid Champion. Can Magnus recover from this shock?\n\nCredit: GothamChess\n\n#gothamchess #chess #trendingreels #explore #viralvideos",
       "made": "2026-12-29T04:52:36.198025736Z",
-      "posts": {}
+      "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-29T16:26:57.085091084Z",
+          "url": "https://www.youtube.com/shorts/NlcfZz1AtNo"
+        },
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-29T16:27:32.426745235Z",
+          "url": "https://www.instagram.com/reel/DhigW9_ibrW/"
+        }
+      }
     },
     {
       "id": "vi3Kq_F83WQ-2",
@@ -1841,7 +1852,13 @@
       "instagram_caption": "We thought this car was bulletproof. We were wrong.\n\nThe bullet went straight through and the energy transfer was insane. Look at the damage to the hat!\n\nCould you survive a ride in this car?\n\nCredit: Donut\n\n#donut #ballistics #cars #reels #explorepage",
       "facebook_caption": "Homemade Bulletproof Car Just Got Shot Through\n\nDonut and Kentucky Ballistics test a homemade bulletproof car, but the bullet goes straight through. The impact is so strong it destroys the driver's hat. Would you dare sit in this car?\n\nCredit: Donut\n\n#donut #ballistics #cars #reels #explorepage",
       "made": "2026-12-29T05:07:49.537009384Z",
-      "posts": {}
+      "posts": {
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-29T16:28:50.306618104Z",
+          "url": "https://www.instagram.com/reel/DhighI6idBK/"
+        }
+      }
     },
     {
       "id": "r89md0bsEgg-3",
@@ -2094,6 +2111,11 @@
           "status": "posted",
           "at": "2026-12-29T14:04:51.276771635Z",
           "url": "https://www.instagram.com/reel/DhiQB5TKSec/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-29T16:29:57.544666412Z",
+          "url": "https://www.facebook.com/reel/2787316328369055/"
         }
       }
     },
@@ -2148,6 +2170,11 @@
       "facebook_caption": "I Just Destroyed a Family... Now I'm Hiding\n\nGrox names a villager his son, only to kill him and take his bed while the wife dreams of betrayal. Can you survive the 1,000,000 villager manhunt? What would you do?\n\nCredit: Grox\n\n#grox #minecraft #gaming #trendingreels #explore",
       "made": "2026-12-29T05:55:17.086741848Z",
       "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-29T16:26:07.391593550Z",
+          "url": "https://www.youtube.com/shorts/Xz-DtT6e3Sk"
+        },
         "instagram": {
           "status": "posted",
           "at": "2026-12-29T14:42:05.824234915Z",
@@ -3643,6 +3670,16 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "KZWfnSgl2Mk": {
+      "title": "We Secretly Upgraded Our Gardener’s Truck",
+      "channel": "Donut",
+      "url": "https://www.youtube.com/watch?v=KZWfnSgl2Mk",
+      "published": "2026-12-29T16:06:29Z",
+      "seconds": 0.0,
+      "status": "waiting",
+      "not_before": "2026-12-30T04:30:55.496385172Z",
+      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "LMbea5SozeM": {
       "title": "Welcome to Vice City! GTA 6 LIVE with Mythpat",
