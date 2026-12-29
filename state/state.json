@@ -1,6 +1,6 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-29T13:36:42.791879446Z",
+  "last_check": "2026-12-29T14:43:51.270989918Z",
   "login": "a1b13740d6e70211",
   "login_is_old": true,
   "failures": 3,
@@ -2026,6 +2026,11 @@
           "status": "posted",
           "at": "2026-12-29T13:35:49.709839643Z",
           "url": "https://www.instagram.com/reel/DhiMtABlxH3/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-29T14:43:04.935768409Z",
+          "url": "https://www.facebook.com/reel/1492548513035644/"
         }
       }
     },
@@ -2080,6 +2085,11 @@
       "facebook_caption": "Raghav's Head? 😂 The Strongest Right Hand\n\nIn this India's Got Latent S2 bonus episode, Raghav Juyal, Munawar, Niharika NM, and Rohan Joshi share a hilarious moment. Raghav claims his right hand is strong, but the real surprise is about his head. Who do you think had the best reaction?\n\nCredit: Samay Raina\n\n#samayraina #standupcomedy #indiagotlatent #viral #trending",
       "made": "2026-12-29T05:50:28.610462487Z",
       "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-29T14:41:35.400094097Z",
+          "url": "https://www.youtube.com/shorts/VLDm7MdrFf4"
+        },
         "instagram": {
           "status": "posted",
           "at": "2026-12-29T14:04:51.276771635Z",
@@ -2137,7 +2147,13 @@
       "instagram_caption": "I named him my son, then killed him. 🥀\n\nNow I'm stealing his bed while his wife has a nightmare about cheating. The manhunt is getting personal.\n\nWould you sleep in the bed of someone you just betrayed?\n\nCredit: Grox\n\n#grox #minecraft #gaming #trendingreels #explore",
       "facebook_caption": "I Just Destroyed a Family... Now I'm Hiding\n\nGrox names a villager his son, only to kill him and take his bed while the wife dreams of betrayal. Can you survive the 1,000,000 villager manhunt? What would you do?\n\nCredit: Grox\n\n#grox #minecraft #gaming #trendingreels #explore",
       "made": "2026-12-29T05:55:17.086741848Z",
-      "posts": {}
+      "posts": {
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-29T14:42:05.824234915Z",
+          "url": "https://www.instagram.com/reel/DhiUSnSz8Bq/"
+        }
+      }
     },
     {
       "id": "J75GuCvhLAE-2",
