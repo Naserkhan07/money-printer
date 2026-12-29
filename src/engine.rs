@@ -56,7 +56,7 @@ impl<'a> Engine<'a> {
         // Now there may be shorts for what could not be posted before.
         self.post(&mut missing)?;
 
-        if missing.values().any(|count| *count > 0) && self.shortest_stock().1 == 0 {
+        if missing.values().any(|count| *count > 0) && self.least_stock() == 0 {
             self.problem("stock", "There are no finished shorts left to post.");
         }
         // The computer of the user looks at this and sends a new login (see `cookies.rs`).
@@ -251,45 +251,44 @@ impl<'a> Engine<'a> {
         self.save()
     }
 
-    /// The next short from the two latest videos this platform has not had completely, but if
-    /// possible not one from the same video as the last one there.
+    /// The channels take turns: the next short is from the one that has waited longest on this
+    /// platform. What the user asked for goes first.
     fn next_clip(&self, platform: Platform) -> Option<usize> {
         let clips = &self.state.clips;
-        let last_video = clips
-            .iter()
-            .filter_map(|clip| Some((clip.posts.get(&platform)?, clip)))
-            .filter(|(post, _)| post.status == PostStatus::Posted)
-            .max_by_key(|(post, _)| post.at)
-            .map(|(_, clip)| clip.video_id.as_str());
-        let mut waiting: Vec<usize> = (0..clips.len())
+        let mut last: BTreeMap<&str, DateTime<Utc>> = BTreeMap::new();
+        for clip in clips {
+            if let Some(post) = clip.posts.get(&platform)
+                && post.status == PostStatus::Posted
+            {
+                let at = last.entry(self.whose_turn(clip)).or_insert(post.at);
+                *at = post.at.max(*at);
+            }
+        }
+        (0..clips.len())
             .filter(|index| {
                 clips[*index].wanted_on(platform) && self.file_of(&clips[*index]).exists()
             })
-            .collect();
-        waiting.sort_by_key(|index| (self.age(&clips[*index]), clips[*index].number));
-        let mut latest: Vec<&str> =
-            waiting.iter().map(|index| clips[*index].video_id.as_str()).collect();
-        latest.dedup();
-        latest.truncate(2);
-        waiting
-            .into_iter()
-            .filter(|index| latest.contains(&clips[*index].video_id.as_str()))
             .min_by_key(|index| {
                 let clip = &clips[*index];
+                let video = self.state.videos.get(&clip.video_id);
                 let tries = clip.posts.get(&platform).map_or(0, |post| post.tries);
-                (Some(clip.video_id.as_str()) == last_video, tries)
+                (
+                    !video.is_some_and(|video| video.first),
+                    tries,
+                    last.get(self.whose_turn(clip)).copied(),
+                    Reverse(video.and_then(|video| video.published)),
+                    clip.video_id.as_str(),
+                    clip.number,
+                )
             })
     }
 
-    /// Sorts shorts: those the user asked for, then those from the latest videos.
-    fn age(&self, clip: &Clip) -> impl Ord + use<> {
-        let video = self.state.videos.get(&clip.video_id);
-        let published = video.and_then(|video| video.published);
-        (
-            !video.is_some_and(|video| video.first),
-            Reverse(published),
-            Reverse(clip.video_id.clone()),
-        )
+    /// The channel of a short. Every video the user asked for has a turn of its own.
+    fn whose_turn<'b>(&'b self, clip: &'b Clip) -> &'b str {
+        match self.state.videos.get(&clip.video_id) {
+            Some(video) if !video.first && !video.channel.is_empty() => &video.channel,
+            _ => &clip.video_id,
+        }
     }
 
     fn post_one(&mut self, uploader: usize, index: usize) -> Result<bool> {
@@ -380,54 +379,70 @@ impl<'a> Engine<'a> {
                 Err(why) => silent.push(format!("{} ({why})", channel.name)),
             }
         }
-        say(format!("Checked {} channels: {new} new videos.", config.active_channels().count()));
-        if silent.len() == config.active_channels().count() {
-            self.problem("channels", &format!("No channel could be read: {}", silent[0]));
-        } else {
+        let all = config.active_channels().count();
+        say(format!("Read {} of {all} channels: {new} new videos.", all - silent.len()));
+        if silent.is_empty() {
             self.state.last_check = Some(now);
-            if !silent.is_empty() {
-                say(format!("Could not read: {}", silent.join(", ")));
-            }
+        } else {
+            // Without the time of this check they are asked again in the next run.
+            say(format!("Could not read, will try again: {}", silent.join(", ")));
+        }
+        if silent.len() == all {
+            self.problem("channels", &format!("No channel could be read: {}", silent[0]));
         }
         self.forget_old_videos();
         self.save()
     }
 
-    fn is_new(&self, published: Option<DateTime<Utc>>, now: DateTime<Utc>) -> bool {
-        published.is_some_and(|time| now - time < Span::days(self.config.clips.newest_days))
-    }
-
-    /// Only the latest videos of the channels in the settings are wanted. One that nobody used in
-    /// time is dropped.
-    fn forget_old_videos(&mut self) {
-        let now = (self.clock)();
+    /// The latest video of every channel. One that can never be used (too long, only for members…)
+    /// does not count.
+    fn latest_videos(&self) -> BTreeSet<String> {
         let active = self.active_names();
-        let mut videos = std::mem::take(&mut self.state.videos);
-        videos.retain(|_, video| {
-            video.status != VideoStatus::Waiting
-                || video.first
-                || active.contains(video.channel.as_str()) && self.is_new(video.published, now)
-        });
-        self.state.videos = videos;
+        let mut latest: BTreeMap<&str, (Option<DateTime<Utc>>, &String)> = BTreeMap::new();
+        for (id, video) in &self.state.videos {
+            if video.status == VideoStatus::Skipped || !active.contains(video.channel.as_str()) {
+                continue;
+            }
+            let this = (video.published, id);
+            let best = latest.entry(video.channel.as_str()).or_insert(this);
+            *best = this.max(*best);
+        }
+        latest.into_values().map(|(_, id)| id.clone()).collect()
     }
 
-    fn remember(&mut self, channel: &str, found: Vec<crate::youtube::Found>) -> usize {
-        let now = (self.clock)();
-        let found: Vec<_> = found.into_iter().filter(|v| self.is_new(v.published, now)).collect();
-        let mut new = 0;
+    /// Only the latest video of each channel is wanted. An older one that nobody used is dropped.
+    fn forget_old_videos(&mut self) {
+        let latest = self.latest_videos();
+        self.state.videos.retain(|id, video| {
+            video.status != VideoStatus::Waiting || video.first || latest.contains(id)
+        });
+    }
+
+    /// Notes the latest video of a channel, no matter how old it is. When that one was used
+    /// already, the channel waits until it uploads something new: no video is used twice.
+    fn remember(&mut self, channel: &str, mut found: Vec<crate::youtube::Found>) -> usize {
+        found.sort_by_key(|video| Reverse(video.published));
         for video in found {
-            self.state.videos.entry(video.id.clone()).or_insert_with(|| {
-                new += 1;
-                Video {
-                    title: video.title,
-                    channel: channel.to_string(),
-                    url: address(&video.id),
-                    published: video.published,
-                    ..empty_video()
+            if let Some(known) = self.state.videos.get_mut(&video.id) {
+                // The old version of the bot did not write down whose video it was.
+                known.channel = channel.to_string();
+                known.published = known.published.or(video.published);
+                if known.status == VideoStatus::Skipped {
+                    continue;
                 }
-            });
+                return 0;
+            }
+            let new = Video {
+                title: video.title,
+                channel: channel.to_string(),
+                url: address(&video.id),
+                published: video.published,
+                ..empty_video()
+            };
+            self.state.videos.insert(video.id, new);
+            return 1;
         }
-        new
+        0
     }
 
     /// Videos the user asked for in links.txt.
@@ -494,24 +509,10 @@ impl<'a> Engine<'a> {
         }
     }
 
-    /// How many shorts the platform with the fewest has in hand: fresh ones, and all.
-    fn shortest_stock(&self) -> (usize, usize) {
-        let now = (self.clock)();
-        let of_today = |video: &Video| {
-            video.published.is_some_and(|published| now - published < Span::days(1))
-        };
-        // While a video of today waits, shorts of older ones do not count as fresh.
-        let today_waits =
-            self.next_video(now, false).is_some_and(|id| of_today(&self.state.videos[&id]));
-        let fresh = |clip: &&Clip| {
-            now - clip.made < Span::days(1)
-                && (!today_waits || self.state.videos.get(&clip.video_id).is_some_and(of_today))
-        };
+    /// How many shorts the platform with the fewest has in hand.
+    fn least_stock(&self) -> usize {
         let platforms = self.config.platforms();
-        let least = |count: &dyn Fn(Platform) -> usize| {
-            platforms.iter().map(|platform| count(*platform)).min().unwrap_or(0)
-        };
-        (least(&|p| self.ready(p).filter(fresh).count()), least(&|p| self.stock(p)))
+        platforms.into_iter().map(|platform| self.stock(platform)).min().unwrap_or(0)
     }
 
     fn ready(&self, platform: Platform) -> impl Iterator<Item = &Clip> {
@@ -523,19 +524,12 @@ impl<'a> Engine<'a> {
         self.ready(platform).count()
     }
 
+    /// Makes shorts from the latest video of every channel that has one nobody used yet. They are
+    /// kept until it is their turn, so days on which YouTube refuses the downloads do not stop the
+    /// posting.
     fn make_shorts(&mut self, started: Instant) -> Result<()> {
-        let clips = &self.config.clips;
-        let practice = self.config.practice;
-        // When the shorts of the last day are nearly used up, it is time for the
-        // latest videos: two of them, so that their shorts can take turns.
-        let lacking = |engine: &Self, wanted: usize| {
-            let (fresh, all) = engine.shortest_stock();
-            if practice { all == 0 } else { fresh < wanted || all < clips.keep_ready }
-        };
-        if !lacking(self, 2) {
-            return Ok(());
-        }
-        while lacking(self, 2 * clips.per_video) && started.elapsed() < self.time_for_making {
+        let enough = |engine: &Self| engine.config.practice && engine.least_stock() > 0;
+        while !enough(self) && started.elapsed() < self.time_for_making {
             let now = (self.clock)();
             let paused = self.state.paused(DOWNLOADS, now).cloned();
             let Some(id) = self.next_video(now, paused.is_some()) else {
@@ -548,7 +542,7 @@ impl<'a> Engine<'a> {
                             pause.why
                         ));
                     }
-                    None => say("There is no video left to make shorts from."),
+                    None => say("No channel has a new video to make shorts from."),
                 }
                 break;
             };
@@ -627,8 +621,8 @@ impl<'a> Engine<'a> {
         }
     }
 
-    /// What the user asked for goes first, then the latest videos. Among the videos of the same
-    /// day it is the turn of the channel that has waited longest.
+    /// What the user asked for goes first. Then the channels take turns with their latest videos,
+    /// beginning with the one that has waited longest.
     fn next_video(&self, now: DateTime<Utc>, only_files: bool) -> Option<String> {
         let mut last_used: BTreeMap<&str, DateTime<Utc>> = BTreeMap::new();
         for video in self.state.videos.values() {
@@ -637,47 +631,51 @@ impl<'a> Engine<'a> {
                 *last = used.max(*last);
             }
         }
-        let active = self.active_names();
+        let latest = self.latest_videos();
         self.state
             .videos
             .iter()
-            .filter(|(_, video)| {
+            .filter(|(id, video)| {
                 video.status == VideoStatus::Waiting
                     && video.not_before.is_none_or(|time| time <= now)
                     && (video.file.is_some() || !only_files)
-                    && (video.first
-                        || active.contains(video.channel.as_str())
-                            && self.is_new(video.published, now))
+                    && (video.first || latest.contains(*id))
             })
             .min_by_key(|(_, video)| {
-                let days = video.published.map(|time| (now - time).num_days());
                 let last = last_used.get(video.channel.as_str()).copied();
-                (!video.first, days, last, Reverse(video.published))
+                (!video.first, last, Reverse(video.published))
             })
             .map(|(id, _)| id.clone())
     }
 
     // ------------------------------------------------------------ tidying up
 
-    /// Deletes the files of shorts that are out everywhere. Shorts that newer ones have overtaken
-    /// until their video was too old are given up, and so are those a platform cannot keep up with.
+    /// Gives up shorts of a video when there are shorts of a later one of the same channel, and
+    /// deletes the files of those that are not needed any more.
     fn remove_finished(&mut self) {
         if self.config.practice {
             // The shorts of a practice run are there to be looked at.
             return;
         }
         let now = (self.clock)();
-        for platform in self.config.platforms() {
-            let mut waiting: Vec<usize> = (0..self.state.clips.len())
-                .filter(|index| self.state.clips[*index].wanted_on(platform))
-                .collect();
-            waiting.sort_by_key(|index| self.age(&self.state.clips[*index]));
-            for (place, index) in waiting.into_iter().enumerate() {
-                let video = self.state.videos.get(&self.state.clips[index].video_id);
-                let old = video.is_some_and(|v| !v.first && !self.is_new(v.published, now));
-                if old || place >= self.config.clips.keep_ready * 3 / 2 {
-                    let post = gave_up(now, "newer shorts were ready");
-                    self.state.clips[index].posts.insert(platform, post);
+        let mut latest: BTreeMap<&str, DateTime<Utc>> = BTreeMap::new();
+        let videos = &self.state.videos;
+        for video in self.state.clips.iter().filter_map(|clip| videos.get(&clip.video_id)) {
+            if let Some(published) = video.published {
+                let last = latest.entry(video.channel.as_str()).or_insert(published);
+                *last = published.max(*last);
+            }
+        }
+        for clip in &mut self.state.clips {
+            let Some(video) = videos.get(&clip.video_id).filter(|video| !video.first) else {
+                continue;
+            };
+            if video.published >= latest.get(video.channel.as_str()).copied() {
+                continue;
+            }
+            for platform in self.config.platforms() {
+                if clip.wanted_on(platform) {
+                    clip.posts.insert(platform, gave_up(now, "the channel has a newer video"));
                 }
             }
         }
@@ -741,6 +739,10 @@ mod tests {
         /// A video that is gone, although YouTube does not say so clearly.
         gone: RefCell<Option<String>>,
         downloads: Cell<u32>,
+        /// The channels that cannot be read.
+        silent: RefCell<BTreeSet<String>>,
+        /// The days between two uploads of a channel, when it is not one.
+        rest: Cell<i64>,
         /// The shorts that got a thumbnail after they were posted.
         thumbnails: RefCell<Vec<(Platform, String)>>,
         folder: RefCell<PathBuf>,
@@ -773,14 +775,18 @@ mod tests {
     struct FakeStudio(Rc<World>);
 
     impl Studio for FakeStudio {
-        /// Every channel uploads one video a day.
+        /// Every channel uploads one video a day, or fewer.
         fn videos(&self, channel: &str) -> Result<Vec<Found>, String> {
-            let day = self.0.now.get().timestamp() / 86_400;
+            if self.0.silent.borrow().contains(channel) {
+                return Err("YouTube answered 503".into());
+            }
+            let every = 86_400 * self.0.rest.get().max(1);
+            let last = self.0.now.get().timestamp() / every;
             Ok((0..15)
                 .map(|back| Found {
-                    id: format!("{}{}", &channel[18..], day - back),
+                    id: format!("{}{}", &channel[18..], last - back),
                     title: "A video".into(),
-                    published: Utc.timestamp_opt((day - back) * 86_400, 0).single(),
+                    published: Utc.timestamp_opt((last - back) * every, 0).single(),
                 })
                 .collect())
         }
@@ -866,6 +872,18 @@ mod tests {
                 .count()
         }
 
+        /// The channels that got a short on a platform, in the order of posting.
+        fn channels(&self, platform: Platform) -> Vec<String> {
+            let posted = self.world.posted.borrow();
+            let ids = posted.iter().filter(|p| p.0 == platform).map(|p| p.1.rsplit_once('-'));
+            ids.map(|id| self.state.videos[id.unwrap().0].channel.clone()).collect()
+        }
+
+        /// The shorts of one video of every channel.
+        fn all(&self) -> usize {
+            4 * self.config.active_channels().count()
+        }
+
         fn files(&self) -> usize {
             fs::read_dir(self.config.clips_folder()).unwrap().count()
         }
@@ -895,44 +913,120 @@ mod tests {
                 posted.iter().filter(|p| p.0 == platform).map(|p| p.1.as_str()).collect();
             let different: BTreeSet<&&str> = ids.iter().collect();
             assert_eq!(ids.len(), different.len(), "{platform} got a short twice");
-            // Two shorts of the same video do not follow each other.
-            let video = |id: &str| id.rsplit_once('-').unwrap().0.to_string();
-            let twins = ids.windows(2).filter(|pair| video(pair[0]) == video(pair[1])).count();
-            assert!(twins * 10 <= ids.len(), "{twins} twins on {platform}");
+            // All channels had their turn before the first one gets another.
+            let channels = test.channels(platform);
+            let all = test.config.active_channels().count();
+            for turn in channels.chunks_exact(all) {
+                assert_eq!(turn.iter().collect::<BTreeSet<_>>().len(), all, "{turn:?}");
+            }
         }
         assert!(test.problems.is_empty(), "{:?}", test.problems);
-        assert!(test.files() <= 3 * test.config.clips.keep_ready, "{}", test.files());
-        let channels: BTreeSet<&str> = test
-            .state
-            .videos
-            .values()
-            .filter(|v| v.used.is_some())
-            .map(|v| v.channel.as_str())
-            .collect();
-        assert!(channels.len() >= 10, "only {channels:?}");
+        assert!(test.files() <= test.all(), "{}", test.files());
     }
 
     #[test]
-    fn every_short_is_from_a_video_of_today_or_yesterday() {
+    fn every_short_is_from_the_latest_video_of_its_channel() {
         let mut test = Test::new("latest");
         for _ in 0..4 * 48 {
             test.run();
         }
-        let first = chrono::NaiveDate::from_ymd_opt(2026, 12, 27).unwrap();
-        let posted = test.world.posted.borrow();
-        for (platform, id, at) in
-            posted.iter().filter(|p| local_day(p.2, &test.config.posting) > first)
-        {
+        for (platform, id, at) in test.world.posted.borrow().iter() {
             let video = &test.state.videos[id.rsplit_once('-').unwrap().0];
+            // The next video comes after 24 hours, and is found at most an hour later.
             let hours = (*at - video.published.unwrap()).num_hours();
-            assert!(hours < 36, "{platform} got a video that was {hours} h old");
+            assert!(hours <= 25, "{platform} got a video that was {hours} h old");
         }
-        // Three videos a day are needed. A few more are the price for always having the latest.
-        let downloads = test.world.downloads.get();
-        assert!(downloads <= 4 * 6, "{downloads} downloads in 4 days");
-        let limit = Span::days(test.config.clips.newest_days + 1);
-        let old = |v: &&Video| test.world.now.get() - v.published.unwrap() > limit;
-        assert!(!test.state.videos.values().any(|v| old(&v)));
+        // One video for each channel and day; the first day begins with the one of the day before.
+        assert_eq!(test.world.downloads.get() as usize, 5 * test.all() / 4);
+    }
+
+    #[test]
+    fn an_old_latest_video_is_used_too_but_never_twice() {
+        let mut test = Test::new("once");
+        test.world.rest.set(400);
+        for _ in 0..12 * 48 {
+            test.run();
+        }
+        let channels = test.config.active_channels().count();
+        assert_eq!(test.world.downloads.get() as usize, channels);
+        for platform in Platform::ALL {
+            let posted = test.world.posted.borrow();
+            let ids: Vec<&String> =
+                posted.iter().filter(|p| p.0 == platform).map(|p| &p.1).collect();
+            assert_eq!(ids.len(), test.all(), "{platform}");
+            assert_eq!(ids.iter().collect::<BTreeSet<_>>().len(), ids.len(), "{platform}");
+            let first: BTreeSet<String> =
+                test.channels(platform).into_iter().take(channels).collect();
+            assert_eq!(first.len(), channels, "{platform} left out a channel");
+        }
+        assert_eq!(test.files(), 0);
+        assert!(test.problems.iter().any(|p| p.contains("no finished shorts left")));
+
+        // A new video sets the channel going again.
+        test.world.rest.set(1);
+        let before = test.world.posted.borrow().len();
+        for _ in 0..48 {
+            test.run();
+        }
+        assert!(test.world.posted.borrow().len() > before + 30);
+    }
+
+    #[test]
+    fn a_channel_that_was_silent_is_asked_again_in_the_next_run() {
+        let mut test = Test::new("silent");
+        let silent = test.config.channels[0].clone();
+        test.world.silent.borrow_mut().insert(silent.id.clone());
+        test.run();
+        let known = |test: &Test| test.state.videos.values().any(|v| v.channel == silent.name);
+        assert!(!known(&test));
+        assert_eq!(test.files(), test.all() - 4);
+        assert!(test.problems.is_empty(), "{:?}", test.problems);
+        test.world.silent.borrow_mut().clear();
+        test.run();
+        assert!(known(&test));
+        assert_eq!(test.files(), test.all());
+    }
+
+    #[test]
+    fn a_latest_video_that_cannot_be_used_makes_room_for_the_one_before() {
+        let mut test = Test::new("unusable");
+        test.world.rest.set(400);
+        test.run();
+        let name = test.config.channels[0].name.clone();
+        let of_channel = |v: &Video| v.channel == name;
+        let latest = test.state.videos.iter().find(|(_, v)| of_channel(v)).unwrap().0.clone();
+        test.state.clips.retain(|clip| clip.video_id != latest);
+        test.state.videos.get_mut(&latest).unwrap().status = VideoStatus::Skipped;
+        for _ in 0..3 {
+            test.run();
+        }
+        let used: Vec<&String> = test
+            .state
+            .videos
+            .iter()
+            .filter(|(_, v)| of_channel(v) && v.status == VideoStatus::Used)
+            .map(|(id, _)| id)
+            .collect();
+        assert_eq!(used.len(), 1);
+        assert_ne!(*used[0], latest);
+    }
+
+    #[test]
+    fn videos_of_the_old_version_are_not_used_again() {
+        let mut test = Test::new("old");
+        test.world.rest.set(400);
+        let channel = test.config.channels[0].clone();
+        let studio = FakeStudio(test.world.clone());
+        let latest = studio.videos(&channel.id).unwrap()[0].id.clone();
+        // It wrote down neither the channel nor the time.
+        let used = Video { status: VideoStatus::Used, ..empty_video() };
+        test.state.videos.insert(latest.clone(), used);
+        for _ in 0..48 {
+            test.run();
+        }
+        assert_eq!(test.state.videos[&latest].channel, channel.name);
+        assert!(!test.channels(Platform::Facebook).contains(&channel.name));
+        assert!(!test.state.clips.iter().any(|clip| clip.video_id == latest));
     }
 
     #[test]
@@ -1030,10 +1124,8 @@ mod tests {
     #[test]
     fn a_video_that_stays_unavailable_is_given_up_and_the_others_go_on() {
         let mut test = Test::new("gone");
-        test.run();
-        let waiting = |(_, video): &(&String, &Video)| video.status == VideoStatus::Waiting;
-        let gone = test.state.videos.iter().find(waiting).unwrap().0.clone();
-        test.state.videos.get_mut(&gone).unwrap().first = true;
+        let gone = "ADeL0lP2X1Q".to_string();
+        fs::write(test.config.links_file(), format!("https://youtu.be/{gone}")).unwrap();
         test.world.gone.replace(Some(gone.clone()));
         for _ in 0..4 * 48 {
             test.run();
@@ -1055,7 +1147,7 @@ mod tests {
         assert_eq!(test.count(Platform::Instagram, 29), 0);
         assert_eq!(test.count(Platform::YouTube, 29), 10);
         assert_eq!(test.count(Platform::Facebook, 29), 12);
-        assert!(test.files() <= 3 * test.config.clips.keep_ready, "{}", test.files());
+        assert!(test.files() <= test.all(), "{}", test.files());
         let logins = test.problems.iter().filter(|p| p.contains("login")).count();
         assert_eq!(logins, 3, "once a day: {:?}", test.problems);
         assert!(test.problems.iter().any(|p| p.contains("yesterday: Instagram 0")));
@@ -1073,7 +1165,9 @@ mod tests {
         for _ in 0..16 {
             test.run();
         }
-        let clip = test.state.clips.iter_mut().rfind(|clip| clip.posts.is_empty()).unwrap();
+        // One that is soon to be posted.
+        let clips = test.state.clips.iter_mut().filter(|clip| clip.posts.is_empty());
+        let clip = clips.min_by_key(|clip| (clip.number, clip.video_id.clone())).unwrap();
         let id = clip.id.clone();
         let post = Post { status: PostStatus::Uploading, ..gave_up(Utc::now(), "") };
         clip.posts.insert(Platform::YouTube, post);
@@ -1089,7 +1183,7 @@ mod tests {
     fn lost_files_are_made_again() {
         let mut test = Test::new("lost");
         test.run();
-        assert_eq!(test.files(), 12);
+        assert_eq!(test.files(), test.all());
         fs::remove_dir_all(test.config.clips_folder()).unwrap();
         fs::create_dir_all(test.config.clips_folder()).unwrap();
         for _ in 0..47 {
@@ -1104,12 +1198,12 @@ mod tests {
         for _ in 0..20 {
             test.run();
         }
-        // Every channel with shorts that are finished, but not out yet. The next one would be theirs.
+        // They have shorts that are finished, but not out yet.
         let platforms = test.config.platforms();
-        let waiting = test.state.clips.iter().filter(|clip| !clip.finished(&platforms));
-        let removed: BTreeSet<String> = waiting.map(|clip| clip.channel.clone()).collect();
-        assert!(!removed.is_empty());
-        test.config.channels.retain(|channel| !removed.contains(&channel.name));
+        let removed: BTreeSet<String> =
+            test.config.channels.drain(..5).map(|channel| channel.name).collect();
+        let waiting = |c: &Clip| removed.contains(&c.channel) && !c.finished(&platforms);
+        assert!(test.state.clips.iter().filter(|clip| waiting(clip)).count() >= 10);
         let before = test.world.posted.borrow().len();
         for _ in 0..2 * 48 {
             test.run();

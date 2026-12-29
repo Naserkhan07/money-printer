@@ -46,8 +46,8 @@ The previews have no sound; **click a short to download it whole, with sound.**
 <img src="assets/how-it-works.svg" alt="One long video becomes four shorts: 10 a day go to YouTube, 12 to Instagram and 12 to Facebook" width="100%" />
 
 1. **Finds new videos.** It looks at the 17 channels below once an hour and leaves out shorts and live
-   streams. The latest video always goes first, nothing older than 7 days is used, and no video is used
-   twice.
+   streams. Only the latest video of each channel is used, no matter how old it is, and never twice: a
+   channel whose latest video was used waits until it uploads a new one.
 2. **Picks the best moments.** Whisper writes down every word with its time. An AI gives points to
    about 10 moments: does the first sentence stop people, are there real feelings, a clash, a
    surprise? Sudden shouts and laughter, and what other viewers replayed most, count extra. The 4 best
@@ -68,8 +68,9 @@ The previews have no sound; **click a short to download it whole, with sound.**
 | **Morning** (Indian time) | 8:00, 9:30 | 8:00, 9:00, 10:30 | 7:00 to 11:00: 7 |
 | **Evening and night** | 17:00 to 22:00: 8 | 17:00 to 22:00: 9 | 17:00 to 22:00: 5 |
 
-The shorts of the latest video always go out first. About a day's worth is kept ready behind them, so
-a day without downloads does not stop the posting. When something is wrong (an expired key, YouTube refusing downloads, fewer than 10
+The channels take turns, so two shorts of the same one follow each other only when no other channel has
+any left. The shorts of all channels are kept ready, so a day without downloads does not stop the
+posting. When all latest videos are used up, there are only as many shorts as the new videos give. When something is wrong (an expired key, YouTube refusing downloads, fewer than 10
 shorts yesterday), the run on GitHub turns red once a day and GitHub sends you an email.
 
 ## The subtitles

@@ -118,10 +118,6 @@ pub struct Clips {
     /// How many shorts are cut from one video.
     pub per_video: usize,
     pub seconds: f64,
-    /// Only videos that came out in the last few days are used.
-    pub newest_days: i64,
-    /// Finished shorts kept in hand, so a bad day at YouTube does not stop the posting.
-    pub keep_ready: usize,
     pub shortest_video_minutes: f64,
     pub longest_video_minutes: f64,
     /// How often the channels are checked for new videos.
@@ -133,8 +129,6 @@ impl Default for Clips {
         Self {
             per_video: 4,
             seconds: 60.0,
-            newest_days: 7,
-            keep_ready: 12,
             shortest_video_minutes: 3.0,
             longest_video_minutes: 90.0,
             check_channels_minutes: 60,

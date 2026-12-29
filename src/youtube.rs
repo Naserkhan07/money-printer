@@ -4,6 +4,7 @@ use std::cell::Cell;
 use std::fs;
 use std::path::{Path, PathBuf};
 use std::process::Command;
+use std::thread::sleep;
 use std::time::Duration;
 
 use chrono::{DateTime, Utc};
@@ -74,6 +75,22 @@ fn long_videos_of(channel: &str) -> String {
 
 /// The newest long videos of a channel (up to 15). Needs no key and no login.
 pub fn newest(channel: &str) -> Result<Vec<Found>, String> {
+    // YouTube often answers 503 here, and a moment later the same question works.
+    again(&[1, 2, 4, 8], || read_channel(channel))
+}
+
+/// Asks until there is an answer, with these breaks in between (in seconds).
+fn again<T>(breaks: &[u64], ask: impl Fn() -> Result<T, String>) -> Result<T, String> {
+    for seconds in breaks {
+        if let Ok(answer) = ask() {
+            return Ok(answer);
+        }
+        sleep(Duration::from_secs(*seconds));
+    }
+    ask()
+}
+
+fn read_channel(channel: &str) -> Result<Vec<Found>, String> {
     let agent = web(Duration::from_secs(30));
     let answer = answer(
         agent
@@ -411,6 +428,19 @@ mod tests {
         for address in ["https://example.com/watch?v=ADeL0lP2X1Q", "# a note", "", "--exec evil"] {
             assert_eq!(id_in(address), None, "{address}");
         }
+    }
+
+    #[test]
+    fn a_channel_that_does_not_answer_at_first_is_asked_again() {
+        let asked = Cell::new(0);
+        let answer = |works_at: u32| {
+            asked.set(asked.get() + 1);
+            if asked.get() >= works_at { Ok(()) } else { Err("503".to_string()) }
+        };
+        assert_eq!(again(&[0, 0, 0], || answer(3)), Ok(()));
+        assert_eq!(asked.replace(0), 3);
+        assert_eq!(again(&[0, 0, 0], || answer(9)), Err("503".to_string()));
+        assert_eq!(asked.get(), 4);
     }
 
     #[test]
