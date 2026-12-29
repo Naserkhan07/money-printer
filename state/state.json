@@ -3,18 +3,18 @@
   "last_check": "2026-12-29T22:13:58.447949179Z",
   "login": "a1b13740d6e70211",
   "login_is_old": true,
-  "failures": 4,
+  "failures": 5,
   "pauses": {
     "downloads": {
-      "until": "2026-12-29T22:30:55.496385172Z",
+      "until": "2026-12-30T04:41:44.142026454Z",
       "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     }
   },
   "reported": {
     "YouTube": "2026-12-28",
     "channels": "2026-12-29",
-    "downloads": "2026-12-29",
-    "login": "2026-12-29",
+    "downloads": "2026-12-30",
+    "login": "2026-12-30",
     "stock": "2026-12-26",
     "yesterday": "2026-12-28"
   },
@@ -5565,7 +5565,7 @@
       "published": "2026-12-21T17:30:08Z",
       "seconds": 0.0,
       "status": "waiting",
-      "not_before": "2026-12-29T20:00:15.136004137Z",
+      "not_before": "2026-12-30T10:41:44.142026454Z",
       "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "lDaAuJRMdcs": {
