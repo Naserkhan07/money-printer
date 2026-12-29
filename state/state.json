@@ -1,6 +1,6 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-29T18:25:04.462072480Z",
+  "last_check": "2026-12-29T19:20:35.904784154Z",
   "login": "a1b13740d6e70211",
   "login_is_old": true,
   "failures": 4,
@@ -5652,6 +5652,14 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "n4jMZCtSCz4": {
+      "title": "FINAL WORLD CHESS CHAMPIONSHIP RECAP",
+      "channel": "GothamChess",
+      "url": "https://www.youtube.com/watch?v=n4jMZCtSCz4",
+      "published": "2026-12-29T18:33:20Z",
+      "seconds": 0.0,
+      "status": "waiting"
     },
     "n4kcJb5CWUQ": {
       "title": "GTA 6 PS5 Pro Gameplay Walkthrough, Part 3!",
