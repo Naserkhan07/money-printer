@@ -2,12 +2,18 @@
   "started": "2026-12-26T14:54:57.207036018Z",
   "last_check": "2026-12-29T04:17:57.549230079Z",
   "login": "a1b13740d6e70211",
-  "login_is_old": false,
-  "failures": 0,
-  "pauses": {},
+  "login_is_old": true,
+  "failures": 1,
+  "pauses": {
+    "downloads": {
+      "until": "2026-12-29T08:20:15.136004137Z",
+      "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
+    }
+  },
   "reported": {
     "YouTube": "2026-12-28",
     "channels": "2026-12-29",
+    "login": "2026-12-29",
     "stock": "2026-12-26",
     "yesterday": "2026-12-28"
   },
@@ -2573,9 +2579,9 @@
     },
     "5hG_nAYEC2g": {
       "title": "How I Saved the World's Largest Minecraft Server",
-      "channel": "",
+      "channel": "Wemmbu",
       "url": "https://www.youtube.com/watch?v=5hG_nAYEC2g",
-      "published": null,
+      "published": "2026-09-20T00:00:06Z",
       "seconds": 0.0,
       "status": "used"
     },
@@ -4566,6 +4572,14 @@
       "seconds": 0.0,
       "status": "used"
     },
+    "ZB6HeCEaDXo": {
+      "title": "Indian Winter Struggles | HardToonz",
+      "channel": "HardToonz",
+      "url": "https://www.youtube.com/watch?v=ZB6HeCEaDXo",
+      "published": "2026-12-20T07:50:46Z",
+      "seconds": 0.0,
+      "status": "waiting"
+    },
     "ZCGuCyNSajQ": {
       "title": "I am in BIG PROBLEM!! Urmila vs Lucia Hogaya 😭 GTA 6",
       "channel": "",
@@ -4593,9 +4607,9 @@
     },
     "ZT-k42SC7L0": {
       "title": "10,000 VS 10,000 Player Minecraft War",
-      "channel": "",
+      "channel": "FlameFrags",
       "url": "https://www.youtube.com/watch?v=ZT-k42SC7L0",
-      "published": null,
+      "published": "2026-10-31T16:19:18Z",
       "seconds": 0.0,
       "status": "used"
     },
@@ -5402,6 +5416,16 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "lD4hM0P7hBI": {
+      "title": "Minecraft Speedrunner VS 6 Hunters FINALE REMATCH",
+      "channel": "Dream",
+      "url": "https://www.youtube.com/watch?v=lD4hM0P7hBI",
+      "published": "2026-12-21T17:30:08Z",
+      "seconds": 0.0,
+      "status": "waiting",
+      "not_before": "2026-12-29T20:00:15.136004137Z",
+      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "lDaAuJRMdcs": {
       "title": "GTA 6 PS5 Pro Gameplay Walkthrough, Part 14!",
