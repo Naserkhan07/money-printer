@@ -1,13 +1,19 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-29T11:15:34.126340838Z",
+  "last_check": "2026-12-29T12:38:01.896177286Z",
   "login": "a1b13740d6e70211",
   "login_is_old": true,
-  "failures": 2,
-  "pauses": {},
+  "failures": 3,
+  "pauses": {
+    "downloads": {
+      "until": "2026-12-29T15:38:07.413399910Z",
+      "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
+    }
+  },
   "reported": {
     "YouTube": "2026-12-28",
     "channels": "2026-12-29",
+    "downloads": "2026-12-29",
     "login": "2026-12-29",
     "stock": "2026-12-26",
     "yesterday": "2026-12-28"
@@ -1875,6 +1881,16 @@
       "facebook_caption": "Gordon Ramsay BANS Nick From Italy 🇮🇹\n\nNick DiGiovanni cooks against Gordon Ramsay, who claims the dish is ruined and bans him from Italy. Did Nick actually mess up the ravioli timing? Tell us in the comments.\n\nCredit: Nick DiGiovanni\n\n#nickdigiovanni #cooking #food #trendingreels #explore",
       "made": "2026-12-29T05:38:44.184298681Z",
       "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-29T12:36:40.852226824Z",
+          "url": "https://www.youtube.com/shorts/DkKisYyvfo4"
+        },
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-29T12:37:08.051524717Z",
+          "url": "https://www.instagram.com/reel/DhiF_IqyEj7/"
+        },
         "facebook": {
           "status": "posted",
           "at": "2026-12-29T11:41:02.123450297Z",
@@ -3892,6 +3908,16 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "P0Ylt3bs0HQ": {
+      "title": "THE BIGGEST 6 STAR POLICE CHASE IN GTA 6 - Part 21",
+      "channel": "BeastBoyShub",
+      "url": "https://www.youtube.com/watch?v=P0Ylt3bs0HQ",
+      "published": "2026-12-29T12:18:54Z",
+      "seconds": 0.0,
+      "status": "waiting",
+      "not_before": "2026-12-30T00:38:07.413399910Z",
+      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "PDN9C5Iq9gA": {
       "title": "1.5 Hours of GTA 6 Free Roam! (No Spoilers)",
