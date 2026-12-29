@@ -1,12 +1,12 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-29T04:17:57.549230079Z",
+  "last_check": "2026-12-29T08:28:25.142995574Z",
   "login": "a1b13740d6e70211",
   "login_is_old": true,
-  "failures": 1,
+  "failures": 2,
   "pauses": {
     "downloads": {
-      "until": "2026-12-29T08:20:15.136004137Z",
+      "until": "2026-12-29T09:28:30.535715416Z",
       "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     }
   },
@@ -4578,7 +4578,9 @@
       "url": "https://www.youtube.com/watch?v=ZB6HeCEaDXo",
       "published": "2026-12-20T07:50:46Z",
       "seconds": 0.0,
-      "status": "waiting"
+      "status": "waiting",
+      "not_before": "2026-12-29T20:28:30.535715416Z",
+      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "ZCGuCyNSajQ": {
       "title": "I am in BIG PROBLEM!! Urmila vs Lucia Hogaya 😭 GTA 6",
