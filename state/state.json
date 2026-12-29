@@ -1,20 +1,13 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
   "last_check": "2026-12-29T04:17:57.549230079Z",
-  "login": "dfdbedbba30b730d",
-  "login_is_old": true,
-  "failures": 3,
-  "pauses": {
-    "downloads": {
-      "until": "2026-12-29T07:18:16.988662144Z",
-      "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
-    }
-  },
+  "login": "a1b13740d6e70211",
+  "login_is_old": false,
+  "failures": 0,
+  "pauses": {},
   "reported": {
     "YouTube": "2026-12-28",
     "channels": "2026-12-28",
-    "downloads": "2026-12-29",
-    "login": "2026-12-29",
     "stock": "2026-12-26",
     "yesterday": "2026-12-28"
   },
@@ -1545,7 +1538,13 @@
       "instagram_caption": "He actually grabbed me! 😱\n\nI was trying to give you a suplex, but somehow he went behind. There was only one way to do that.\n\nHow did he get behind so fast? 👇\n\nCredit: BeastBoyShub\n\n#beastboyshub #gta6 #gaming #viral #trending",
       "facebook_caption": "He grabbed me! 😱 How did he go behind?\n\nIn GTA 6, BeastBoyShub gets caught off guard in a chaotic melee. He tries to set up a suplex but ends up questioning how his opponent got behind him. Have you ever been caught from the back in a fight?\n\nCredit: BeastBoyShub\n\n#beastboyshub #gta6 #gaming #viral #trending",
       "made": "2026-12-28T14:47:08.686517257Z",
-      "posts": {}
+      "posts": {
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-29T04:44:57.507862505Z",
+          "url": "https://www.facebook.com/reel/29289987404017158/"
+        }
+      }
     },
     {
       "id": "SghkyCWFmxA-2",
@@ -1584,6 +1583,58 @@
       "instagram_caption": "I am so scared 😱\n\nTrying to kill Babu in GTA 6 but someone is watching me.\n\nWhat would you do in this situation?\n\nCredit: BeastBoyShub\n\n#beastboyshub #gta6 #gaming #reelsinstagram #foryou",
       "facebook_caption": "GTA 6: I Am So Scared 😱\n\nBeastBoyShub is terrified while trying to kill Babu in GTA 6. He claims someone is watching him. Have you ever felt this scared in a game?\n\nCredit: BeastBoyShub\n\n#beastboyshub #gta6 #gaming #reelsinstagram #foryou",
       "made": "2026-12-28T14:47:10.542292343Z",
+      "posts": {}
+    },
+    {
+      "id": "vi3Kq_F83WQ-1",
+      "video_id": "vi3Kq_F83WQ",
+      "channel": "GothamChess",
+      "number": 1,
+      "seconds": 54.79610000000025,
+      "title": "Magnus Carlsen Loses Title From Dominant Position #Shorts",
+      "youtube_description": "Magnus Carlsen loses the World Chess Championship despite a plus-seven advantage. Nodirbek Abdusattorov draws, making Pranav the new World Rapid Champion. Can Magnus recover from this shock?\n\nSource: MAGNUS CARLSEN LOSES THE WORLD CHESS CHAMPIONSHIP — GothamChess\nhttps://www.youtube.com/watch?v=vi3Kq_F83WQ\n\n#Shorts #gothamchess #chess",
+      "instagram_caption": "Magnus Carlsen just lost the title from a winning position.\n\nAbdusattorov clutches a draw, and Pranav becomes India's latest world champion.\n\nWho is the strongest player right now?\n\nCredit: GothamChess\n\n#gothamchess #chess #trendingreels #explore #viralvideos",
+      "facebook_caption": "Magnus Carlsen Loses Title From Dominant Position\n\nMagnus Carlsen loses the World Chess Championship despite a plus-seven advantage. Nodirbek Abdusattorov draws, making Pranav the new World Rapid Champion. Can Magnus recover from this shock?\n\nCredit: GothamChess\n\n#gothamchess #chess #trendingreels #explore #viralvideos",
+      "made": "2026-12-29T04:52:36.198025736Z",
+      "posts": {}
+    },
+    {
+      "id": "vi3Kq_F83WQ-2",
+      "video_id": "vi3Kq_F83WQ",
+      "channel": "GothamChess",
+      "number": 2,
+      "seconds": 35.17999999999995,
+      "title": "30 Seconds Left: The Sacrifice That Ended a Career #Shorts",
+      "youtube_description": "Pranav uses his final 30 seconds to sacrifice a knight and deliver a thunderous checkmate to Ruslan Ponomaryov. Can you spot the winning move before the clock runs out?\n\nSource: MAGNUS CARLSEN LOSES THE WORLD CHESS CHAMPIONSHIP — GothamChess\nhttps://www.youtube.com/watch?v=vi3Kq_F83WQ\n\n#Shorts #gothamchess #chess #puzzle",
+      "instagram_caption": "30 seconds on the clock. One sacrifice. Checkmate.\n\nPranav outplayed a much more experienced player with a brilliant knight sacrifice.\n\nWhat was the key move you missed?\n\nCredit: GothamChess\n\n#gothamchess #chess #puzzle #viralvideos #foryoupage",
+      "facebook_caption": "30 Seconds Left: The Sacrifice That Ended a Career\n\nPranav uses his final 30 seconds to sacrifice a knight and deliver a thunderous checkmate to Ruslan Ponomaryov. Can you spot the winning move before the clock runs out?\n\nCredit: GothamChess\n\n#gothamchess #chess #puzzle #viralvideos #foryoupage",
+      "made": "2026-12-29T04:52:36.589955723Z",
+      "posts": {}
+    },
+    {
+      "id": "vi3Kq_F83WQ-3",
+      "video_id": "vi3Kq_F83WQ",
+      "channel": "GothamChess",
+      "number": 3,
+      "seconds": 51.380100000000084,
+      "title": "Can White Win With Just A Rook? 🤯 #Shorts",
+      "youtube_description": "Lei Tsing-Jie faces an impossible position with only a rook against all pawns. She plays the perfect move to secure the gold medal at the World Rapid. Could you have found the winning line?\n\nSource: MAGNUS CARLSEN LOSES THE WORLD CHESS CHAMPIONSHIP — GothamChess\nhttps://www.youtube.com/watch?v=vi3Kq_F83WQ\n\n#Shorts #gothamchess #chess #chesspuzzle",
+      "instagram_caption": "She had the gold medal in her hand twice. 🏆\n\nLei Tsing-Jie went 3-0 on the final day to beat the tournament winner and claim the top spot.\n\nDo you think she played the best move in chess history? 👇\n\nCredit: GothamChess\n\n#gothamchess #chess #chesspuzzle #instareels #reelsindia",
+      "facebook_caption": "Can White Win With Just A Rook? 🤯\n\nLei Tsing-Jie faces an impossible position with only a rook against all pawns. She plays the perfect move to secure the gold medal at the World Rapid. Could you have found the winning line?\n\nCredit: GothamChess\n\n#gothamchess #chess #chesspuzzle #instareels #reelsindia",
+      "made": "2026-12-29T04:52:37.115305403Z",
+      "posts": {}
+    },
+    {
+      "id": "vi3Kq_F83WQ-4",
+      "video_id": "vi3Kq_F83WQ",
+      "channel": "GothamChess",
+      "number": 4,
+      "seconds": 26.399999999999977,
+      "title": "Carlsen Loses: The Sacrifice That Ended It All 🏳️ #Shorts",
+      "youtube_description": "GothamChess breaks down the moment Magnus Carlsen's position was 'completely incinerated' by a stunning rook sacrifice. Did you see the discovered attack coming?\n\nSource: MAGNUS CARLSEN LOSES THE WORLD CHESS CHAMPIONSHIP — GothamChess\nhttps://www.youtube.com/watch?v=vi3Kq_F83WQ\n\n#Shorts #gothamchess #carlsen #chess",
+      "instagram_caption": "The move that ended the World Championship 🏆\n\nNojumbek sacrifices his rook to open the diagonal, leading to an unstoppable check and a 12-point material win.\n\nCould you have spotted the knight to e7 check in time? ♟️\n\nCredit: GothamChess\n\n#gothamchess #carlsen #chess #reelitfeelit #instagramreels",
+      "facebook_caption": "Carlsen Loses: The Sacrifice That Ended It All 🏳️\n\nGothamChess breaks down the moment Magnus Carlsen's position was 'completely incinerated' by a stunning rook sacrifice. Did you see the discovered attack coming?\n\nCredit: GothamChess\n\n#gothamchess #carlsen #chess #reelitfeelit #instagramreels",
+      "made": "2026-12-29T04:52:47.195290416Z",
       "posts": {}
     }
   ],
@@ -1983,7 +2034,6 @@
       "published": "2026-12-23T20:38:39Z",
       "seconds": 0.0,
       "status": "waiting",
-      "not_before": "2026-12-29T14:50:39.071190492Z",
       "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "4t6I6S0JNDo": {
@@ -5279,7 +5329,6 @@
       "published": "2026-12-22T16:00:05Z",
       "seconds": 0.0,
       "status": "waiting",
-      "not_before": "2026-12-29T16:18:16.988662144Z",
       "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "rBTjingQjto": {
@@ -5658,9 +5707,8 @@
       "url": "https://www.youtube.com/watch?v=vi3Kq_F83WQ",
       "published": "2026-12-28T17:28:14Z",
       "seconds": 0.0,
-      "status": "waiting",
-      "not_before": "2026-12-29T06:11:29.585271199Z",
-      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
+      "status": "used",
+      "used": "2026-12-29T04:52:47.204176841Z"
     },
     "vmUzrN1S4aY": {
       "title": "SUPERCAR RACING IN VICE CITY! | GTA 6 GAMEPLAY #6",
