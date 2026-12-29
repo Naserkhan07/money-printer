@@ -3,12 +3,17 @@
   "last_check": "2026-12-29T02:20:30.764119970Z",
   "login": "dfdbedbba30b730d",
   "login_is_old": true,
-  "failures": 1,
-  "pauses": {},
+  "failures": 2,
+  "pauses": {
+    "downloads": {
+      "until": "2026-12-29T03:50:39.071190492Z",
+      "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
+    }
+  },
   "reported": {
     "YouTube": "2026-12-28",
     "channels": "2026-12-28",
-    "login": "2026-12-28",
+    "login": "2026-12-29",
     "stock": "2026-12-26",
     "yesterday": "2026-12-28"
   },
@@ -1419,6 +1424,11 @@
           "status": "posted",
           "at": "2026-12-28T16:12:00.227574791Z",
           "url": "https://www.instagram.com/reel/Dhf5yK9z8_F/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-29T02:50:10.145711804Z",
+          "url": "https://www.facebook.com/reel/1367764092102294/"
         }
       }
     },
@@ -1433,7 +1443,18 @@
       "instagram_caption": "Paint the sky the color of Audacity. 🎨\n\nBeastBoyShub turns pollution into a marketing strategy in GTA 6. It's chaotic, toxic, and hilarious.\n\nWould you call this art or just bad air quality?\n\nCredit: BeastBoyShub\n\n#beastboyshub #gta6 #gaming #reelsinstagram #foryou",
       "facebook_caption": "Sky Painted With Audacity? 🤣\n\nBeastBoyShub flies low in GTA 6, dumping smoke and calling it decentralized advertising. Is this toxic pollution or just pure chaos? What would you spray in the sky?\n\nCredit: BeastBoyShub\n\n#beastboyshub #gta6 #gaming #reelsinstagram #foryou",
       "made": "2026-12-28T13:33:40.508361567Z",
-      "posts": {}
+      "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-29T02:48:12.800073278Z",
+          "url": "https://www.youtube.com/shorts/xX9YH5oCc1A"
+        },
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-29T02:49:13.973646721Z",
+          "url": "https://www.instagram.com/reel/DhhCtVmgGbj/"
+        }
+      }
     },
     {
       "id": "MjadgkqoWzs-1",
@@ -1934,7 +1955,9 @@
       "url": "https://www.youtube.com/watch?v=4pew7ex0GGE",
       "published": "2026-12-23T20:38:39Z",
       "seconds": 0.0,
-      "status": "waiting"
+      "status": "waiting",
+      "not_before": "2026-12-29T14:50:39.071190492Z",
+      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "4t6I6S0JNDo": {
       "title": "GTA 6 - 100% Walkthrough Part 8 | 4K Livestream [No Commentary]",
