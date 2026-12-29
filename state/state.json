@@ -1,18 +1,19 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-29T03:19:22.800443328Z",
+  "last_check": "2026-12-29T04:17:57.549230079Z",
   "login": "dfdbedbba30b730d",
   "login_is_old": true,
-  "failures": 2,
+  "failures": 3,
   "pauses": {
     "downloads": {
-      "until": "2026-12-29T03:50:39.071190492Z",
+      "until": "2026-12-29T07:18:16.988662144Z",
       "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     }
   },
   "reported": {
     "YouTube": "2026-12-28",
     "channels": "2026-12-28",
+    "downloads": "2026-12-29",
     "login": "2026-12-29",
     "stock": "2026-12-26",
     "yesterday": "2026-12-28"
@@ -768,6 +769,11 @@
           "status": "posted",
           "at": "2026-12-27T14:44:55.703730597Z",
           "url": "https://www.instagram.com/reel/DhdLBenqlJF/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-29T04:17:31.850602757Z",
+          "url": "https://www.facebook.com/reel/1541119021305629/"
         }
       }
     },
@@ -952,6 +958,11 @@
       "facebook_caption": "Lift mein monster ko trade kar diya? 😱\n\nBeastBoyShub ne lift mein monster ko lekar trade karne ki koshish ki. Kya yeh move smart thi ya fatal? Aap kya karthe?\n\nCredit: BeastBoyShub\n\n#beastboyshub #horror #gaming #reels #explorepage",
       "made": "2026-12-27T17:40:36.905783328Z",
       "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-29T04:17:06.452595658Z",
+          "url": "https://www.youtube.com/shorts/49H09_DjhTs"
+        },
         "instagram": {
           "status": "posted",
           "at": "2026-12-28T13:24:21.528276859Z",
@@ -1583,7 +1594,8 @@
       "url": "https://www.youtube.com/watch?v=-79b3PjkDIA",
       "published": "2026-12-23T12:00:25Z",
       "seconds": 0.0,
-      "status": "waiting"
+      "status": "skipped",
+      "note": "it is 95 minutes long"
     },
     "-Ea1d9kMECQ": {
       "title": "Part 2 - PLAYING GTA 6 UNTIL I BEAT IT 😎 | GTA 6 MARATHON",
@@ -5266,7 +5278,9 @@
       "url": "https://www.youtube.com/watch?v=r89md0bsEgg",
       "published": "2026-12-22T16:00:05Z",
       "seconds": 0.0,
-      "status": "waiting"
+      "status": "waiting",
+      "not_before": "2026-12-29T16:18:16.988662144Z",
+      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "rBTjingQjto": {
       "title": "Did the GTA VI Trailer Hide the Best Part? - GTA VI Walkthrough #20",
