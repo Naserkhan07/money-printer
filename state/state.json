@@ -1,13 +1,19 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-30T19:01:50.910066861Z",
+  "last_check": "2026-12-30T19:57:54.778351026Z",
   "login": "9facf26d3af10ccf",
   "login_is_old": true,
-  "failures": 0,
-  "pauses": {},
+  "failures": 1,
+  "pauses": {
+    "downloads": {
+      "until": "2026-12-30T20:18:08.934296461Z",
+      "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
+    }
+  },
   "reported": {
     "YouTube": "2026-12-28",
     "channels": "2026-12-30",
+    "login": "2026-12-31",
     "stock": "2026-12-26",
     "yesterday": "2026-12-28"
   },
@@ -3167,6 +3173,16 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "5CZbLxAPRO8": {
+      "title": "HUGE CONTROVERSY AT WORLD CHESS CHAMPIONSHIP",
+      "channel": "GothamChess",
+      "url": "https://www.youtube.com/watch?v=5CZbLxAPRO8",
+      "published": "2026-12-30T19:17:14Z",
+      "seconds": 0.0,
+      "status": "waiting",
+      "not_before": "2026-12-31T07:58:08.934296461Z",
+      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "5CeWvMXpJHw": {
       "title": "NEVER play GTA 6 Like this...",
