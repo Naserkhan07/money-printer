@@ -1,6 +1,6 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-30T14:59:54.194791185Z",
+  "last_check": "2026-12-30T15:58:34.710486033Z",
   "login": "9facf26d3af10ccf",
   "login_is_old": true,
   "failures": 0,
@@ -2138,7 +2138,13 @@
       "instagram_caption": "He actually won $250,000 playing Fortnite in real life.\n\nMrBeast built massive sets to recreate the game and the winner takes home a huge prize.\n\nWhich video game should he recreate next?\n\nCredit: MrBeast\n\n#mrbeast #fortnite #gaming #viralreels #fyp",
       "facebook_caption": "I Won $250,000 Playing Fortnite in Real Life 🎮\n\nMrBeast recreates Fortnite in real life and wins a quarter of a million dollars. Would you play a video game in the real world for cash?\n\nCredit: MrBeast\n\n#mrbeast #fortnite #gaming #viralreels #fyp",
       "made": "2026-12-29T05:42:15.220139833Z",
-      "posts": {}
+      "posts": {
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-30T15:57:14.388490878Z",
+          "url": "https://www.instagram.com/reel/DhlBrtOsGJr/"
+        }
+      }
     },
     {
       "id": "hUYP14z7zOQ-4",
@@ -2371,6 +2377,11 @@
           "status": "posted",
           "at": "2026-12-30T13:32:56.156017967Z",
           "url": "https://www.instagram.com/reel/DhkxK0Ozojf/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-30T15:58:09.401828903Z",
+          "url": "https://www.facebook.com/reel/1831291521296590/"
         }
       }
     },
@@ -2616,6 +2627,11 @@
       "facebook_caption": "He Resigned a Draw! The Magnus Effect 😱\n\nSasha resigned a position that was actually a draw against Magnus Carlsen. He missed a simple rook check that would have saved the game. Would you have resigned or played that one extra move?\n\nCredit: GothamChess\n\n#gothamchess #magnus #chess #trendingreels #explore",
       "made": "2026-12-30T06:21:55.731012030Z",
       "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-30T15:56:48.130431144Z",
+          "url": "https://www.youtube.com/shorts/K4fPGLHs8R8"
+        },
         "instagram": {
           "status": "posted",
           "at": "2026-12-30T14:01:39.041925052Z",
