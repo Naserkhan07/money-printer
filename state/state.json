@@ -3,10 +3,10 @@
   "last_check": "2026-12-30T02:15:25.410276535Z",
   "login": "a1b13740d6e70211",
   "login_is_old": true,
-  "failures": 5,
+  "failures": 6,
   "pauses": {
     "downloads": {
-      "until": "2026-12-30T04:41:44.142026454Z",
+      "until": "2026-12-30T10:53:37.858751794Z",
       "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     }
   },
@@ -2119,6 +2119,11 @@
           "status": "posted",
           "at": "2026-12-30T03:44:31.782205257Z",
           "url": "https://www.instagram.com/reel/Dhjt1OLKqBS/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-30T04:48:16.668106964Z",
+          "url": "https://www.facebook.com/reel/2091035941597337/"
         }
       }
     },
@@ -4765,7 +4770,7 @@
       "published": "2026-12-20T07:50:46Z",
       "seconds": 0.0,
       "status": "waiting",
-      "not_before": "2026-12-29T20:28:30.535715416Z",
+      "not_before": "2026-12-30T16:53:37.858751794Z",
       "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "ZCGuCyNSajQ": {
