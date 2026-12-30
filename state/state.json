@@ -1,20 +1,13 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
   "last_check": "2026-12-30T02:15:25.410276535Z",
-  "login": "a1b13740d6e70211",
-  "login_is_old": true,
-  "failures": 6,
-  "pauses": {
-    "downloads": {
-      "until": "2026-12-30T10:53:37.858751794Z",
-      "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
-    }
-  },
+  "login": "061b8b89e3d12456",
+  "login_is_old": false,
+  "failures": 0,
+  "pauses": {},
   "reported": {
     "YouTube": "2026-12-28",
     "channels": "2026-12-30",
-    "downloads": "2026-12-30",
-    "login": "2026-12-30",
     "stock": "2026-12-26",
     "yesterday": "2026-12-28"
   },
@@ -2193,7 +2186,13 @@
       "instagram_caption": "Wait, he actually colored the socks? 🧦\n\nRaghav Juyal pulls off a crazy manifestation moment that leaves the whole group screaming. It’s not finished, but the reaction is everything.\n\nWhat’s the weirdest thing you’ve ever manifested?\n\nCredit: Samay Raina\n\n#samayraina #manifestation #comedy #reels #explorepage",
       "facebook_caption": "He colored the socks?! 🤯\n\nRaghav Juyal shocks the crew with a wild manifestation trick on India's Got Latent S2. He claims to have colored the socks green, leaving everyone in disbelief. Have you ever had a manifestation that actually worked?\n\nCredit: Samay Raina\n\n#samayraina #manifestation #comedy #reels #explorepage",
       "made": "2026-12-29T05:50:29.174438454Z",
-      "posts": {}
+      "posts": {
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-30T05:20:37.416113490Z",
+          "url": "https://www.instagram.com/reel/Dhj41DNxHml/"
+        }
+      }
     },
     {
       "id": "q8amKPDt_iY-3",
@@ -2287,6 +2286,162 @@
       "instagram_caption": "He said he was heavy, not that he was dropping blocks! 🧱\n\nGrox attempts a 1,000,000 villager manhunt but gets tangled in his own logic. The villagers are safe, but the ego is not.\n\nDid he drop the block on purpose or by accident? 👇\n\nCredit: Grox\n\n#grox #minecraft #gaming #reelitfeelit #instagramreels",
       "facebook_caption": "Villager MANHUNT: The Obsidian Trap\n\nGrox tries to trap villagers with obsidian and fire, but the plan goes hilariously wrong. Who is actually responsible for the chaos? Tell us in the comments.\n\nCredit: Grox\n\n#grox #minecraft #gaming #reelitfeelit #instagramreels",
       "made": "2026-12-29T05:55:18.569823192Z",
+      "posts": {}
+    },
+    {
+      "id": "lD4hM0P7hBI-1",
+      "video_id": "lD4hM0P7hBI",
+      "channel": "Dream",
+      "number": 1,
+      "seconds": 39.539999999999964,
+      "title": "Dream vs 6 Hunters: The Final Spear Throw #Shorts",
+      "youtube_description": "Dream faces off against six hunters in the finale rematch, dodging lava and chasing George through the blood room. Can he finally land the spear? Who do you think wins this chaotic battle?\n\nSource: Minecraft Speedrunner VS 6 Hunters FINALE REMATCH — Dream\nhttps://www.youtube.com/watch?v=lD4hM0P7hBI\n\n#Shorts #dream #minecraft #gaming",
+      "instagram_caption": "He slowed down... and it was a mistake. 🎯\n\nDream spots George right next to him and goes for the kill with a spear. The tension is unreal.\n\nDid Dream get the final hit? Tell me below.\n\nCredit: Dream\n\n#dream #minecraft #gaming #viral #trending",
+      "facebook_caption": "Dream vs 6 Hunters: The Final Spear Throw\n\nDream faces off against six hunters in the finale rematch, dodging lava and chasing George through the blood room. Can he finally land the spear? Who do you think wins this chaotic battle?\n\nCredit: Dream\n\n#dream #minecraft #gaming #viral #trending",
+      "made": "2026-12-30T05:33:07.882584114Z",
+      "posts": {}
+    },
+    {
+      "id": "lD4hM0P7hBI-2",
+      "video_id": "lD4hM0P7hBI",
+      "channel": "Dream",
+      "number": 2,
+      "seconds": 39.80000000000018,
+      "title": "6 Hunters vs 1 Speedrunner: The Numbers Game #Shorts",
+      "youtube_description": "Dream faces off against six hunters in a chaotic Minecraft speedrun finale. He claims the numbers are in his favor, but can he survive the swarm? Who do you think wins this rematch?\n\nSource: Minecraft Speedrunner VS 6 Hunters FINALE REMATCH — Dream\nhttps://www.youtube.com/watch?v=lD4hM0P7hBI\n\n#Shorts #dream #minecraft #gaming",
+      "instagram_caption": "Six hunters vs one speedrunner. 🎮\n\nDream says he has the numbers, but things get chaotic fast. Can he outsmart the group?\n\nWho wins this fight? 👇\n\nCredit: Dream\n\n#dream #minecraft #gaming #reels #explorepage",
+      "facebook_caption": "6 Hunters vs 1 Speedrunner: The Numbers Game\n\nDream faces off against six hunters in a chaotic Minecraft speedrun finale. He claims the numbers are in his favor, but can he survive the swarm? Who do you think wins this rematch?\n\nCredit: Dream\n\n#dream #minecraft #gaming #reels #explorepage",
+      "made": "2026-12-30T05:33:08.465852330Z",
+      "posts": {}
+    },
+    {
+      "id": "lD4hM0P7hBI-3",
+      "video_id": "lD4hM0P7hBI",
+      "channel": "Dream",
+      "number": 3,
+      "seconds": 26.122700000000123,
+      "title": "He Phased Through The Wall?! 😱 #Shorts",
+      "youtube_description": "Dream is hunting Ant in the Minecraft Speedrunner VS 6 Hunters finale, but Ant suddenly phases through a wall. Did he glitch out or use a secret move? What do you think happened?\n\nSource: Minecraft Speedrunner VS 6 Hunters FINALE REMATCH — Dream\nhttps://www.youtube.com/watch?v=lD4hM0P7hBI\n\n#Shorts #dream #minecraft #gaming",
+      "instagram_caption": "Ant just disappeared through a solid wall. 🤯\n\nDream is chasing him down, but Ant is running away after phasing through the barrier. It’s total chaos in the finale.\n\nDo you think Ant used a glitch or a trick?\n\nCredit: Dream\n\n#dream #minecraft #gaming #viralreels #fyp",
+      "facebook_caption": "He Phased Through The Wall?! 😱\n\nDream is hunting Ant in the Minecraft Speedrunner VS 6 Hunters finale, but Ant suddenly phases through a wall. Did he glitch out or use a secret move? What do you think happened?\n\nCredit: Dream\n\n#dream #minecraft #gaming #viralreels #fyp",
+      "made": "2026-12-30T05:33:08.885343375Z",
+      "posts": {}
+    },
+    {
+      "id": "lD4hM0P7hBI-4",
+      "video_id": "lD4hM0P7hBI",
+      "channel": "Dream",
+      "number": 4,
+      "seconds": 20.790000000000077,
+      "title": "Ant-Ross Spawns Right In Front Of Dream 😱 #Shorts",
+      "youtube_description": "Dream is caught off guard when Ant-Ross spawns directly in front of him during the Minecraft Speedrunner vs 6 Hunters finale. Who do you think has the upper hand in this chaotic moment?\n\nSource: Minecraft Speedrunner VS 6 Hunters FINALE REMATCH — Dream\nhttps://www.youtube.com/watch?v=lD4hM0P7hBI\n\n#Shorts #dream #minecraft #gaming",
+      "instagram_caption": "He spawned RIGHT in front of me! 😱\n\nDream is panicking as Ant-Ross appears unexpectedly in the finale rematch. The chaos is real.\n\nWho wins this round? 🎮\n\nCredit: Dream\n\n#dream #minecraft #gaming #reelsinstagram #foryou",
+      "facebook_caption": "Ant-Ross Spawns Right In Front Of Dream 😱\n\nDream is caught off guard when Ant-Ross spawns directly in front of him during the Minecraft Speedrunner vs 6 Hunters finale. Who do you think has the upper hand in this chaotic moment?\n\nCredit: Dream\n\n#dream #minecraft #gaming #reelsinstagram #foryou",
+      "made": "2026-12-30T05:33:17.946675873Z",
+      "posts": {}
+    },
+    {
+      "id": "ZB6HeCEaDXo-1",
+      "video_id": "ZB6HeCEaDXo",
+      "channel": "HardToonz",
+      "number": 1,
+      "seconds": 20.719979999999964,
+      "title": "Santa in India? 🎅 The Doctor's Gift #Shorts",
+      "youtube_description": "A boy in his colony gets excited for a new job and Santa, but the twist is giving gifts to doctors. Who is the guy with the car? What do you think happens next?\n\nSource: Indian Winter Struggles | HardToonz — HardToonz\nhttps://www.youtube.com/watch?v=ZB6HeCEaDXo\n\n#Shorts #hardtoonz #winter #animation",
+      "instagram_caption": "Santa is here, but not for you. 🎅\n\nThe boy is excited for a new job, but the real surprise is for the doctors. Stay safe, doc!\n\nWhat gift would you give a doctor?\n\nCredit: HardToonz\n\n#hardtoonz #winter #animation #trendingreels #explore",
+      "facebook_caption": "Santa in India? 🎅 The Doctor's Gift\n\nA boy in his colony gets excited for a new job and Santa, but the twist is giving gifts to doctors. Who is the guy with the car? What do you think happens next?\n\nCredit: HardToonz\n\n#hardtoonz #winter #animation #trendingreels #explore",
+      "made": "2026-12-30T05:35:58.203749844Z",
+      "posts": {}
+    },
+    {
+      "id": "ZB6HeCEaDXo-2",
+      "video_id": "ZB6HeCEaDXo",
+      "channel": "HardToonz",
+      "number": 2,
+      "seconds": 30.0,
+      "title": "Garam paani se thanda paani mix karna? 😂 #Shorts",
+      "youtube_description": "HardToonz shows the struggle of Indian winters: mixing hot and cold water until it's just right. Plus, a funny excuse for skipping school. Have you ever faced this water temperature battle?\n\nSource: Indian Winter Struggles | HardToonz — HardToonz\nhttps://www.youtube.com/watch?v=ZB6HeCEaDXo\n\n#Shorts #hardtoonz #winter #comedy",
+      "instagram_caption": "Indian winter water struggle is real! 🥶\n\nMixing hot and cold water until it's perfect, and making up excuses to skip school.\n\nWhat's your biggest winter struggle?\n\nCredit: HardToonz\n\n#hardtoonz #winter #comedy #viralvideos #foryoupage",
+      "facebook_caption": "Garam paani se thanda paani mix karna? 😂\n\nHardToonz shows the struggle of Indian winters: mixing hot and cold water until it's just right. Plus, a funny excuse for skipping school. Have you ever faced this water temperature battle?\n\nCredit: HardToonz\n\n#hardtoonz #winter #comedy #viralvideos #foryoupage",
+      "made": "2026-12-30T05:35:58.786247578Z",
+      "posts": {}
+    },
+    {
+      "id": "ZB6HeCEaDXo-3",
+      "video_id": "ZB6HeCEaDXo",
+      "channel": "HardToonz",
+      "number": 3,
+      "seconds": 23.26001999999994,
+      "title": "Police Aaye Toh Sab Bhaag Gaye? 😱 #Shorts",
+      "youtube_description": "HardToonz ke is clip mein dekhiye kaise shawl pehen kar ladai karne wale log police aate hi bhaag nikalte hain. Kya aapke ghar mein bhi aisa hota hai? Comment karein!\n\nSource: Indian Winter Struggles | HardToonz — HardToonz\nhttps://www.youtube.com/watch?v=ZB6HeCEaDXo\n\n#Shorts #hardtoonz #winter #comedy",
+      "instagram_caption": "Police aate hi sab bhaag gaye? 😂\n\nHardToonz ne dikhaya ki kaise shawl wale ladai se pehle hi ghabaas jaate hain. Don't get into it, don't get into it!\n\nAapke ghar mein bhi aisa hota hai? Haan ya Nahi?\n\nCredit: HardToonz\n\n#hardtoonz #winter #comedy #instareels #reelsindia",
+      "facebook_caption": "Police Aaye Toh Sab Bhaag Gaye? 😱\n\nHardToonz ke is clip mein dekhiye kaise shawl pehen kar ladai karne wale log police aate hi bhaag nikalte hain. Kya aapke ghar mein bhi aisa hota hai? Comment karein!\n\nCredit: HardToonz\n\n#hardtoonz #winter #comedy #instareels #reelsindia",
+      "made": "2026-12-30T05:35:59.820874525Z",
+      "posts": {}
+    },
+    {
+      "id": "ZB6HeCEaDXo-4",
+      "video_id": "ZB6HeCEaDXo",
+      "channel": "HardToonz",
+      "number": 4,
+      "seconds": 27.280039999999985,
+      "title": "Police Sent Him To Beach For A Bath? 🏖️ #Shorts",
+      "youtube_description": "A man claims he was just giving gifts, but the police say he scared a girl so much she couldn't get money. The officer's solution? Send him to the beach for a bath. Would you have let him go?\n\nSource: Indian Winter Struggles | HardToonz — HardToonz\nhttps://www.youtube.com/watch?v=ZB6HeCEaDXo\n\n#Shorts #hardtoonz #comedy #animation",
+      "instagram_caption": "He was just giving gifts, right? 🤔\n\nThe police didn't believe him and sent him to the beach to take a bath. The excuse was wild.\n\nHave you ever had a crazy interaction with the police?\n\nCredit: HardToonz\n\n#hardtoonz #comedy #animation #reelitfeelit #instagramreels",
+      "facebook_caption": "Police Sent Him To Beach For A Bath? 🏖️\n\nA man claims he was just giving gifts, but the police say he scared a girl so much she couldn't get money. The officer's solution? Send him to the beach for a bath. Would you have let him go?\n\nCredit: HardToonz\n\n#hardtoonz #comedy #animation #reelitfeelit #instagramreels",
+      "made": "2026-12-30T05:36:03.900268979Z",
+      "posts": {}
+    },
+    {
+      "id": "P0Ylt3bs0HQ-1",
+      "video_id": "P0Ylt3bs0HQ",
+      "channel": "BeastBoyShub",
+      "number": 1,
+      "seconds": 28.179999999999836,
+      "title": "6 Star Chaos: BeastBoyShub Is So Dead 😱 #Shorts",
+      "youtube_description": "BeastBoyShub faces the biggest 6 star police chase in GTA 6 Part 21. He admits he is 'so fucking dead' as his money vanishes in this impossible situation. Have you ever survived a 6 star wanted level?\n\nSource: THE BIGGEST 6 STAR POLICE CHASE IN GTA 6 - Part 21 — BeastBoyShub\nhttps://www.youtube.com/watch?v=P0Ylt3bs0HQ\n\n#Shorts #beastboyshub #gta6 #gaming",
+      "instagram_caption": "I am so fucking dead. 😭\n\nBeastBoyShub is trapped in an impossible 6 star chase in GTA 6. His entire money is gone and he has no way out.\n\nWhat would you do in this spot?\n\nCredit: BeastBoyShub\n\n#beastboyshub #gta6 #gaming #viral #trending",
+      "facebook_caption": "6 Star Chaos: BeastBoyShub Is So Dead 😱\n\nBeastBoyShub faces the biggest 6 star police chase in GTA 6 Part 21. He admits he is 'so fucking dead' as his money vanishes in this impossible situation. Have you ever survived a 6 star wanted level?\n\nCredit: BeastBoyShub\n\n#beastboyshub #gta6 #gaming #viral #trending",
+      "made": "2026-12-30T05:46:59.000339532Z",
+      "posts": {}
+    },
+    {
+      "id": "P0Ylt3bs0HQ-2",
+      "video_id": "P0Ylt3bs0HQ",
+      "channel": "BeastBoyShub",
+      "number": 2,
+      "seconds": 26.200000000000273,
+      "title": "6 Star Chase: $3000 Damage? 🚔 #Shorts",
+      "youtube_description": "BeastBoyShub faces a massive 6 star police chase in GTA 6. He claims $3000 is no big deal despite the scratches. Would you risk your car for this?\n\nSource: THE BIGGEST 6 STAR POLICE CHASE IN GTA 6 - Part 21 — BeastBoyShub\nhttps://www.youtube.com/watch?v=P0Ylt3bs0HQ\n\n#Shorts #beastboyshub #gta6 #gaming",
+      "instagram_caption": "6 star police chase in GTA 6? 🚓\n\nBeastBoyShub says $3000 damage is nothing. He keeps going despite the scratches.\n\nWould you stop or keep driving?\n\nCredit: BeastBoyShub\n\n#beastboyshub #gta6 #gaming #reels #explorepage",
+      "facebook_caption": "6 Star Chase: $3000 Damage? 🚔\n\nBeastBoyShub faces a massive 6 star police chase in GTA 6. He claims $3000 is no big deal despite the scratches. Would you risk your car for this?\n\nCredit: BeastBoyShub\n\n#beastboyshub #gta6 #gaming #reels #explorepage",
+      "made": "2026-12-30T05:46:59.440517979Z",
+      "posts": {}
+    },
+    {
+      "id": "P0Ylt3bs0HQ-3",
+      "video_id": "P0Ylt3bs0HQ",
+      "channel": "BeastBoyShub",
+      "number": 3,
+      "seconds": 34.47999999999996,
+      "title": "GTA 6: Har Ghar Kholo? 😱 #Shorts",
+      "youtube_description": "BeastBoyShub discovers a glitch in GTA 6 where he can open any house door. He says, 'literally saare ghar khol sakte hain.' Is this the biggest exploit yet? Tell us in comments.\n\nSource: THE BIGGEST 6 STAR POLICE CHASE IN GTA 6 - Part 21 — BeastBoyShub\nhttps://www.youtube.com/watch?v=P0Ylt3bs0HQ\n\n#Shorts #beastboyshub #gta6 #gaming",
+      "instagram_caption": "GTA 6 mein har ghar ka lock kholo? 😱\n\nBeastBoyShub shows a crazy glitch where he opens every house easily. He says he can literally open all doors.\n\nAapko kya lagta hai, yeh bug fix hoga ya feature ban jayega?\n\nCredit: BeastBoyShub\n\n#beastboyshub #gta6 #gaming #viralreels #fyp",
+      "facebook_caption": "GTA 6: Har Ghar Kholo? 😱\n\nBeastBoyShub discovers a glitch in GTA 6 where he can open any house door. He says, 'literally saare ghar khol sakte hain.' Is this the biggest exploit yet? Tell us in comments.\n\nCredit: BeastBoyShub\n\n#beastboyshub #gta6 #gaming #viralreels #fyp",
+      "made": "2026-12-30T05:47:00.350171830Z",
+      "posts": {}
+    },
+    {
+      "id": "P0Ylt3bs0HQ-4",
+      "video_id": "P0Ylt3bs0HQ",
+      "channel": "BeastBoyShub",
+      "number": 4,
+      "seconds": 54.679699999999684,
+      "title": "6 Star Chase Chaos: The Boost Fail #Shorts",
+      "youtube_description": "BeastBoyShub attempts a high-risk boost during a 6-star police chase in GTA 6 but hits a rock ball instead. Did he know this was the first try? Tell us if you would have bailed or kept pushing.\n\nSource: THE BIGGEST 6 STAR POLICE CHASE IN GTA 6 - Part 21 — BeastBoyShub\nhttps://www.youtube.com/watch?v=P0Ylt3bs0HQ\n\n#Shorts #beastboyshub #gta6 #gaming",
+      "instagram_caption": "He said he always knows when to bail... 🚔\n\nBut then the boost went wrong and hit a rock ball. Pure chaos in GTA 6.\n\nWould you have tried the boost or just driven away?\n\nCredit: BeastBoyShub\n\n#beastboyshub #gta6 #gaming #reelsinstagram #foryou",
+      "facebook_caption": "6 Star Chase Chaos: The Boost Fail\n\nBeastBoyShub attempts a high-risk boost during a 6-star police chase in GTA 6 but hits a rock ball instead. Did he know this was the first try? Tell us if you would have bailed or kept pushing.\n\nCredit: BeastBoyShub\n\n#beastboyshub #gta6 #gaming #reelsinstagram #foryou",
+      "made": "2026-12-30T05:47:00.822124640Z",
       "posts": {}
     }
   ],
@@ -3746,7 +3901,6 @@
       "published": "2026-12-29T16:06:29Z",
       "seconds": 0.0,
       "status": "waiting",
-      "not_before": "2026-12-30T04:30:55.496385172Z",
       "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "LMbea5SozeM": {
@@ -4069,9 +4223,8 @@
       "url": "https://www.youtube.com/watch?v=P0Ylt3bs0HQ",
       "published": "2026-12-29T12:18:54Z",
       "seconds": 0.0,
-      "status": "waiting",
-      "not_before": "2026-12-30T00:38:07.413399910Z",
-      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
+      "status": "used",
+      "used": "2026-12-30T05:47:00.918337504Z"
     },
     "PDN9C5Iq9gA": {
       "title": "1.5 Hours of GTA 6 Free Roam! (No Spoilers)",
@@ -4769,9 +4922,8 @@
       "url": "https://www.youtube.com/watch?v=ZB6HeCEaDXo",
       "published": "2026-12-20T07:50:46Z",
       "seconds": 0.0,
-      "status": "waiting",
-      "not_before": "2026-12-30T16:53:37.858751794Z",
-      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
+      "status": "used",
+      "used": "2026-12-30T05:36:03.904762261Z"
     },
     "ZCGuCyNSajQ": {
       "title": "I am in BIG PROBLEM!! Urmila vs Lucia Hogaya 😭 GTA 6",
@@ -5616,9 +5768,8 @@
       "url": "https://www.youtube.com/watch?v=lD4hM0P7hBI",
       "published": "2026-12-21T17:30:08Z",
       "seconds": 0.0,
-      "status": "waiting",
-      "not_before": "2026-12-30T10:41:44.142026454Z",
-      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
+      "status": "used",
+      "used": "2026-12-30T05:33:17.996850180Z"
     },
     "lDaAuJRMdcs": {
       "title": "GTA 6 PS5 Pro Gameplay Walkthrough, Part 14!",
