@@ -1,6 +1,6 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-31T00:45:57.079942408Z",
+  "last_check": "2026-12-31T01:42:07.439679583Z",
   "login": "9facf26d3af10ccf",
   "login_is_old": true,
   "failures": 1,
@@ -2648,6 +2648,11 @@
           "status": "posted",
           "at": "2026-12-30T14:01:39.041925052Z",
           "url": "https://www.instagram.com/reel/Dhk0c_YNzpd/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-31T01:41:40.982620400Z",
+          "url": "https://www.facebook.com/reel/972458472619238/"
         }
       }
     },
