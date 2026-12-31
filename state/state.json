@@ -4,12 +4,7 @@
   "login": "0fe8ea364a28c717",
   "login_is_old": true,
   "failures": 1,
-  "pauses": {
-    "downloads": {
-      "until": "2026-12-31T14:36:20.389669788Z",
-      "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
-    }
-  },
+  "pauses": {},
   "reported": {
     "YouTube": "2026-12-28",
     "channels": "2026-12-31",
@@ -2194,7 +2189,13 @@
       "instagram_caption": "The white team is officially eliminated.\n\nIt all came down to trust in this MrBeast challenge.\n\nWho would you have voted out?\n\nCredit: MrBeast\n\n#mrbeast #challenge #gaming #reelsinstagram #foryou",
       "facebook_caption": "Trust Game: Who Survives the Top 6?\n\nMrBeast's team faces a brutal trust test to decide who joins the top six. The white team is eliminated, but can you really trust your opponents? Who do you think should have been saved?\n\nCredit: MrBeast\n\n#mrbeast #challenge #gaming #reelsinstagram #foryou",
       "made": "2026-12-29T05:42:15.757637365Z",
-      "posts": {}
+      "posts": {
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-31T14:43:00.746516095Z",
+          "url": "https://www.instagram.com/reel/Dhnd-ytgrul/"
+        }
+      }
     },
     {
       "id": "izb6NYvXu0U-1",
@@ -2366,6 +2367,11 @@
       "facebook_caption": "He scored himself 9! 😱\n\nIn India's Got Latent S2, Raghav Juyal reveals he pre-wrote his score as 9 to be fair, despite judges giving 8.5. Would you dare to mark yourself higher than the panel?\n\nCredit: Samay Raina\n\n#samayraina #standupcomedy #indiagotlatent #viralreels #fyp",
       "made": "2026-12-29T05:50:29.838366147Z",
       "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-31T14:42:31.016949884Z",
+          "url": "https://www.youtube.com/shorts/s_K88xw6k6M"
+        },
         "instagram": {
           "status": "posted",
           "at": "2026-12-31T02:37:38.560544193Z",
@@ -2465,6 +2471,11 @@
           "status": "posted",
           "at": "2026-12-31T12:52:42.482474189Z",
           "url": "https://www.instagram.com/reel/DhnRW4ZBq2T/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-31T14:43:52.114609571Z",
+          "url": "https://www.facebook.com/reel/1204292362138745/"
         }
       }
     },
