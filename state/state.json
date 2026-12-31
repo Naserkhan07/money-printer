@@ -1,8 +1,8 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-31T10:35:34.646371649Z",
+  "last_check": "2026-12-31T11:32:42.471897111Z",
   "login": "b163edec03c2ef27",
-  "login_is_old": false,
+  "login_is_old": true,
   "failures": 0,
   "pauses": {},
   "reported": {
@@ -2494,6 +2494,11 @@
       "facebook_caption": "6 Hunters vs 1 Speedrunner: The Numbers Game\n\nDream faces off against six hunters in a chaotic Minecraft speedrun finale. He claims the numbers are in his favor, but can he survive the swarm? Who do you think wins this rematch?\n\nCredit: Dream\n\n#dream #minecraft #gaming #reels #explorepage",
       "made": "2026-12-30T05:33:08.465852330Z",
       "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-31T11:30:38.077274402Z",
+          "url": "https://www.youtube.com/shorts/CVH8t3o4Q1k"
+        },
         "instagram": {
           "status": "posted",
           "at": "2026-12-31T03:31:45.684527944Z",
@@ -2651,7 +2656,18 @@
       "instagram_caption": "6 star police chase in GTA 6? 🚓\n\nBeastBoyShub says $3000 damage is nothing. He keeps going despite the scratches.\n\nWould you stop or keep driving?\n\nCredit: BeastBoyShub\n\n#beastboyshub #gta6 #gaming #reels #explorepage",
       "facebook_caption": "6 Star Chase: $3000 Damage? 🚔\n\nBeastBoyShub faces a massive 6 star police chase in GTA 6. He claims $3000 is no big deal despite the scratches. Would you risk your car for this?\n\nCredit: BeastBoyShub\n\n#beastboyshub #gta6 #gaming #reels #explorepage",
       "made": "2026-12-30T05:46:59.440517979Z",
-      "posts": {}
+      "posts": {
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-31T11:31:13.692056866Z",
+          "url": "https://www.instagram.com/reel/DhnICVOBBo8/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-31T11:32:09.866811271Z",
+          "url": "https://www.facebook.com/reel/1833048307799470/"
+        }
+      }
     },
     {
       "id": "P0Ylt3bs0HQ-3",
