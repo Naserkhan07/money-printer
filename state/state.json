@@ -1,13 +1,19 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-31T12:53:36.676187845Z",
+  "last_check": "2026-12-31T14:16:07.944714882Z",
   "login": "0fe8ea364a28c717",
-  "login_is_old": false,
-  "failures": 0,
-  "pauses": {},
+  "login_is_old": true,
+  "failures": 1,
+  "pauses": {
+    "downloads": {
+      "until": "2026-12-31T14:36:20.389669788Z",
+      "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
+    }
+  },
   "reported": {
     "YouTube": "2026-12-28",
     "channels": "2026-12-31",
+    "login": "2026-12-31",
     "stock": "2026-12-26",
     "yesterday": "2026-12-28"
   },
@@ -2082,7 +2088,13 @@
       "instagram_caption": "Gordon Ramsay just roasted Nick's MasterChef kitchen.\n\nThe chef demands a spotless station while Nick tries to reduce his seafood stock. The tension is real.\n\nWhat's the worst thing a chef has said to you?\n\nCredit: Nick DiGiovanni\n\n#nickdigiovanni #cooking #foodie #reelitfeelit #instagramreels",
       "facebook_caption": "Gordon Ramsay: 'Not like yours on MasterChef'\n\nNick DiGiovanni cooks against Gordon Ramsay, who roasts his messy workstation from MasterChef. Can Nick handle the pressure? Would you dare cook for Gordon?\n\nCredit: Nick DiGiovanni\n\n#nickdigiovanni #cooking #foodie #reelitfeelit #instagramreels",
       "made": "2026-12-29T05:38:45.568216526Z",
-      "posts": {}
+      "posts": {
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-31T14:15:15.078463748Z",
+          "url": "https://www.instagram.com/reel/Dhnazh4hQTF/"
+        }
+      }
     },
     {
       "id": "hUYP14z7zOQ-1",
@@ -2254,6 +2266,11 @@
       "facebook_caption": "Pishach aapki body ko haam kar sakta hai? 😱\n\nKya pishach itne powerful hain ki wo aapki soft body ko haam kar sakte hain? Aur agar aap kisi Baba se nikalne jao, toh wo khud aapke pishach se bachne aaye honge. Aapne kabhi aisi koi kahani suni hai?\n\nCredit: NOT YOUR TYPE\n\n#notyourtype #ghoststories #horror #instareels #reelsindia",
       "made": "2026-12-29T05:45:35.415736829Z",
       "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-31T14:14:39.725057478Z",
+          "url": "https://www.youtube.com/shorts/umeUsmOU1Vg"
+        },
         "instagram": {
           "status": "posted",
           "at": "2026-12-30T16:30:37.778754319Z",
@@ -5658,6 +5675,16 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "bHAiTB0hYCA": {
+      "title": "BIGGEST SCAM IN THE HISTORY OF GTA 6 - Part 22",
+      "channel": "BeastBoyShub",
+      "url": "https://www.youtube.com/watch?v=bHAiTB0hYCA",
+      "published": "2026-12-31T13:12:14Z",
+      "seconds": 0.0,
+      "status": "waiting",
+      "not_before": "2027-01-01T02:16:20.389669788Z",
+      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "bPT0HIQkMak": {
       "title": "GTA 6 Mission #69 - Party Hard (Chapter 4) [Full Walkthrough - PS5 4K]",
