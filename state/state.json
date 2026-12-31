@@ -7,7 +7,7 @@
   "pauses": {},
   "reported": {
     "YouTube": "2026-12-28",
-    "channels": "2026-12-30",
+    "channels": "2026-12-31",
     "login": "2026-12-31",
     "stock": "2026-12-26",
     "yesterday": "2026-12-28"
@@ -2155,6 +2155,11 @@
       "facebook_caption": "I Won $250,000 Playing Fortnite in Real Life 🎮\n\nMrBeast recreates Fortnite in real life and wins a quarter of a million dollars. Would you play a video game in the real world for cash?\n\nCredit: MrBeast\n\n#mrbeast #fortnite #gaming #viralreels #fyp",
       "made": "2026-12-29T05:42:15.220139833Z",
       "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-31T04:04:43.689432927Z",
+          "url": "https://www.youtube.com/shorts/7EEOrs3Hw0M"
+        },
         "instagram": {
           "status": "posted",
           "at": "2026-12-30T15:57:14.388490878Z",
@@ -2254,6 +2259,11 @@
           "status": "posted",
           "at": "2026-12-30T16:30:37.778754319Z",
           "url": "https://www.instagram.com/reel/DhlFgWtKyP0/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2026-12-31T04:05:09.224722589Z",
+          "url": "https://www.facebook.com/reel/2165057481043001/"
         }
       }
     },
