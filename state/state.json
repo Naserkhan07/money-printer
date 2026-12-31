@@ -1,10 +1,15 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-31T15:11:54.631517970Z",
+  "last_check": "2026-12-31T16:11:30.299632359Z",
   "login": "0fe8ea364a28c717",
   "login_is_old": true,
-  "failures": 1,
-  "pauses": {},
+  "failures": 2,
+  "pauses": {
+    "downloads": {
+      "until": "2026-12-31T17:12:03.530845906Z",
+      "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
+    }
+  },
   "reported": {
     "YouTube": "2026-12-28",
     "channels": "2026-12-31",
@@ -2401,7 +2406,13 @@
       "instagram_caption": "Munawar just broke the rules of logic. 🤯\n\nHe guessed the number was a seven without even seeing it. The group is in total disbelief.\n\nWhat number would you pick if you had to guess blindly?\n\nCredit: Samay Raina\n\n#samayraina #mentalism #comedy #reelsinstagram #foryou",
       "facebook_caption": "Munawar guessed 7 without looking? 😳\n\nIn this India's Got Latent S2 bonus episode, Munawar claims to read Raghav Juyal's mind. He guesses the number is a seven instantly, leaving everyone shocked. Can you guess what number was actually written?\n\nCredit: Samay Raina\n\n#samayraina #mentalism #comedy #reelsinstagram #foryou",
       "made": "2026-12-29T05:50:30.448902771Z",
-      "posts": {}
+      "posts": {
+        "instagram": {
+          "status": "posted",
+          "at": "2026-12-31T16:10:37.454087873Z",
+          "url": "https://www.instagram.com/reel/DhnoAhVP90k/"
+        }
+      }
     },
     {
       "id": "J75GuCvhLAE-1",
@@ -2957,6 +2968,11 @@
       "facebook_caption": "5 Seconds Left? Magnus vs Artemiev Clock Chaos 🤯\n\nArtemiev plays the entire game with only 5 seconds on the clock against Magnus Carlsen. How is this even possible? Have you ever seen a player survive this?\n\nCredit: GothamChess\n\n#gothamchess #magnuscarlsen #chess #trendingreels #explore",
       "made": "2026-12-31T08:25:12.353045323Z",
       "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2026-12-31T16:10:14.621655237Z",
+          "url": "https://www.youtube.com/shorts/DEaZiJhPIyI"
+        },
         "instagram": {
           "status": "posted",
           "at": "2026-12-31T13:19:37.778285447Z",
@@ -6497,6 +6513,16 @@
       "published": null,
       "seconds": 0.0,
       "status": "used"
+    },
+    "ngLcM2Jh_fM": {
+      "title": "Jynxzi Chess Situation is Actually Crazy",
+      "channel": "GothamChess",
+      "url": "https://www.youtube.com/watch?v=ngLcM2Jh_fM",
+      "published": "2026-12-31T16:08:16Z",
+      "seconds": 0.0,
+      "status": "waiting",
+      "not_before": "2027-01-01T04:12:03.530845906Z",
+      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "nos0yFH9Ka8": {
       "title": "Ranking Every GTA 6 Ending (Spoilers Obviously)",
