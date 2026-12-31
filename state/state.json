@@ -1,14 +1,13 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2026-12-31T01:42:07.439679583Z",
-  "login": "9facf26d3af10ccf",
-  "login_is_old": true,
-  "failures": 1,
+  "last_check": "2026-12-31T08:20:44.730154244Z",
+  "login": "b163edec03c2ef27",
+  "login_is_old": false,
+  "failures": 0,
   "pauses": {},
   "reported": {
     "YouTube": "2026-12-28",
     "channels": "2026-12-31",
-    "login": "2026-12-31",
     "stock": "2026-12-26",
     "yesterday": "2026-12-28"
   },
@@ -2720,7 +2719,23 @@
       "instagram_caption": "Duda had 4 seconds and a winning position. 🤯\n\nHe missed a simple knight move and lost the game to Praggnanandhaa. The pressure is real in Blitz.\n\nWhat would you have played in that position?\n\nCredit: GothamChess\n\n#gothamchess #blitz #chess #viralvideos #foryoupage",
       "facebook_caption": "4 Seconds Left: Duda Blunders the Win? 😱\n\nIn the Blitz World Championship, Duda had a winning position with only 4 seconds on the clock. He missed a simple knight move and lost to Praggnanandhaa. What was the biggest blunder here?\n\nCredit: GothamChess\n\n#gothamchess #blitz #chess #viralvideos #foryoupage",
       "made": "2026-12-30T06:21:56.249830743Z",
-      "posts": {}
+      "posts": {
+        "youtube": {
+          "status": "gaveup",
+          "at": "2026-12-31T08:25:14.557457757Z",
+          "error": "the channel has a newer video"
+        },
+        "instagram": {
+          "status": "gaveup",
+          "at": "2026-12-31T08:25:14.557457757Z",
+          "error": "the channel has a newer video"
+        },
+        "facebook": {
+          "status": "gaveup",
+          "at": "2026-12-31T08:25:14.557457757Z",
+          "error": "the channel has a newer video"
+        }
+      }
     },
     {
       "id": "n4jMZCtSCz4-3",
@@ -2733,7 +2748,23 @@
       "instagram_caption": "He thought it was a trade. It was a trap. 🎯\n\nGarel beats Grishuk in a brutal blitz game, ending the day with four straight wins.\n\nCould you have spotted the check in time?\n\nCredit: GothamChess\n\n#gothamchess #blitz #chess #instareels #reelsindia",
       "facebook_caption": "He HUNG his Rook! 😱\n\nGrishuk thought he had a queen trade, but Garel spotted the check and won the rook. Garel finished with four straight wins. Did you see the blunder coming?\n\nCredit: GothamChess\n\n#gothamchess #blitz #chess #instareels #reelsindia",
       "made": "2026-12-30T06:21:56.880504577Z",
-      "posts": {}
+      "posts": {
+        "youtube": {
+          "status": "gaveup",
+          "at": "2026-12-31T08:25:14.557457757Z",
+          "error": "the channel has a newer video"
+        },
+        "instagram": {
+          "status": "gaveup",
+          "at": "2026-12-31T08:25:14.557457757Z",
+          "error": "the channel has a newer video"
+        },
+        "facebook": {
+          "status": "gaveup",
+          "at": "2026-12-31T08:25:14.557457757Z",
+          "error": "the channel has a newer video"
+        }
+      }
     },
     {
       "id": "n4jMZCtSCz4-4",
@@ -2746,7 +2777,23 @@
       "instagram_caption": "He was completely winning... until one mistake. 😳\n\nJeffrey Zhang sets a deadly trap that flips the game instantly. The pressure in the Blitz World Championship is unreal.\n\nDid you see the mate coming? 👇\n\nCredit: GothamChess\n\n#gothamchess #blitz #chess #reelitfeelit #instagramreels",
       "facebook_caption": "He Was Winning... Then This Happened 😱\n\nJeffrey Zhang tricks Prog in a critical Blitz Chess World Championship moment. One wrong move turns a win into a loss. Can you spot the trap before it's too late?\n\nCredit: GothamChess\n\n#gothamchess #blitz #chess #reelitfeelit #instagramreels",
       "made": "2026-12-30T06:22:05.891370140Z",
-      "posts": {}
+      "posts": {
+        "youtube": {
+          "status": "gaveup",
+          "at": "2026-12-31T08:25:14.557457757Z",
+          "error": "the channel has a newer video"
+        },
+        "instagram": {
+          "status": "gaveup",
+          "at": "2026-12-31T08:25:14.557457757Z",
+          "error": "the channel has a newer video"
+        },
+        "facebook": {
+          "status": "gaveup",
+          "at": "2026-12-31T08:25:14.557457757Z",
+          "error": "the channel has a newer video"
+        }
+      }
     },
     {
       "id": "KZWfnSgl2Mk-1",
@@ -2814,6 +2861,58 @@
       "instagram_caption": "The moment of truth for Pompeo and Alex. 🚛\n\nWe secretly upgraded their truck in 48 hours, and the reaction is priceless. They put family first, so we wanted to show them they deserve it.\n\nWhat’s the first thing you’d check in a new truck?\n\nCredit: Donut\n\n#donut #truck #surprise #reelsinstagram #foryou",
       "facebook_caption": "Gardener’s Truck Grand Reveal: His Reaction\n\nDonut takes Pompeo and his son Alex to the shop for the grand reveal of their secretly upgraded truck. Watch their genuine reactions as they see the new look. Would you be ready for a surprise like this?\n\nCredit: Donut\n\n#donut #truck #surprise #reelsinstagram #foryou",
       "made": "2026-12-30T06:25:06.846384675Z",
+      "posts": {}
+    },
+    {
+      "id": "5CZbLxAPRO8-1",
+      "video_id": "5CZbLxAPRO8",
+      "channel": "GothamChess",
+      "number": 1,
+      "seconds": 29.639999999999986,
+      "title": "5 Seconds Left? Magnus vs Artemiev Clock Chaos 🤯 #Shorts",
+      "youtube_description": "Artemiev plays the entire game with only 5 seconds on the clock against Magnus Carlsen. How is this even possible? Have you ever seen a player survive this?\n\nSource: MAGNUS CARLSEN WINS THE WORLD CHESS CHAMPIONSHIP!!!!!!! — GothamChess\nhttps://www.youtube.com/watch?v=5CZbLxAPRO8\n\n#Shorts #gothamchess #magnuscarlsen #chess",
+      "instagram_caption": "He has 5 seconds left on move 15. 🤯\n\nArtemiev plays the whole game in time trouble while Magnus has an extra pawn and the bishop pair.\n\nCould you survive playing with 5 seconds on the clock?\n\nCredit: GothamChess\n\n#gothamchess #magnuscarlsen #chess #trendingreels #explore",
+      "facebook_caption": "5 Seconds Left? Magnus vs Artemiev Clock Chaos 🤯\n\nArtemiev plays the entire game with only 5 seconds on the clock against Magnus Carlsen. How is this even possible? Have you ever seen a player survive this?\n\nCredit: GothamChess\n\n#gothamchess #magnuscarlsen #chess #trendingreels #explore",
+      "made": "2026-12-31T08:25:12.353045323Z",
+      "posts": {}
+    },
+    {
+      "id": "5CZbLxAPRO8-2",
+      "video_id": "5CZbLxAPRO8",
+      "channel": "GothamChess",
+      "number": 2,
+      "seconds": 20.840000000000032,
+      "title": "Checkmate! Duda's King Runs & Loses #Shorts",
+      "youtube_description": "GothamChess breaks down the moment Duda runs his king and gets hit with a devastating checkmate. The older generation is struggling against the young guns. Who do you think has the edge in time scrambles?\n\nSource: MAGNUS CARLSEN WINS THE WORLD CHESS CHAMPIONSHIP!!!!!!! — GothamChess\nhttps://www.youtube.com/watch?v=5CZbLxAPRO8\n\n#Shorts #gothamchess #chess #magnuscarlsen",
+      "instagram_caption": "The nervous system is not holding up. 🧠\n\nDuda runs the king, gets hit, and it's mate. The younger guys are dominating the time scrambles.\n\nDo you think experience still matters in blitz?\n\nCredit: GothamChess\n\n#gothamchess #chess #magnuscarlsen #viralvideos #foryoupage",
+      "facebook_caption": "Checkmate! Duda's King Runs & Loses\n\nGothamChess breaks down the moment Duda runs his king and gets hit with a devastating checkmate. The older generation is struggling against the young guns. Who do you think has the edge in time scrambles?\n\nCredit: GothamChess\n\n#gothamchess #chess #magnuscarlsen #viralvideos #foryoupage",
+      "made": "2026-12-31T08:25:13.334238104Z",
+      "posts": {}
+    },
+    {
+      "id": "5CZbLxAPRO8-3",
+      "video_id": "5CZbLxAPRO8",
+      "channel": "GothamChess",
+      "number": 3,
+      "seconds": 27.43990000000008,
+      "title": "Niemann vs Carlsen: The Final Battle Begins #Shorts",
+      "youtube_description": "Hans Niemann defeats the Turkish phenom in Istanbul to secure his spot in the World Championship final against Magnus Carlsen. Do you think Niemann can defend his title?\n\nSource: MAGNUS CARLSEN WINS THE WORLD CHESS CHAMPIONSHIP!!!!!!! — GothamChess\nhttps://www.youtube.com/watch?v=5CZbLxAPRO8\n\n#Shorts #gothamchess #chess #magnuscarlsen",
+      "instagram_caption": "Niemann is back for the title fight.\nHe just beat the Turkish star in Istanbul to face Carlsen again.\nWho do you think wins this rematch?\n\nCredit: GothamChess\n\n#gothamchess #chess #magnuscarlsen #instareels #reelsindia",
+      "facebook_caption": "Niemann vs Carlsen: The Final Battle Begins\n\nHans Niemann defeats the Turkish phenom in Istanbul to secure his spot in the World Championship final against Magnus Carlsen. Do you think Niemann can defend his title?\n\nCredit: GothamChess\n\n#gothamchess #chess #magnuscarlsen #instareels #reelsindia",
+      "made": "2026-12-31T08:25:13.982809578Z",
+      "posts": {}
+    },
+    {
+      "id": "5CZbLxAPRO8-4",
+      "video_id": "5CZbLxAPRO8",
+      "channel": "GothamChess",
+      "number": 4,
+      "seconds": 27.779999999999973,
+      "title": "Magnus Offers Draw While Winning? 😳 #Shorts",
+      "youtube_description": "Magnus Carlsen is in a winning position but offers a draw after just 20 seconds of thought. Why would he do that when he is flying off into outer space? Would you accept the draw?\n\nSource: MAGNUS CARLSEN WINS THE WORLD CHESS CHAMPIONSHIP!!!!!!! — GothamChess\nhttps://www.youtube.com/watch?v=5CZbLxAPRO8\n\n#Shorts #gothamchess #chess #magnuscarlsen",
+      "instagram_caption": "He is winning, yet he offers a draw. 🤯\n\nMagnus Carlsen played f5 and then immediately offered a draw despite being better. The crowd was shocked by this shocking moment.\n\nWould you take the draw or keep playing?\n\nCredit: GothamChess\n\n#gothamchess #chess #magnuscarlsen #reelitfeelit #instagramreels",
+      "facebook_caption": "Magnus Offers Draw While Winning? 😳\n\nMagnus Carlsen is in a winning position but offers a draw after just 20 seconds of thought. Why would he do that when he is flying off into outer space? Would you accept the draw?\n\nCredit: GothamChess\n\n#gothamchess #chess #magnuscarlsen #reelitfeelit #instagramreels",
+      "made": "2026-12-31T08:25:14.549647759Z",
       "posts": {}
     }
   ],
@@ -3238,9 +3337,8 @@
       "url": "https://www.youtube.com/watch?v=5CZbLxAPRO8",
       "published": "2026-12-30T19:17:14Z",
       "seconds": 0.0,
-      "status": "waiting",
-      "not_before": "2026-12-31T07:58:08.934296461Z",
-      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
+      "status": "used",
+      "used": "2026-12-31T08:25:14.555975636Z"
     },
     "5CeWvMXpJHw": {
       "title": "NEVER play GTA 6 Like this...",
