@@ -2,12 +2,12 @@
   "started": "2026-12-26T14:54:57.207036018Z",
   "last_check": "2027-01-01T02:07:22.464234666Z",
   "login": "b10c2ddf7669b9ed",
-  "login_is_old": false,
+  "login_is_old": true,
   "failures": 0,
   "pauses": {},
   "reported": {
     "YouTube": "2026-12-28",
-    "channels": "2026-12-31",
+    "channels": "2027-01-01",
     "stock": "2026-12-26",
     "yesterday": "2026-12-28"
   },
@@ -2199,6 +2199,11 @@
       "facebook_caption": "Trust Game: Who Survives the Top 6?\n\nMrBeast's team faces a brutal trust test to decide who joins the top six. The white team is eliminated, but can you really trust your opponents? Who do you think should have been saved?\n\nCredit: MrBeast\n\n#mrbeast #challenge #gaming #reelsinstagram #foryou",
       "made": "2026-12-29T05:42:15.757637365Z",
       "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2027-01-01T04:28:47.394641762Z",
+          "url": "https://www.youtube.com/shorts/6ZmSJmbYbLI"
+        },
         "instagram": {
           "status": "posted",
           "at": "2026-12-31T14:43:00.746516095Z",
@@ -2697,6 +2702,11 @@
           "status": "posted",
           "at": "2027-01-01T02:33:53.900188774Z",
           "url": "https://www.instagram.com/reel/DhovViFxLEr/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2027-01-01T04:29:12.978049855Z",
+          "url": "https://www.facebook.com/reel/1709405727254929/"
         }
       }
     },
