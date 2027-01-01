@@ -1,8 +1,8 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
   "last_check": "2027-01-01T02:07:22.464234666Z",
-  "login": "b10c2ddf7669b9ed",
-  "login_is_old": true,
+  "login": "7c0dae52d63c3aa8",
+  "login_is_old": false,
   "failures": 0,
   "pauses": {},
   "reported": {
@@ -2531,7 +2531,13 @@
       "instagram_caption": "He said he was heavy, not that he was dropping blocks! 🧱\n\nGrox attempts a 1,000,000 villager manhunt but gets tangled in his own logic. The villagers are safe, but the ego is not.\n\nDid he drop the block on purpose or by accident? 👇\n\nCredit: Grox\n\n#grox #minecraft #gaming #reelitfeelit #instagramreels",
       "facebook_caption": "Villager MANHUNT: The Obsidian Trap\n\nGrox tries to trap villagers with obsidian and fire, but the plan goes hilariously wrong. Who is actually responsible for the chaos? Tell us in the comments.\n\nCredit: Grox\n\n#grox #minecraft #gaming #reelitfeelit #instagramreels",
       "made": "2026-12-29T05:55:18.569823192Z",
-      "posts": {}
+      "posts": {
+        "instagram": {
+          "status": "posted",
+          "at": "2027-01-01T05:01:18.567713453Z",
+          "url": "https://www.instagram.com/reel/DhpANO-MLxw/"
+        }
+      }
     },
     {
       "id": "lD4hM0P7hBI-1",
@@ -3171,6 +3177,11 @@
           "status": "posted",
           "at": "2027-01-01T03:56:20.027277872Z",
           "url": "https://www.instagram.com/reel/Dho4xUXST-7/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2027-01-01T05:02:02.820250914Z",
+          "url": "https://www.facebook.com/reel/1178401644941213/"
         }
       }
     },
