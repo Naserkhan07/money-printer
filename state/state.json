@@ -4,12 +4,7 @@
   "login": "ddddba4d44262457",
   "login_is_old": true,
   "failures": 3,
-  "pauses": {
-    "downloads": {
-      "until": "2027-01-02T16:09:32.089287885Z",
-      "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
-    }
-  },
+  "pauses": {},
   "reported": {
     "YouTube": "2026-12-28",
     "channels": "2027-01-02",
