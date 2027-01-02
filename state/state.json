@@ -1,6 +1,6 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2027-01-02T15:01:58.358807945Z",
+  "last_check": "2027-01-02T15:58:19.220037983Z",
   "login": "ddddba4d44262457",
   "login_is_old": true,
   "failures": 3,
@@ -3337,6 +3337,11 @@
       "facebook_caption": "GTA 6: Is This The Biggest Scam? 😱\n\nBeastBoyShub faces a massive police ambush in GTA 6, screaming 'I am dead' as the situation turns into pure chaos. Have you ever been this overwhelmed by enemies in a game?\n\nCredit: BeastBoyShub\n\n#beastboyshub #gta6 #gaming #viralreels #fyp",
       "made": "2026-12-31T21:04:57.534387640Z",
       "posts": {
+        "youtube": {
+          "status": "posted",
+          "at": "2027-01-02T15:57:25.725797376Z",
+          "url": "https://www.youtube.com/shorts/aLVC-ewmanM"
+        },
         "instagram": {
           "status": "posted",
           "at": "2027-01-02T02:31:17.881849544Z",
@@ -3582,6 +3587,11 @@
           "status": "posted",
           "at": "2027-01-02T13:08:01.590226296Z",
           "url": "https://www.instagram.com/reel/DhsctARvcQW/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2027-01-02T15:57:49.508509606Z",
+          "url": "https://www.facebook.com/reel/2560549774431829/"
         }
       }
     }
