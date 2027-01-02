@@ -1,13 +1,19 @@
 {
   "started": "2026-12-26T14:54:57.207036018Z",
-  "last_check": "2027-01-02T12:05:06.088584665Z",
+  "last_check": "2027-01-02T13:09:23.444272867Z",
   "login": "ddddba4d44262457",
   "login_is_old": true,
-  "failures": 2,
-  "pauses": {},
+  "failures": 3,
+  "pauses": {
+    "downloads": {
+      "until": "2027-01-02T16:09:32.089287885Z",
+      "why": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
+    }
+  },
   "reported": {
     "YouTube": "2026-12-28",
     "channels": "2027-01-02",
+    "downloads": "2027-01-02",
     "login": "2027-01-02",
     "stock": "2026-12-26",
     "yesterday": "2026-12-28"
@@ -3349,6 +3355,11 @@
           "status": "posted",
           "at": "2027-01-02T11:36:14.107876923Z",
           "url": "https://www.instagram.com/reel/DhsSM1LvhEX/"
+        },
+        "facebook": {
+          "status": "posted",
+          "at": "2027-01-02T13:08:55.823531554Z",
+          "url": "https://www.facebook.com/reel/1493272395767512/"
         }
       }
     },
@@ -3541,7 +3552,13 @@
       "instagram_caption": "Resolutions sirf paper pe nahi, action mein hoti hain! 📅\n\nWarangal Diaries mein dekho kaise dost ko samjhaya jaata hai ki exact time aur date se zindagi nahi badalti.\n\nAapka 2027 ka sabse bada goal kya hai?\n\nCredit: Warangal Diaries\n\n#warangaldiaries #comedy #standupcomedy #reelsinstagram #foryou",
       "facebook_caption": "Calendar badalne se life nahi badalti! 😂\n\nWarangal Diaries mein ek funny scene jahan dost ko samjhaya jaata hai ki sirf date change karne se resolutions kaam nahi karte. Aapka sabse strong resolution kaunsa hai?\n\nCredit: Warangal Diaries\n\n#warangaldiaries #comedy #standupcomedy #reelsinstagram #foryou",
       "made": "2027-01-01T13:13:02.388336799Z",
-      "posts": {}
+      "posts": {
+        "instagram": {
+          "status": "posted",
+          "at": "2027-01-02T13:08:01.590226296Z",
+          "url": "https://www.instagram.com/reel/DhsctARvcQW/"
+        }
+      }
     }
   ],
   "videos": {
@@ -7724,6 +7741,16 @@
       "seconds": 0.0,
       "status": "skipped",
       "note": "added by the old bot, not from a channel in channels.toml"
+    },
+    "vdKI6FXor54": {
+      "title": "I BECAME A TOOTH DOCTOR FOR A SHARK 😱 | Shark Dentist",
+      "channel": "BeastBoyShub",
+      "url": "https://www.youtube.com/watch?v=vdKI6FXor54",
+      "published": "2027-01-02T12:30:24Z",
+      "seconds": 0.0,
+      "status": "waiting",
+      "not_before": "2027-01-03T01:09:32.089287885Z",
+      "note": "Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for h"
     },
     "vi3Kq_F83WQ": {
       "title": "MAGNUS CARLSEN LOSES THE WORLD CHESS CHAMPIONSHIP",
